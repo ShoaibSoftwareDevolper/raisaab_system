@@ -1,0 +1,58 @@
+{
+  "fps": 30,
+  "brand": {
+    "font": {
+      "family": "Inter",
+      "files": [
+        [
+          "Inter.ttf",
+          "100 900"
+        ]
+      ]
+    },
+    "accent": "#E4B430",
+    "text": "#FFFFFF",
+    "bigFont": "Inter",
+    "bigWeight": 800
+  },
+  "camera": {
+    "shots": [
+      1
+    ],
+    "strength": 0,
+    "push": 1,
+    "cutBlur": false,
+    "moves": []
+  },
+  "bigwords": [],
+  "captions": {
+    "y": 1215,
+    "key": [],
+    "spell": {},
+    "weight": 800
+  },
+  "sceneOpacity": 0.9,
+  "scenes": [],
+  "audio": {
+    "voice": "voice",
+    "music": {
+      "asset": "music",
+      "trackAt": 0,
+      "alignTo": 0,
+      "levels": [
+        [
+          0,
+          0.07,
+          0.12
+        ]
+      ],
+      "levelRamp": 1.5
+    },
+    "sfx": [],
+    "design": {
+      "enabled": false
+    }
+  },
+  "shade": false,
+  "textShadow": "crisp"
+}

@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "styles": [
+    {
+      "id": "cinematic-depth",
+      "name": "Cinematic Depth",
+      "look": "Slow, premium depth typography; subject cutout with text behind the head.",
+      "bestFor": "Brand stories, emotional hooks, premium ads",
+      "features": [
+        "depth typography",
+        "slow push",
+        "focus pull"
+      ],
+      "defaults": {
+        "headline": "kinetic",
+        "tone": "black",
+        "enter": 0.95,
+        "exit": 0.65,
+        "ease": "power3.inOut",
+        "zoom": 1.06
+      },
+      "music": {
+        "bpm": [
+          65,
+          105
+        ],
+        "moods": [
+          "reflective",
+          "cinematic",
+          "warm"
+        ],
+        "underVoice": 0.08,
+        "between": 0.14
+      },
+      "sound": {
+        "cooldown": 0.9,
+        "volume": 0.12
+      }
+    },
+    {
+      "id": "clean-explainer",
+      "name": "Clean Explainer",
+      "look": "Full-frame speaker with clear narration-led diagrams and purposeful object animation.",
+      "bestFor": "Education, coaching, services",
+      "features": [
+        "explanatory diagrams",
+        "timed object reveals",
+        "restrained motion"
+      ],
+      "defaults": {
+        "headline": "rise",
+        "tone": "white",
+        "enter": 0.65,
+        "exit": 0.5,
+        "ease": "power3.inOut",
+        "zoom": 1.04
+      },
+      "music": {
+        "bpm": [
+          80,
+          115
+        ],
+        "moods": [
+          "clear",
+          "light",
+          "warm"
+        ],
+        "underVoice": 0.09,
+        "between": 0.16
+      },
+      "sound": {
+        "cooldown": 0.7,
+        "volume": 0.12
+      }
+    },
+    {
+      "id": "kinetic-editorial",
+      "name": "Kinetic Editorial",
+      "look": "Big bold keywords, staggered lines and controlled punch-ins.",
+      "bestFor": "Hooks, opinion reels, business content",
+      "features": [
+        "kinetic type",
+        "keyword punch",
+        "drawn accents"
+      ],
+      "defaults": {
+        "headline": "punch",
+        "tone": "black",
+        "enter": 0.45,
+        "exit": 0.35,
+        "ease": "power3.out",
+        "zoom": 1.12
+      },
+      "music": {
+        "bpm": [
+          95,
+          130
+        ],
+        "moods": [
+          "confident",
+          "groove",
+          "driving"
+        ],
+        "underVoice": 0.1,
+        "between": 0.18
+      },
+      "sound": {
+        "cooldown": 0.55,
+        "volume": 0.12
+      }
+    },
+    {
+      "id": "chalk-story",
+      "name": "Chalk Story",
+      "look": "Draw-on diagrams, arrows and clock animations on a dark board.",
+      "bestFor": "Explaining a process or a change in thinking",
+      "features": [
+        "board",
+        "arrows",
+        "clock"
+      ],
+      "defaults": {
+        "headline": "rise",
+        "tone": "blackboard",
+        "enter": 0.8,
+        "exit": 0.6,
+        "ease": "power2.inOut",
+        "zoom": 1.03
+      },
+      "music": {
+        "bpm": [
+          65,
+          100
+        ],
+        "moods": [
+          "reflective",
+          "clear"
+        ],
+        "underVoice": 0.08,
+        "between": 0.14
+      },
+      "sound": {
+        "cooldown": 1.0,
+        "volume": 0.12
+      }
+    },
+    {
+      "id": "object-pop",
+      "name": "Object Pop",
+      "look": "Transparent objects float, tilt and settle in a carefully staged collage.",
+      "bestFor": "Creative ads, fashion, playful concepts",
+      "features": [
+        "cutout objects",
+        "2.5D tilt",
+        "parallax"
+      ],
+      "defaults": {
+        "headline": "punch",
+        "tone": "black",
+        "enter": 0.65,
+        "exit": 0.5,
+        "ease": "power3.out",
+        "zoom": 1.08
+      },
+      "music": {
+        "bpm": [
+          100,
+          130
+        ],
+        "moods": [
+          "playful",
+          "groove",
+          "confident"
+        ],
+        "underVoice": 0.1,
+        "between": 0.18
+      },
+      "sound": {
+        "cooldown": 0.6,
+        "volume": 0.12
+      }
+    },
+    {
+      "id": "photo-documentary",
+      "name": "Photo Documentary",
+      "look": "Photo-led cutaways, restrained text and slow camera drift.",
+      "bestFor": "Personal stories, interviews, reflective content",
+      "features": [
+        "photo cards",
+        "dissolves",
+        "slow drift"
+      ],
+      "defaults": {
+        "headline": "rise",
+        "tone": "cream",
+        "enter": 1.0,
+        "exit": 0.8,
+        "ease": "power2.inOut",
+        "zoom": 1.035
+      },
+      "music": {
+        "bpm": [
+          55,
+          95
+        ],
+        "moods": [
+          "reflective",
+          "warm",
+          "cinematic"
+        ],
+        "underVoice": 0.07,
+        "between": 0.13
+      },
+      "sound": {
+        "cooldown": 1.2,
+        "volume": 0.12
+      }
+    },
+    {
+      "id": "minimal-authority",
+      "name": "Minimal Authority",
+      "look": "Clean speaker, sparse keywords and deliberate camera emphasis.",
+      "bestFor": "Serious coaching, sensitive topics, professional advice",
+      "features": [
+        "restrained type",
+        "gentle zoom",
+        "sparse sound"
+      ],
+      "defaults": {
+        "headline": "rise",
+        "tone": "black",
+        "enter": 0.8,
+        "exit": 0.65,
+        "ease": "power3.inOut",
+        "zoom": 1.025
+      },
+      "music": {
+        "bpm": [
+          55,
+          100
+        ],
+        "moods": [
+          "minimal",
+          "warm",
+          "reflective"
+        ],
+        "underVoice": 0.06,
+        "between": 0.11
+      },
+      "sound": {
+        "cooldown": 1.4,
+        "volume": 0.12
+      }
+    }
+  ]
+}

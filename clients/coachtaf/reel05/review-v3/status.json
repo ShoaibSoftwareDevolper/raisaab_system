@@ -1,0 +1,42 @@
+{
+  "revision": "v3",
+  "stage": "complete-ready-for-review",
+  "sourceFrames": 2316,
+  "duration": 77.2,
+  "silenceRemoved": 2.166667,
+  "voice": {
+    "lufs": -16.8,
+    "tp": -1.5,
+    "lra": 3.6
+  },
+  "checks": {
+    "jsTests": 14,
+    "pythonTests": 10,
+    "typecheck": "pass",
+    "styleCheck": "pass"
+  },
+  "previousDeliveryPreserved": true,
+  "matteFrames": 2316,
+  "matteWidth": 720,
+  "motionPreview": "review-v3/motion-preview.mp4",
+  "motionFrameSamples": [
+    0.5,
+    0.9,
+    1.2,
+    1.8,
+    3.5,
+    3.9,
+    4.7,
+    5,
+    5.5,
+    6.5,
+    7.5,
+    7.8
+  ],
+  "previewReview": "Depth entrances/holds/exits sampled from 8-second MP4; wife headline boundary inspected at 17.8,18.1,18.2,18.267,18.4; no repeated wife caption. Third behind-head word inspected at 43.9. Focus blur reduced to 3.5px. Matte compositing limited to text band to preserve full-resolution face detail.",
+  "project": "5953d0b9-ba84-4c1d-ade5-72f8f061e085",
+  "url": "http://127.0.0.1:3400/?video=5953d0b9-ba84-4c1d-ade5-72f8f061e085",
+  "qaPass": true,
+  "deliveryFolder": "public/assets/clients/coachtaf/deliverables/reel05",
+  "userApproved": false
+}

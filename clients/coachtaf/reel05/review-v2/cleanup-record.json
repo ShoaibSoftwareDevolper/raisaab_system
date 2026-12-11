@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-11",
+  "reason": "User approved v2 and requested cleanup; active approved edit and media remain unchanged.",
+  "archived": [
+    {
+      "from": "public/assets/clients/coachtaf/images/reel05/conversation-room-v2.png",
+      "to": "clients/coachtaf/reel05/review-v2/unused-assets/conversation-room-v2.png"
+    },
+    {
+      "from": "public/assets/clients/coachtaf/images/reel05/separate-rings-v2.png",
+      "to": "clients/coachtaf/reel05/review-v2/unused-assets/separate-rings-v2.png"
+    },
+    {
+      "from": "public/assets/clients/coachtaf/images/reel05/morning-path-v2.png",
+      "to": "clients/coachtaf/reel05/review-v2/unused-assets/morning-path-v2.png"
+    },
+    {
+      "from": "clients/coachtaf/reel05/voice-edit.wav",
+      "to": "clients/coachtaf/reel05/v1/voice-edit.wav"
+    },
+    {
+      "from": "clients/coachtaf/reel05/final-review.jpg",
+      "to": "clients/coachtaf/reel05/v1/final-review.jpg"
+    }
+  ],
+  "renderCacheCleanup": {
+    "removedDirectories": 48,
+    "skippedBusy": false
+  },
+  "preserved": "Original source, supplied asset libraries, v1 project/media and approved v2 outputs.",
+  "validation": {
+    "javascriptTests": 10,
+    "typecheck": "pass",
+    "approvedReelStyleCheck": "pass; no warnings or errors",
+    "approvedMediaAndTimeline": "SHA-256 unchanged",
+    "newRender": "not needed; approved edit unchanged"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "source": "public/refrence_videos/WhatsApp Video 2026-12-09 at 5.28.21 PM.mp4",
+  "selectedStyle": "clean-explainer",
+  "observed": [
+    "Speaker shrinks into a card while the explanation occupies the surrounding space.",
+    "Objects and labels enter on the relevant narrated idea.",
+    "The speaker returns to full frame for the personal point."
+  ],
+  "applied": [
+    "Coach remains full-frame; user rejected speaker cards and full-photo replacements.",
+    "White/brass Inter typography and deliberately timed reveals inspired by reference hierarchy.",
+    "Marriage branches into sleep, focus, health and children as spoken, above the head.",
+    "Animated circles join for repair and separate for navigation; a progressive line drawing illustrates rebuilding.",
+    "Tagged BT.2020 HLG source is converted with Hable to BT.709 SDR before natural grading and modest sharpening."
+  ],
+  "excluded": [
+    "Reference branding, source audio, medical imagery and exact scene copying.",
+    "Chess, simple black text cards, embroidered heart, compass, full-photo scenes and vignette.",
+    "Generated room/rings/park photographs and rejected haloed ring PNGs.",
+    "Generated people or invented family memories."
+  ],
+  "referenceLearning": "Agent-authored observation and reusable presets; no model training or extra LLM API.",
+  "previewStatus": "Eight pre-render composition frames and twelve actual final-MP4 samples inspected. Technical QA passed; see qa-report.json. Full realtime playback/listening not performed.",
+  "revision": "v2",
+  "motionStudy": "review-v2/reference-motion.jpg"
+}

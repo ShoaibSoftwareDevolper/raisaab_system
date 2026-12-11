@@ -1,0 +1,66 @@
+{
+  "website": "https://example.com/",
+  "format": "portrait",
+  "quality": "high",
+  "voice": "cgSgspJ2msm6clMCkdW9",
+  "speed": 1.0,
+  "stability": 0.0,
+  "music": true,
+  "model": "eleven_v3",
+  "scale": 1,
+  "name": "Coach TAF \u2014 Reel 02: Surviving isn't healing",
+  "brief": "Talking-head edit of coach_new1 in the style of example_video1: coach on screen throughout, one-word Poppins captions, big two-tone words behind the head, gold line icons with strike-throughs, punch-ins and soft blur cuts, dimmed end frame with logo. Music: Arrival of the Birds (Kizomba Cinematic), ducked; its re-entry lands on the final line.",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Hook",
+      "narration": "[softly] Coach TAF.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "edit",
+      "file": "clients/coachtaf/videos/reel02-edit.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "clients/coachtaf/audio/reel02-voice-master.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "click",
+      "file": "clients/coachtaf/audio/click.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "whoosh",
+      "file": "audio/soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "pop",
+      "file": "audio/ui-pop.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "audio/bass-boom-hit.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "clients/coachtaf/audio/einaudi-experience.mp3",
+      "kind": "music"
+    }
+  ],
+  "sourceProject": "",
+  "sounds": []
+}

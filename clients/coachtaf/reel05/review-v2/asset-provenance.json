@@ -1,0 +1,41 @@
+[
+  {
+    "file": "clients/coachtaf/reel05/review-v2/unused-assets/conversation-room-v2.png",
+    "source": "/home/gtechsources/.codex/generated_images/01a25b57-ad6f-7a33-87cc-453a3b12deec/exec-29ad5603-93fb-404e-b938-02c950b4e7e7.png",
+    "method": "built-in image_gen",
+    "prompt": "Use case: photorealistic-natural. Create a single high-end editorial photograph for a serious men's marriage coaching film, landscape 3:2 composition. A quiet authentic British counselling room: TWO ordinary charcoal linen upholstered armchairs, angled gently toward each other across a small dark oak side table, no people. A subtly textured warm off-white wall and oak floor. Large real window light from the left, early-morning neutral daylight with modest warm highlights, balanced exposure, authentic fabric fibres and imperfect wood grain, realistic everyday room proportions. Camera at seated eye height, 50mm lens, restrained depth of field, both chairs readable, understated documentary photography. The chairs should fill most of the image, not be tiny in a large empty room. The visual signifies making room for a conversation, no fabricated personal memory. Absolutely no text, badges, logos, graphics, heart objects, gold effects, particles, mist, vignette, dramatic spotlight, artificial glow, plastic 3D rendering or oversaturated teal/orange grading. No people, hands or faces. Output a finished opaque photograph, no border. Save locally for the project.",
+    "inspected": true,
+    "meaning": "Making room for conversation",
+    "personalMemory": false,
+    "used": false,
+    "reason": "User clarified that full-photo scenes should not be used; keep graphics over coach footage.",
+    "originalFile": "public/assets/clients/coachtaf/images/reel05/conversation-room-v2.png",
+    "status": "archived; not used in approved v2"
+  },
+  {
+    "file": "clients/coachtaf/reel05/review-v2/unused-assets/separate-rings-v2.png",
+    "source": "/home/gtechsources/.codex/generated_images/01a25b57-ad6f-7a33-87cc-453a3b12deec/exec-f50a1953-3730-4639-8a78-d52ad0e522fe.png",
+    "method": "built-in image_gen",
+    "prompt": "Use case: photorealistic-natural. Create a restrained premium editorial close-up photograph for a serious marriage coaching film. Landscape 3:2 photograph of TWO plain, modest gold wedding bands resting separately on a real charcoal-grey woven linen tabletop, spaced about two ring diameters apart. Both rings lie naturally, one very slightly angled, simple complete unbroken circular shapes, plausible metal thickness and realistic small wear marks. Their separation is quiet and dignified, not a dramatic broken-heart metaphor. Soft neutral window daylight from the upper left, physically correct small contact shadows, controlled highlights on the metal, shallow but not extreme depth of field so BOTH rings are recognizable. Composition fills the frame with the two rings across the lower-middle half, textile texture visible, muted neutral palette that matches warm documentary interiors. Photograph with a macro lens, not a glossy 3D render. No people, hands, documents, engraved words, jewellery boxes, diamonds, extra objects, caption text, logos, vignette, spotlight, glow, particles, cracks, floating objects or exaggerated orange/teal grading. Symbolic illustration only, not a real client's possessions. Output opaque photograph without border. Save locally for the project.",
+    "inspected": true,
+    "meaning": "Navigating separation",
+    "personalMemory": false,
+    "used": false,
+    "reason": "User clarified that full-photo scenes should not be used; keep graphics over coach footage.",
+    "originalFile": "public/assets/clients/coachtaf/images/reel05/separate-rings-v2.png",
+    "status": "archived; not used in approved v2"
+  },
+  {
+    "file": "clients/coachtaf/reel05/review-v2/unused-assets/morning-path-v2.png",
+    "source": "/home/gtechsources/.codex/generated_images/01a25b57-ad6f-7a33-87cc-453a3b12deec/exec-3e7ebb21-8bc0-4947-a431-a688c469246f.png",
+    "method": "built-in image_gen",
+    "prompt": "Use case: photorealistic-natural. Create a single premium but ordinary documentary landscape photograph, landscape 3:2. A quiet real British park walking path in early morning, seen at normal human eye level. A well-kept narrow gravel path runs from the foreground and curves gently through leafy trees toward an open sunlit lawn, with a simple empty wooden bench beside it. Natural imperfect leaves, believable gravel texture, modest soft daylight, neutral greens, warm wood, balanced highlights, subtle depth. The image should suggest returning to everyday life and looking forward after a difficult period. Restrained contemporary editorial photography, 50mm lens, real physical place, no fantastical scenery. Compose the clear route through the middle third; keep enough foreground and trees that it reads when cropped to a wide panel. No people, no family, no faces, no inspirational text, no logos, no hearts, no unrealistic forked roads, no mountains, no sunset, no fog, no sun rays, no vignette, no glow, no orange/teal filter, no plastic 3D texture. This is a symbolic supporting illustration, not a depiction of an actual client memory. Output an opaque photograph with no border. Save locally for the project.",
+    "inspected": true,
+    "meaning": "Life to look forward to",
+    "personalMemory": false,
+    "used": false,
+    "reason": "User clarified that full-photo scenes should not be used; keep graphics over coach footage.",
+    "originalFile": "public/assets/clients/coachtaf/images/reel05/morning-path-v2.png",
+    "status": "archived; not used in approved v2"
+  }
+]

@@ -1,0 +1,36 @@
+# Reinstall dependencies and regenerate build output on each device.
+node_modules/
+.next/
+tools/.venv/
+tools/bin/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+next-env.d.ts
+
+# Credentials and local machine state (never publish).
+.env*
+!.env.example
+**/.master-key
+**/settings.enc
+*.pem
+*.key
+*.p12
+*.pfx
+.ssh/
+.aws/
+.codex/
+.agents/
+.DS_Store
+
+# Keep project history/media, exclude disposable runtime state.
+/data/*
+!/data/projects/
+!/data/media/
+**/*.log
+*.tmp
+/data/projects/*/*.lock
+/test-results/
+/tools/render-*/
+/tools/stills-*/
+/tools/.videoctl-heavy.lock

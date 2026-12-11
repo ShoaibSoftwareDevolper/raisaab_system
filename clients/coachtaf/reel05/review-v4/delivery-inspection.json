@@ -1,0 +1,93 @@
+{
+  "project": "5d72099c-d8f1-4d26-8a34-21de4fda780b",
+  "finalFrames": 2466,
+  "cleanFrames": 2316,
+  "sampleTimes": [
+    1.2,
+    1.8,
+    5.8,
+    12,
+    17.8,
+    18.4,
+    31.7,
+    43.9,
+    53,
+    64,
+    70.4,
+    80.4
+  ],
+  "sheet": "clients/coachtaf/reel05/review-v4/final-review.jpg",
+  "files": [
+    {
+      "file": "public/assets/clients/coachtaf/deliverables/reel05/v4/Coach-TAF-Reel05-final.mp4",
+      "bytes": 136642851,
+      "sha256": "9a734d802d971cbc735c35f4be405743a7017587a673f638493ffdd9360cce7f",
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "r_frame_rate": "30/1",
+          "nb_frames": "2466",
+          "side_data_list": [
+            {}
+          ]
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "nb_frames": "3855"
+        }
+      ],
+      "format": {
+        "duration": "82.300000"
+      }
+    },
+    {
+      "file": "public/assets/clients/coachtaf/deliverables/reel05/v4/Coach-TAF-Reel05-clean.mp4",
+      "bytes": 80021825,
+      "sha256": "6a20b9183f11bca07fb756a561a16a11d912de675fa7bf4293aa99a4c332588c",
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "r_frame_rate": "30/1",
+          "nb_frames": "2316"
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "nb_frames": "3620"
+        }
+      ],
+      "format": {
+        "duration": "77.200000"
+      }
+    },
+    {
+      "file": "public/assets/clients/coachtaf/deliverables/reel05/v4/Coach-TAF-Reel05-voice-clean.wav",
+      "bytes": 7411278,
+      "sha256": "06fc42545736c3f718779a8ed8ebcba4229d55d6b326cf1ade536fb84124f8c2",
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "77.200000"
+      }
+    }
+  ],
+  "cleanNote": "Clean/voice masters unchanged from v3: same original framing and graded speech cut; no camera effects, graphics or music."
+}

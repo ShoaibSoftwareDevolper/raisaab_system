@@ -1,0 +1,83 @@
+{
+  "id": "b0cf584d-204f-4f2e-b9e6-15d6e50d3d5d",
+  "createdAt": "2026-12-09T15:38:36.148Z",
+  "updatedAt": "2026-12-09T15:38:36.295Z",
+  "options": {
+    "name": "Coach TAF \u2014 Reel 04: Fix it or listen",
+    "prompt": "Talking-head edit of coach_mew_3 in the editing style of the two refrence_vioes_reel1 WhatsApp references: words behind the head, small+big type combos, teal/white/chalkboard panels with chalk drawings, pills, question cards; no people images; Echo Sax End music; Reel 01 logo reveal.",
+    "url": "https://example.com/",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "cgSgspJ2msm6clMCkdW9",
+    "speed": 1,
+    "stability": 0,
+    "music": true,
+    "permission": true,
+    "model": "eleven_v3",
+    "scale": 1
+  },
+  "status": "done",
+  "progress": 100,
+  "message": "Your video is ready to watch and download.",
+  "assets": [
+    {
+      "id": "edit",
+      "file": "bae3e379-d80d-418a-a508-698241659135.mp4",
+      "name": "reel04-edit.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "47441ba8-e189-4386-958e-9e121bfdfa0a.wav",
+      "name": "reel04-voice-master.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "253ef4ab-abd1-4d30-bb24-f0a495f0b8a4.mp3",
+      "name": "echo-sax-end.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "whoosh",
+      "file": "217a4b42-0949-4d33-9a8d-2f9ea2600a2a.mp3",
+      "name": "soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "pop",
+      "file": "c6b69bc3-a62d-49f8-b59d-4e270169221b.mp3",
+      "name": "ui-pop.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "a5cbb875-66b2-409e-a764-6d9a215a5556.mp3",
+      "name": "bass-boom-hit.mp3",
+      "kind": "sound"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Hook",
+      "narration": "[softly] Coach TAF.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "events": [],
+  "sounds": [],
+  "composition": {
+    "entry": "clients/coachtaf/reel04/Root.tsx",
+    "id": "AgentVideo"
+  },
+  "output": "final.mp4"
+}

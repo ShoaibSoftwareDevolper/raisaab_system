@@ -1,0 +1,66 @@
+{
+  "website": "https://example.com/",
+  "format": "portrait",
+  "quality": "high",
+  "voice": "cgSgspJ2msm6clMCkdW9",
+  "speed": 1.0,
+  "stability": 0.0,
+  "music": true,
+  "model": "eleven_v3",
+  "scale": 1,
+  "name": "<Client> \u2014 Reel NN: <title>",
+  "brief": "<one line: source clip, style, music>",
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Hook",
+      "narration": "[softly] Coach TAF.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "edit",
+      "file": "clients/<client>/videos/reelNN-edit.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "person",
+      "file": "clients/<client>/videos/reelNN-person.webm",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "clients/<client>/audio/reelNN-voice-master.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "clients/<client>/audio/<track>.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "whoosh",
+      "file": "audio/soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "pop",
+      "file": "audio/ui-pop.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "audio/bass-boom-hit.mp3",
+      "kind": "sound"
+    }
+  ],
+  "sourceProject": "",
+  "sounds": []
+}

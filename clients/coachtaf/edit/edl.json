@@ -1,0 +1,737 @@
+{
+ "duration": 49.9,
+ "segments": [
+  {
+   "in": 4.433333333333334,
+   "out": 9.666666666666666,
+   "at": 0.0,
+   "take": 0,
+   "frames": 157,
+   "fromFrame": 133
+  },
+  {
+   "in": 17.9,
+   "out": 22.166666666666668,
+   "at": 5.233333333333333,
+   "take": 1,
+   "frames": 128,
+   "fromFrame": 537
+  },
+  {
+   "in": 23.666666666666668,
+   "out": 24.633333333333333,
+   "at": 9.5,
+   "take": 1,
+   "frames": 29,
+   "fromFrame": 710
+  },
+  {
+   "in": 25.133333333333333,
+   "out": 27.633333333333333,
+   "at": 10.466666666666667,
+   "take": 1,
+   "frames": 75,
+   "fromFrame": 754
+  },
+  {
+   "in": 33.233333333333334,
+   "out": 37.96666666666667,
+   "at": 12.966666666666667,
+   "take": 2,
+   "frames": 142,
+   "fromFrame": 997
+  },
+  {
+   "in": 48.86666666666667,
+   "out": 50.96666666666667,
+   "at": 17.7,
+   "take": 3,
+   "frames": 63,
+   "fromFrame": 1466
+  },
+  {
+   "in": 51.666666666666664,
+   "out": 54.2,
+   "at": 19.8,
+   "take": 3,
+   "frames": 76,
+   "fromFrame": 1550
+  },
+  {
+   "in": 55.333333333333336,
+   "out": 57.733333333333334,
+   "at": 22.333333333333332,
+   "take": 3,
+   "frames": 72,
+   "fromFrame": 1660
+  },
+  {
+   "in": 64.76666666666667,
+   "out": 67.26666666666667,
+   "at": 24.733333333333334,
+   "take": 4,
+   "frames": 75,
+   "fromFrame": 1943
+  },
+  {
+   "in": 70.83333333333333,
+   "out": 75.23333333333333,
+   "at": 27.233333333333334,
+   "take": 5,
+   "frames": 132,
+   "fromFrame": 2125
+  },
+  {
+   "in": 79.66666666666667,
+   "out": 84.16666666666667,
+   "at": 31.633333333333333,
+   "take": 6,
+   "frames": 135,
+   "fromFrame": 2390
+  },
+  {
+   "in": 125.86666666666666,
+   "out": 132.43333333333334,
+   "at": 36.13333333333333,
+   "take": 7,
+   "frames": 197,
+   "fromFrame": 3776
+  },
+  {
+   "in": 171.66666666666666,
+   "out": 173.83333333333334,
+   "at": 42.7,
+   "take": 8,
+   "frames": 65,
+   "fromFrame": 5150
+  },
+  {
+   "in": 174.16666666666666,
+   "out": 175.43333333333334,
+   "at": 44.86666666666667,
+   "take": 8,
+   "frames": 38,
+   "fromFrame": 5225
+  },
+  {
+   "in": 175.73333333333332,
+   "out": 179.5,
+   "at": 46.13333333333333,
+   "take": 8,
+   "frames": 113,
+   "fromFrame": 5272
+  }
+ ],
+ "words": [
+  {
+   "text": "We",
+   "start": 0.087,
+   "end": 0.167
+  },
+  {
+   "text": "tell",
+   "start": 0.207,
+   "end": 0.367
+  },
+  {
+   "text": "boys",
+   "start": 0.447,
+   "end": 0.707
+  },
+  {
+   "text": "not",
+   "start": 0.747,
+   "end": 0.887
+  },
+  {
+   "text": "to",
+   "start": 0.927,
+   "end": 1.027
+  },
+  {
+   "text": "cry,",
+   "start": 1.087,
+   "end": 1.447
+  },
+  {
+   "text": "and",
+   "start": 1.927,
+   "end": 2.067
+  },
+  {
+   "text": "then",
+   "start": 2.147,
+   "end": 2.347
+  },
+  {
+   "text": "we",
+   "start": 2.427,
+   "end": 2.527
+  },
+  {
+   "text": "complain",
+   "start": 2.587,
+   "end": 3.147
+  },
+  {
+   "text": "when",
+   "start": 3.487,
+   "end": 3.686
+  },
+  {
+   "text": "men",
+   "start": 3.747,
+   "end": 3.967
+  },
+  {
+   "text": "don't",
+   "start": 4.047,
+   "end": 4.287
+  },
+  {
+   "text": "communicate.",
+   "start": 4.347,
+   "end": 5.047
+  },
+  {
+   "text": "Growing",
+   "start": 5.333,
+   "end": 5.553
+  },
+  {
+   "text": "up,",
+   "start": 5.613,
+   "end": 5.753
+  },
+  {
+   "text": "I",
+   "start": 5.913,
+   "end": 5.953
+  },
+  {
+   "text": "knew",
+   "start": 5.993,
+   "end": 6.093
+  },
+  {
+   "text": "what",
+   "start": 6.133,
+   "end": 6.233
+  },
+  {
+   "text": "anger",
+   "start": 6.313,
+   "end": 6.533
+  },
+  {
+   "text": "looked",
+   "start": 6.573,
+   "end": 6.753
+  },
+  {
+   "text": "like",
+   "start": 6.793,
+   "end": 7.033
+  },
+  {
+   "text": "and",
+   "start": 7.473,
+   "end": 7.573
+  },
+  {
+   "text": "what",
+   "start": 7.633,
+   "end": 7.753
+  },
+  {
+   "text": "silence",
+   "start": 7.913,
+   "end": 8.353
+  },
+  {
+   "text": "sounded",
+   "start": 8.673,
+   "end": 9.013
+  },
+  {
+   "text": "like,",
+   "start": 9.093,
+   "end": 9.333
+  },
+  {
+   "text": "but",
+   "start": 9.633,
+   "end": 9.753
+  },
+  {
+   "text": "sadness,",
+   "start": 9.833,
+   "end": 10.313
+  },
+  {
+   "text": "shame,",
+   "start": 10.593,
+   "end": 10.973
+  },
+  {
+   "text": "grief,",
+   "start": 11.393,
+   "end": 11.773
+  },
+  {
+   "text": "and",
+   "start": 12.073,
+   "end": 12.173
+  },
+  {
+   "text": "loneliness?",
+   "start": 12.233,
+   "end": 12.773
+  },
+  {
+   "text": "I",
+   "start": 13.073,
+   "end": 13.133
+  },
+  {
+   "text": "hadn't",
+   "start": 13.173,
+   "end": 13.393
+  },
+  {
+   "text": "learned",
+   "start": 13.453,
+   "end": 13.633
+  },
+  {
+   "text": "to",
+   "start": 13.693,
+   "end": 13.833
+  },
+  {
+   "text": "identify",
+   "start": 13.913,
+   "end": 14.573
+  },
+  {
+   "text": "them,",
+   "start": 14.633,
+   "end": 14.753
+  },
+  {
+   "text": "let",
+   "start": 15.113,
+   "end": 15.293
+  },
+  {
+   "text": "alone",
+   "start": 15.353,
+   "end": 15.673
+  },
+  {
+   "text": "how",
+   "start": 16.093,
+   "end": 16.313
+  },
+  {
+   "text": "to",
+   "start": 16.413,
+   "end": 16.673
+  },
+  {
+   "text": "express",
+   "start": 16.733,
+   "end": 17.273
+  },
+  {
+   "text": "them.",
+   "start": 17.313,
+   "end": 17.513
+  },
+  {
+   "text": "Now,",
+   "start": 17.793,
+   "end": 17.893
+  },
+  {
+   "text": "imagine",
+   "start": 17.933,
+   "end": 18.253
+  },
+  {
+   "text": "that",
+   "start": 18.293,
+   "end": 18.393
+  },
+  {
+   "text": "boy",
+   "start": 18.453,
+   "end": 18.633
+  },
+  {
+   "text": "becoming",
+   "start": 18.673,
+   "end": 19.013
+  },
+  {
+   "text": "a",
+   "start": 19.053,
+   "end": 19.093
+  },
+  {
+   "text": "husband,",
+   "start": 19.133,
+   "end": 19.613
+  },
+  {
+   "text": "and",
+   "start": 19.913,
+   "end": 19.993
+  },
+  {
+   "text": "the",
+   "start": 20.033,
+   "end": 20.093
+  },
+  {
+   "text": "wife",
+   "start": 20.133,
+   "end": 20.353
+  },
+  {
+   "text": "asks,",
+   "start": 20.513,
+   "end": 20.913
+  },
+  {
+   "text": "\"What's",
+   "start": 21.453,
+   "end": 21.753
+  },
+  {
+   "text": "wrong?\"",
+   "start": 21.793,
+   "end": 22.133
+  },
+  {
+   "text": "And",
+   "start": 22.44,
+   "end": 22.52
+  },
+  {
+   "text": "he",
+   "start": 22.58,
+   "end": 22.66
+  },
+  {
+   "text": "replies,",
+   "start": 22.72,
+   "end": 23.24
+  },
+  {
+   "text": "\"Nothing.\"",
+   "start": 23.28,
+   "end": 24.54
+  },
+  {
+   "text": "Not",
+   "start": 24.827,
+   "end": 24.967
+  },
+  {
+   "text": "necessarily",
+   "start": 25.066,
+   "end": 25.467
+  },
+  {
+   "text": "because",
+   "start": 25.527,
+   "end": 25.787
+  },
+  {
+   "text": "he",
+   "start": 25.807,
+   "end": 25.867
+  },
+  {
+   "text": "doesn't",
+   "start": 25.907,
+   "end": 26.107
+  },
+  {
+   "text": "want",
+   "start": 26.147,
+   "end": 26.267
+  },
+  {
+   "text": "to",
+   "start": 26.327,
+   "end": 26.427
+  },
+  {
+   "text": "tell",
+   "start": 26.527,
+   "end": 26.787
+  },
+  {
+   "text": "her.",
+   "start": 26.827,
+   "end": 27.027
+  },
+  {
+   "text": "Sometimes",
+   "start": 27.34,
+   "end": 27.98
+  },
+  {
+   "text": "he",
+   "start": 28.4,
+   "end": 28.52
+  },
+  {
+   "text": "genuinely",
+   "start": 28.64,
+   "end": 28.98
+  },
+  {
+   "text": "doesn't",
+   "start": 29.04,
+   "end": 29.32
+  },
+  {
+   "text": "have",
+   "start": 29.4,
+   "end": 29.64
+  },
+  {
+   "text": "the",
+   "start": 29.7,
+   "end": 29.8
+  },
+  {
+   "text": "words",
+   "start": 29.92,
+   "end": 30.18
+  },
+  {
+   "text": "to",
+   "start": 30.22,
+   "end": 30.3
+  },
+  {
+   "text": "express",
+   "start": 30.34,
+   "end": 30.82
+  },
+  {
+   "text": "himself.",
+   "start": 30.84,
+   "end": 31.44
+  },
+  {
+   "text": "You",
+   "start": 31.747,
+   "end": 31.827
+  },
+  {
+   "text": "cannot",
+   "start": 31.867,
+   "end": 32.227
+  },
+  {
+   "text": "easily",
+   "start": 32.307,
+   "end": 32.567
+  },
+  {
+   "text": "communicate",
+   "start": 32.607,
+   "end": 33.027
+  },
+  {
+   "text": "emotions",
+   "start": 33.087,
+   "end": 33.647
+  },
+  {
+   "text": "that",
+   "start": 33.747,
+   "end": 33.827
+  },
+  {
+   "text": "you",
+   "start": 33.867,
+   "end": 33.967
+  },
+  {
+   "text": "do",
+   "start": 34.027,
+   "end": 34.127
+  },
+  {
+   "text": "not",
+   "start": 34.187,
+   "end": 34.387
+  },
+  {
+   "text": "understand",
+   "start": 34.447,
+   "end": 35.047
+  },
+  {
+   "text": "yourself.",
+   "start": 35.307,
+   "end": 35.947
+  },
+  {
+   "text": "Understanding",
+   "start": 36.247,
+   "end": 36.907
+  },
+  {
+   "text": "what",
+   "start": 36.947,
+   "end": 37.087
+  },
+  {
+   "text": "shaped",
+   "start": 37.147,
+   "end": 37.467
+  },
+  {
+   "text": "us",
+   "start": 37.547,
+   "end": 37.687
+  },
+  {
+   "text": "is",
+   "start": 37.847,
+   "end": 37.947
+  },
+  {
+   "text": "the",
+   "start": 37.987,
+   "end": 38.087
+  },
+  {
+   "text": "first",
+   "start": 38.227,
+   "end": 38.447
+  },
+  {
+   "text": "step",
+   "start": 38.507,
+   "end": 38.746
+  },
+  {
+   "text": "in",
+   "start": 39.207,
+   "end": 39.347
+  },
+  {
+   "text": "changing",
+   "start": 39.427,
+   "end": 39.887
+  },
+  {
+   "text": "what",
+   "start": 39.947,
+   "end": 40.067
+  },
+  {
+   "text": "we",
+   "start": 40.107,
+   "end": 40.246
+  },
+  {
+   "text": "pass",
+   "start": 40.306,
+   "end": 40.587
+  },
+  {
+   "text": "on",
+   "start": 40.686,
+   "end": 40.867
+  },
+  {
+   "text": "to",
+   "start": 41.127,
+   "end": 41.246
+  },
+  {
+   "text": "future",
+   "start": 41.306,
+   "end": 41.627
+  },
+  {
+   "text": "generations.",
+   "start": 41.687,
+   "end": 42.507
+  },
+  {
+   "text": "We",
+   "start": 42.813,
+   "end": 42.973
+  },
+  {
+   "text": "cannot",
+   "start": 43.073,
+   "end": 43.453
+  },
+  {
+   "text": "raise",
+   "start": 43.533,
+   "end": 43.893
+  },
+  {
+   "text": "emotionally",
+   "start": 43.993,
+   "end": 44.713
+  },
+  {
+   "text": "silent",
+   "start": 45.0,
+   "end": 45.42
+  },
+  {
+   "text": "boys,",
+   "start": 45.54,
+   "end": 45.92
+  },
+  {
+   "text": "expecting",
+   "start": 46.24,
+   "end": 46.8
+  },
+  {
+   "text": "them",
+   "start": 46.86,
+   "end": 47.04
+  },
+  {
+   "text": "to",
+   "start": 47.08,
+   "end": 47.18
+  },
+  {
+   "text": "be",
+   "start": 47.22,
+   "end": 47.36
+  },
+  {
+   "text": "emotionally",
+   "start": 47.62,
+   "end": 48.14
+  },
+  {
+   "text": "articulate",
+   "start": 48.34,
+   "end": 49.0
+  },
+  {
+   "text": "men.",
+   "start": 49.48,
+   "end": 49.7
+  }
+ ]
+}

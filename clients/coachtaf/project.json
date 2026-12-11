@@ -1,0 +1,76 @@
+{
+  "name": "Coach TAF — Raising emotionally articulate men",
+  "brief": "Talking-head edit for Coach TAF: best takes, word captions, shot-size cuts, SVG story graphics, ducked music, logo top-left.",
+  "website": "https://example.com/",
+  "format": "portrait",
+  "quality": "high",
+  "voice": "cgSgspJ2msm6clMCkdW9",
+  "speed": 1.0,
+  "stability": 0.0,
+  "music": true,
+  "model": "eleven_v3",
+  "scale": 1.3333333333333333,
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Hook",
+      "narration": "[softly] Coach TAF.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "music",
+      "file": "clients/coachtaf/audio/luminary.m4a",
+      "kind": "music"
+    },
+    {
+      "id": "whoosh",
+      "file": "audio/soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "pop",
+      "file": "audio/ui-pop.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "ding",
+      "file": "audio/message-ding.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "impact",
+      "file": "audio/cinematic-impact.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "edit",
+      "file": "clients/coachtaf/videos/coachtaf-edit2.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "person",
+      "file": "clients/coachtaf/videos/coachtaf-person3.webm",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "clients/coachtaf/audio/coachtaf-voice2.m4a",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "audio/bass-boom-hit.mp3",
+      "kind": "sound"
+    }
+  ],
+  "sounds": [],
+  "sourceProject": ""
+}

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Frameflow
+Comment=Website to video creator
+Exec=/home/gtechsources/.nvm/versions/node/v22.22.0/bin/node /home/gtechsources/Desktop/ad/scripts/desktop.mjs
+Path=/home/gtechsources/Desktop/ad
+Icon=video-x-generic
+Terminal=false
+Categories=AudioVideo;Video;

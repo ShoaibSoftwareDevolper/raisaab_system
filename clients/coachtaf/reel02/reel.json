@@ -1,0 +1,320 @@
+{
+ "fps": 30,
+ "brand": {
+  "font": {
+   "family": "Poppins",
+   "files": [
+    [
+     "Poppins-SemiBold.ttf",
+     600
+    ],
+    [
+     "Poppins-Bold.ttf",
+     700
+    ],
+    [
+     "Poppins-ExtraBold.ttf",
+     800
+    ]
+   ]
+  },
+  "accent": "#E4B430",
+  "text": "#FFFFFF",
+  "extraFonts": [
+   {
+    "family": "Inter",
+    "file": "Inter.ttf",
+    "weight": 500
+   }
+  ]
+ },
+ "camera": {
+  "shots": [
+   1.0,
+   1.12,
+   1.03,
+   1.15,
+   1.05,
+   1.12,
+   1.0,
+   1.14,
+   1.06,
+   1.02,
+   1.15,
+   1.05,
+   1.1,
+   1.02,
+   1.14,
+   1.06,
+   1.1,
+   1.18
+  ],
+  "strength": 0.55,
+  "push": 1.05,
+  "blurEvery": 3
+ },
+ "bigwords": [
+  {
+   "at": "the grief",
+   "until": "he doesnt -0.05",
+   "y": 1040,
+   "lines": [
+    [
+     "the",
+     "text",
+     110
+    ],
+    [
+     "grief",
+     "accent",
+     260
+    ]
+   ]
+  },
+  {
+   "at": "not everything",
+   "until": "a man grieves -0.05",
+   "y": 1080,
+   "lines": [
+    [
+     "not",
+     "text",
+     130
+    ],
+    [
+     "everything",
+     "accent",
+     165
+    ]
+   ]
+  },
+  {
+   "at": "long before",
+   "until": "end:my divorce +0.2",
+   "y": 1080,
+   "lines": [
+    [
+     "long before",
+     "accent",
+     150
+    ],
+    [
+     "my divorce",
+     "text",
+     130
+    ]
+   ]
+  },
+  {
+   "at": "carrying pain",
+   "until": "stop -0.02",
+   "y": 1050,
+   "lines": [
+    [
+     "carrying",
+     "text",
+     150
+    ],
+    [
+     "pain",
+     "accent",
+     250
+    ]
+   ]
+  },
+  {
+   "at": "deepest wound",
+   "until": "end:deepest wound +0.08",
+   "y": 1060,
+   "lines": [
+    [
+     "deepest",
+     "accent",
+     190
+    ],
+    [
+     "wound",
+     "text",
+     190
+    ]
+   ]
+  },
+  {
+   "at": "healing -0.05",
+   "until": "from -0.04",
+   "y": 1100,
+   "lines": [
+    [
+     "healing",
+     "accent",
+     220
+    ]
+   ]
+  }
+ ],
+ "captions": {
+  "y": 1215,
+  "spell": {
+   "realized": "realised",
+   "recognizing": "recognising"
+  },
+  "key": [
+   "grief",
+   "name",
+   "died",
+   "marriage",
+   "pain",
+   "children",
+   "shame",
+   "future",
+   "divorce",
+   "relied",
+   "responsibility",
+   "going",
+   "inside",
+   "endure",
+   "recognizing",
+   "wound",
+   "wasnt",
+   "surviving",
+   "healing",
+   "everything",
+   "dangers"
+  ]
+ },
+ "scenes": [],
+ "audio": {
+  "voice": "voice",
+  "music": {
+   "asset": "music",
+   "trackAt": 111.0,
+   "alignTo": "because#2",
+   "levels": [
+    [
+     0,
+     0.1,
+     0.16
+    ],
+    [
+     "because -0.2",
+     0.1,
+     0.16
+    ],
+    [
+     "the loss of my marriage -0.2",
+     0.07,
+     0.12
+    ],
+    [
+     "but what i -0.2",
+     0.1,
+     0.16
+    ],
+    [
+     "you can be -0.2",
+     0.08,
+     0.13
+    ],
+    [
+     "because#2 -0.3",
+     0.11,
+     0.18
+    ]
+   ]
+  },
+  "auto": {
+   "cutWhoosh": {
+    "asset": "whoosh",
+    "every": 3,
+    "v": 0.12
+   },
+   "bigwordPop": {
+    "asset": "pop",
+    "v": 0.22
+   }
+  },
+  "sfx": [
+   {
+    "asset": "boom",
+    "at": "healing -0.05",
+    "v": 0.45
+   },
+   {
+    "asset": "whoosh",
+    "at": "long before -0.3",
+    "v": 0.16
+   }
+  ]
+ },
+ "end": {
+  "hold": 2.5,
+  "fade": 2.5
+ },
+ "cornerLogo": {
+  "width": 250,
+  "right": 40,
+  "top": 56,
+  "viewBox": [
+   423,
+   246
+  ],
+  "lines": [
+   {
+    "d": "M155.5 81.5 H13.5 V197.5 H81.5 M339.5 197.5 H406.5 V81.5 H264.5",
+    "color": "#FFFFFF",
+    "width": 3
+   }
+  ],
+  "images": [
+   {
+    "src": "assets/clients/coachtaf/logo-animation/01-phoenix-gold.svg",
+    "x": 152,
+    "y": 15,
+    "w": 117,
+    "h": 88.6
+   },
+   {
+    "src": "assets/clients/coachtaf/logo-animation/04-wordmark-COACH-TAF-full.svg",
+    "x": 34,
+    "y": 118.5,
+    "w": 353,
+    "h": 42.1,
+    "white": true,
+    "clipW": 237.5
+   },
+   {
+    "src": "assets/clients/coachtaf/logo-animation/03-word-TAF-gold.svg",
+    "x": 275.7,
+    "y": 118.5,
+    "w": 111.3,
+    "h": 42.1
+   }
+  ],
+  "texts": [
+   {
+    "x": 102,
+    "y": 207,
+    "len": 221,
+    "size": 23.4,
+    "font": "Inter",
+    "weight": 500,
+    "parts": [
+     [
+      "IT\u2019S ",
+      "#FFFFFF"
+     ],
+     [
+      "YOUR",
+      "#E4B532"
+     ],
+     [
+      " TIME",
+      "#FFFFFF"
+     ]
+    ]
+   }
+  ],
+  "shadow": true
+ },
+ "shade": false
+}

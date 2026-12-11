@@ -1,0 +1,24 @@
+{
+  "source": "public/refrence_videos/WhatsApp Video 2026-12-09 at 5.28.21 PM.mp4",
+  "selectedStyle": "clean-explainer",
+  "observed": [
+    "Speaker shrinks into a card while the explanation occupies the surrounding space.",
+    "Objects and labels enter on the relevant narrated idea.",
+    "The speaker returns to full frame for the personal point."
+  ],
+  "applied": [
+    "Dark charcoal/brass palette with Inter bold, appropriate to Coach TAF.",
+    "Marriage branches into sleep, focus, health and children exactly as spoken.",
+    "Three options reveal in sequence: repair the marriage, navigate separation, rebuild life.",
+    "Generated realistic compass is a symbolic navigation object only.",
+    "User-supplied chess rooks support business problem solving and decisions.",
+    "User-supplied embroidered heart accompanies repairing the marriage."
+  ],
+  "excluded": [
+    "Reference branding, exact scenes, source audio and medical imagery.",
+    "Unrelated PNGs from the shared object pack.",
+    "Generated people or invented family memories."
+  ],
+  "referenceLearning": "Agent-authored observation and reusable presets; no model training or extra LLM API.",
+  "previewStatus": "Completed: two pre-render contact sheets and six actual final-MP4 frames inspected. QA passed. Final link in README."
+}

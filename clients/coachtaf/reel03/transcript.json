@@ -1,0 +1,1365 @@
+{
+ "text": "What do divorce men know that married men don't? Sometimes it's the value of the things they once considered ordinary. Coming home to your family, hearing your children playing in the next room, sitting around the dinner table together, even the little interruptions you once found frustrating. Divorce can change your relationship with all of these things. And one of the things that hindsight gives you is this ability to distinguish between what you thought was important and what actually is important. And one of the things that hindsight gives you is this ability to distinguish between what you thought was important and what was important. You can spend years working hard to give your family a better life. Without realizing how little of your life you're actually sharing with them. You can become so focused on providing for your family that you forget to be present with them. And there's a profound difference between the two. And if you're married, ask yourself this question. What am I taking for granted today that I would give almost anything to have back tomorrow? Don't wait until something becomes a memory before you recognize its value.",
+ "language": "en",
+ "model": "small.en",
+ "words": [
+  {
+   "text": "What",
+   "start": 0.24,
+   "end": 0.86,
+   "type": "word",
+   "p": 0.5
+  },
+  {
+   "text": "do",
+   "start": 0.86,
+   "end": 1.08,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "divorce",
+   "start": 1.08,
+   "end": 1.42,
+   "type": "word",
+   "p": 0.75
+  },
+  {
+   "text": "men",
+   "start": 1.42,
+   "end": 1.64,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "know",
+   "start": 1.64,
+   "end": 1.98,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "that",
+   "start": 1.98,
+   "end": 2.76,
+   "type": "word",
+   "p": 0.89
+  },
+  {
+   "text": "married",
+   "start": 2.76,
+   "end": 3.22,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "men",
+   "start": 3.22,
+   "end": 3.58,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "don't?",
+   "start": 3.58,
+   "end": 4.46,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "Sometimes",
+   "start": 4.86,
+   "end": 5.51,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "it's",
+   "start": 5.51,
+   "end": 6.3,
+   "type": "word",
+   "p": 0.79
+  },
+  {
+   "text": "the",
+   "start": 6.3,
+   "end": 6.46,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "value",
+   "start": 6.46,
+   "end": 6.8,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "of",
+   "start": 6.8,
+   "end": 7.22,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "the",
+   "start": 7.22,
+   "end": 7.44,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "things",
+   "start": 7.44,
+   "end": 7.84,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "they",
+   "start": 7.84,
+   "end": 8.08,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "once",
+   "start": 8.08,
+   "end": 8.6,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "considered",
+   "start": 8.6,
+   "end": 9.3,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "ordinary.",
+   "start": 9.3,
+   "end": 10.1,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "Coming",
+   "start": 10.82,
+   "end": 11.02,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "home",
+   "start": 11.02,
+   "end": 11.26,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 11.26,
+   "end": 11.44,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "your",
+   "start": 11.44,
+   "end": 11.6,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "family,",
+   "start": 11.6,
+   "end": 11.96,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "hearing",
+   "start": 12.8,
+   "end": 13.1,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "your",
+   "start": 13.1,
+   "end": 13.32,
+   "type": "word",
+   "p": 0.86
+  },
+  {
+   "text": "children",
+   "start": 13.32,
+   "end": 13.56,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "playing",
+   "start": 13.56,
+   "end": 13.98,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "in",
+   "start": 13.98,
+   "end": 14.38,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "the",
+   "start": 14.38,
+   "end": 14.5,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "next",
+   "start": 14.5,
+   "end": 14.76,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "room,",
+   "start": 14.76,
+   "end": 15.22,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "sitting",
+   "start": 15.98,
+   "end": 16.28,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "around",
+   "start": 16.28,
+   "end": 16.7,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "the",
+   "start": 16.7,
+   "end": 16.88,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "dinner",
+   "start": 16.88,
+   "end": 17.06,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "table",
+   "start": 17.06,
+   "end": 17.44,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "together,",
+   "start": 17.44,
+   "end": 18.1,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "even",
+   "start": 18.64,
+   "end": 19.0,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "the",
+   "start": 19.0,
+   "end": 19.2,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "little",
+   "start": 19.2,
+   "end": 19.54,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "interruptions",
+   "start": 19.54,
+   "end": 20.34,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "you",
+   "start": 20.34,
+   "end": 20.46,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "once",
+   "start": 20.46,
+   "end": 20.72,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "found",
+   "start": 20.72,
+   "end": 21.06,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "frustrating.",
+   "start": 21.06,
+   "end": 21.76,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "Divorce",
+   "start": 23.02,
+   "end": 23.3,
+   "type": "word",
+   "p": 0.95
+  },
+  {
+   "text": "can",
+   "start": 23.3,
+   "end": 24.18,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "change",
+   "start": 24.18,
+   "end": 24.62,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "your",
+   "start": 24.62,
+   "end": 24.84,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "relationship",
+   "start": 24.84,
+   "end": 25.36,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "with",
+   "start": 25.36,
+   "end": 25.88,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "all",
+   "start": 25.88,
+   "end": 26.24,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "of",
+   "start": 26.24,
+   "end": 26.4,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "these",
+   "start": 26.4,
+   "end": 26.64,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "things.",
+   "start": 26.64,
+   "end": 27.02,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "And",
+   "start": 27.02,
+   "end": 27.6,
+   "type": "word",
+   "p": 0.14
+  },
+  {
+   "text": "one",
+   "start": 27.6,
+   "end": 27.88,
+   "type": "word",
+   "p": 0.89
+  },
+  {
+   "text": "of",
+   "start": 27.88,
+   "end": 28.0,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "the",
+   "start": 28.0,
+   "end": 28.16,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "things",
+   "start": 28.16,
+   "end": 28.42,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "that",
+   "start": 28.42,
+   "end": 28.76,
+   "type": "word",
+   "p": 0.95
+  },
+  {
+   "text": "hindsight",
+   "start": 28.76,
+   "end": 28.96,
+   "type": "word",
+   "p": 0.94
+  },
+  {
+   "text": "gives",
+   "start": 28.96,
+   "end": 29.42,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "you",
+   "start": 29.42,
+   "end": 29.7,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "is",
+   "start": 29.7,
+   "end": 29.98,
+   "type": "word",
+   "p": 0.92
+  },
+  {
+   "text": "this",
+   "start": 29.98,
+   "end": 30.2,
+   "type": "word",
+   "p": 0.61
+  },
+  {
+   "text": "ability",
+   "start": 30.2,
+   "end": 30.6,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "to",
+   "start": 30.6,
+   "end": 31.16,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "distinguish",
+   "start": 31.16,
+   "end": 31.58,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "between",
+   "start": 31.58,
+   "end": 32.12,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "what",
+   "start": 32.76,
+   "end": 33.12,
+   "type": "word",
+   "p": 0.79
+  },
+  {
+   "text": "you",
+   "start": 33.12,
+   "end": 33.28,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "thought",
+   "start": 33.28,
+   "end": 33.76,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "was",
+   "start": 33.76,
+   "end": 34.2,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "important",
+   "start": 34.2,
+   "end": 34.56,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "and",
+   "start": 34.56,
+   "end": 34.98,
+   "type": "word",
+   "p": 0.81
+  },
+  {
+   "text": "what",
+   "start": 34.98,
+   "end": 35.16,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "actually",
+   "start": 35.16,
+   "end": 35.6,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "is",
+   "start": 35.6,
+   "end": 35.92,
+   "type": "word",
+   "p": 0.91
+  },
+  {
+   "text": "important.",
+   "start": 35.92,
+   "end": 36.48,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "And",
+   "start": 37.87,
+   "end": 38.01,
+   "type": "word",
+   "p": 0.94
+  },
+  {
+   "text": "one",
+   "start": 38.01,
+   "end": 38.28,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "of",
+   "start": 38.28,
+   "end": 38.42,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "the",
+   "start": 38.42,
+   "end": 38.58,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "things",
+   "start": 38.58,
+   "end": 38.78,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "that",
+   "start": 38.78,
+   "end": 39.0,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "hindsight",
+   "start": 39.0,
+   "end": 39.42,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "gives",
+   "start": 39.42,
+   "end": 39.88,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "you",
+   "start": 39.88,
+   "end": 40.28,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "is",
+   "start": 40.28,
+   "end": 41.3,
+   "type": "word",
+   "p": 0.88
+  },
+  {
+   "text": "this",
+   "start": 41.3,
+   "end": 41.5,
+   "type": "word",
+   "p": 0.95
+  },
+  {
+   "text": "ability",
+   "start": 41.5,
+   "end": 41.94,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 41.94,
+   "end": 42.48,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "distinguish",
+   "start": 42.48,
+   "end": 42.9,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "between",
+   "start": 42.9,
+   "end": 43.58,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "what",
+   "start": 44.26,
+   "end": 44.62,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "you",
+   "start": 44.62,
+   "end": 44.74,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "thought",
+   "start": 44.74,
+   "end": 44.96,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "was",
+   "start": 44.96,
+   "end": 45.1,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "important",
+   "start": 45.1,
+   "end": 45.44,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "and",
+   "start": 45.44,
+   "end": 45.88,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "what",
+   "start": 45.88,
+   "end": 46.18,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "was",
+   "start": 46.18,
+   "end": 46.64,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "important.",
+   "start": 46.64,
+   "end": 47.18,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "You",
+   "start": 47.78,
+   "end": 48.02,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "can",
+   "start": 48.02,
+   "end": 48.18,
+   "type": "word",
+   "p": 0.43
+  },
+  {
+   "text": "spend",
+   "start": 48.18,
+   "end": 48.44,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "years",
+   "start": 48.44,
+   "end": 48.8,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "working",
+   "start": 48.8,
+   "end": 49.16,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "hard",
+   "start": 49.16,
+   "end": 49.54,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "to",
+   "start": 49.54,
+   "end": 49.72,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "give",
+   "start": 49.72,
+   "end": 49.88,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "your",
+   "start": 49.88,
+   "end": 50.06,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "family",
+   "start": 50.06,
+   "end": 50.58,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "a",
+   "start": 50.58,
+   "end": 51.3,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "better",
+   "start": 51.3,
+   "end": 51.56,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "life.",
+   "start": 51.56,
+   "end": 52.18,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "Without",
+   "start": 53.1,
+   "end": 53.74,
+   "type": "word",
+   "p": 0.49
+  },
+  {
+   "text": "realizing",
+   "start": 53.74,
+   "end": 54.22,
+   "type": "word",
+   "p": 0.92
+  },
+  {
+   "text": "how",
+   "start": 54.22,
+   "end": 54.8,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "little",
+   "start": 54.8,
+   "end": 55.06,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "of",
+   "start": 55.06,
+   "end": 55.3,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "your",
+   "start": 55.3,
+   "end": 55.42,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "life",
+   "start": 55.42,
+   "end": 55.76,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "you're",
+   "start": 55.76,
+   "end": 56.28,
+   "type": "word",
+   "p": 0.91
+  },
+  {
+   "text": "actually",
+   "start": 56.28,
+   "end": 56.6,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "sharing",
+   "start": 56.6,
+   "end": 56.96,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "with",
+   "start": 56.96,
+   "end": 57.3,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "them.",
+   "start": 57.3,
+   "end": 57.6,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "You",
+   "start": 58.08,
+   "end": 58.34,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "can",
+   "start": 58.34,
+   "end": 58.46,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "become",
+   "start": 58.46,
+   "end": 58.7,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "so",
+   "start": 58.7,
+   "end": 58.94,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "focused",
+   "start": 58.94,
+   "end": 59.26,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "on",
+   "start": 59.26,
+   "end": 59.46,
+   "type": "word",
+   "p": 0.93
+  },
+  {
+   "text": "providing",
+   "start": 59.46,
+   "end": 59.84,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "for",
+   "start": 59.84,
+   "end": 60.16,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "your",
+   "start": 60.16,
+   "end": 60.3,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "family",
+   "start": 60.3,
+   "end": 60.76,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "that",
+   "start": 60.76,
+   "end": 61.9,
+   "type": "word",
+   "p": 0.73
+  },
+  {
+   "text": "you",
+   "start": 61.9,
+   "end": 62.1,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "forget",
+   "start": 62.1,
+   "end": 62.38,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "to",
+   "start": 62.38,
+   "end": 62.62,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "be",
+   "start": 62.62,
+   "end": 62.74,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "present",
+   "start": 62.74,
+   "end": 63.1,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "with",
+   "start": 63.1,
+   "end": 63.36,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "them.",
+   "start": 63.36,
+   "end": 63.62,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "And",
+   "start": 64.2,
+   "end": 64.3,
+   "type": "word",
+   "p": 0.89
+  },
+  {
+   "text": "there's",
+   "start": 64.3,
+   "end": 64.56,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "a",
+   "start": 64.56,
+   "end": 64.68,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "profound",
+   "start": 64.68,
+   "end": 65.04,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "difference",
+   "start": 65.04,
+   "end": 65.42,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "between",
+   "start": 65.42,
+   "end": 65.84,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "the",
+   "start": 65.84,
+   "end": 66.02,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "two.",
+   "start": 66.02,
+   "end": 66.26,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "And",
+   "start": 66.82,
+   "end": 66.92,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "if",
+   "start": 66.92,
+   "end": 67.08,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "you're",
+   "start": 67.08,
+   "end": 67.26,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "married,",
+   "start": 67.26,
+   "end": 67.6,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "ask",
+   "start": 68.18,
+   "end": 68.78,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "yourself",
+   "start": 68.78,
+   "end": 69.1,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "this",
+   "start": 69.1,
+   "end": 69.36,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "question.",
+   "start": 69.36,
+   "end": 69.82,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "What",
+   "start": 71.18,
+   "end": 71.32,
+   "type": "word",
+   "p": 0.74
+  },
+  {
+   "text": "am",
+   "start": 71.32,
+   "end": 71.54,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "I",
+   "start": 71.54,
+   "end": 71.7,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "taking",
+   "start": 71.7,
+   "end": 71.94,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "for",
+   "start": 71.94,
+   "end": 72.18,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "granted",
+   "start": 72.18,
+   "end": 72.48,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "today",
+   "start": 72.48,
+   "end": 72.98,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "that",
+   "start": 72.98,
+   "end": 74.02,
+   "type": "word",
+   "p": 0.78
+  },
+  {
+   "text": "I",
+   "start": 74.02,
+   "end": 74.32,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "would",
+   "start": 74.32,
+   "end": 74.52,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "give",
+   "start": 74.52,
+   "end": 74.84,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "almost",
+   "start": 74.84,
+   "end": 75.36,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "anything",
+   "start": 75.36,
+   "end": 75.88,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 75.88,
+   "end": 76.24,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "have",
+   "start": 76.24,
+   "end": 76.48,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "back",
+   "start": 76.48,
+   "end": 76.84,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "tomorrow?",
+   "start": 76.84,
+   "end": 77.44,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "Don't",
+   "start": 77.44,
+   "end": 78.66,
+   "type": "word",
+   "p": 0.92
+  },
+  {
+   "text": "wait",
+   "start": 78.66,
+   "end": 78.78,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "until",
+   "start": 78.78,
+   "end": 79.06,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "something",
+   "start": 79.06,
+   "end": 79.38,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "becomes",
+   "start": 79.38,
+   "end": 79.8,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "a",
+   "start": 79.8,
+   "end": 80.1,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "memory",
+   "start": 80.1,
+   "end": 80.4,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "before",
+   "start": 80.4,
+   "end": 80.82,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "you",
+   "start": 80.82,
+   "end": 81.0,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "recognize",
+   "start": 81.0,
+   "end": 81.5,
+   "type": "word",
+   "p": 0.82
+  },
+  {
+   "text": "its",
+   "start": 81.5,
+   "end": 81.84,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "value.",
+   "start": 81.84,
+   "end": 82.2,
+   "type": "word",
+   "p": 0.99
+  }
+ ]
+}

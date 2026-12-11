@@ -1,0 +1,394 @@
+{
+  "id": "96bbc9a1-0f69-472a-847a-dae16ce27085",
+  "createdAt": "2026-11-25T13:01:34.010Z",
+  "updatedAt": "2026-11-25T13:16:25.614Z",
+  "options": {
+    "name": "Mahliv Software — MAISON SÉLUNE",
+    "prompt": "Vertical Instagram ad for Mahliv Software showcasing the MAISON SÉLUNE perfume website, with a DM PERFUME call to action. No price shown.",
+    "url": "https://perfumemockuplandingpage.vercel.app/",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1,
+    "stability": 0,
+    "music": true,
+    "permission": true,
+    "model": "eleven_v3",
+    "scale": 2
+  },
+  "status": "done",
+  "progress": 100,
+  "message": "Your video is ready to watch and download.",
+  "assets": [
+    {
+      "id": "desktop",
+      "file": "afb33e67-5f0f-4ac0-91f2-b006c8d4e100.mp4",
+      "name": "maison-selune-desktop-glide.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "mobile",
+      "file": "c1253499-167c-4753-9555-5c3075d2b534.mp4",
+      "name": "maison-selune-mobile-glide.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "retreat",
+      "file": "2e2bd1b4-5346-476d-870e-2b456775b633.png",
+      "name": "Maison Sélune_ Quiet Luxury Retreat.png",
+      "kind": "reference"
+    },
+    {
+      "id": "stonebound",
+      "file": "4bb34f52-771d-4ff1-a3bc-f20d77314f8f.png",
+      "name": "Stonebound Elegance and Maison Sélune.png",
+      "kind": "reference"
+    },
+    {
+      "id": "stilllife",
+      "file": "5bde2c93-b367-446f-85c3-f5883335a510.png",
+      "name": "Maison Sélune Perfume Still Life.png",
+      "kind": "reference"
+    },
+    {
+      "id": "softlight",
+      "file": "7ff77def-cc38-4ad8-8e21-83093dac3b1f.png",
+      "name": "Maison Sélune in Soft Light.png",
+      "kind": "reference"
+    },
+    {
+      "id": "cutoutFull",
+      "file": "142448e1-b63a-419f-a767-be52c9f65184.png",
+      "name": "Maison Sélune Editorial Portrait.png",
+      "kind": "reference"
+    },
+    {
+      "id": "cutoutBust",
+      "file": "1dd7300b-2086-4c97-bffb-6e9cf1094d88.png",
+      "name": "Minimalist Fragrance Model Portrait.png",
+      "kind": "reference"
+    },
+    {
+      "id": "studio",
+      "file": "5b611db8-e4de-4bc9-a243-fa642b1eabf9.png",
+      "name": "Warm Anthracite Stone Studio.png",
+      "kind": "background"
+    },
+    {
+      "id": "mahliv",
+      "file": "c2ef0111-20c4-4877-8f88-de10292774a2.png",
+      "name": "mahliv-software.png",
+      "kind": "logo"
+    },
+    {
+      "id": "laptopBg",
+      "file": "32283896-58da-4006-97ae-be0665e30a79.png",
+      "name": "Maison Sélune Laptop in Desert Light.png",
+      "kind": "background"
+    },
+    {
+      "id": "laptopOverlay",
+      "file": "7a89c4bf-10bd-4ecd-b5c8-070710a499d9.png",
+      "name": "laptop-screen-overlay.png",
+      "kind": "background"
+    },
+    {
+      "id": "phoneBg",
+      "file": "830bcc49-b209-4819-87df-6ee75e4e0ebc.png",
+      "name": "Maison Sélune Perfume Editorial.png",
+      "kind": "background"
+    },
+    {
+      "id": "phoneOverlay",
+      "file": "3d91402b-faf1-4416-94ea-c79dbd83a283.png",
+      "name": "phone-screen-overlay.png",
+      "kind": "background"
+    },
+    {
+      "id": "disco",
+      "file": "ea984999-e38d-4e55-b566-e7c23d90573f.mp3",
+      "name": "disco-bass-groove.mp3",
+      "kind": "music"
+    },
+    {
+      "id": "swoosh",
+      "file": "fd4e0be5-a823-45bf-9409-351ea9c129f6.mp3",
+      "name": "text-swoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "skyVideo",
+      "file": "bae31450-4427-4bb5-91da-3ad1218e4d1e.mp4",
+      "name": "mahliv-night-sky.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "modelVideo",
+      "file": "9eaad01c-40b3-4c6b-b345-54b5e0d28f30.mp4",
+      "name": "model-question.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "chairBg",
+      "file": "8c6fb13b-1e8e-4547-bc0e-80e6546c88e6.png",
+      "name": "Grey Leather Chair with Laptop Presentation.png",
+      "kind": "background"
+    },
+    {
+      "id": "chairOverlay",
+      "file": "ebffd05d-d413-434f-8add-d7b1ef62037d.png",
+      "name": "chair-laptop-screen-overlay.png",
+      "kind": "background"
+    },
+    {
+      "id": "whoosh",
+      "file": "bb382845-8f48-4006-8170-58bb054a73db.mp3",
+      "name": "bass-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "96f88645-6125-48b1-b691-39e8a2283892.mp3",
+      "name": "bass-boom-hit.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "desktopStill",
+      "file": "10b9b5a3-dd09-44e2-ab1a-1761dcb104f8.png",
+      "name": "maison-selune-desktop-hero-still.png",
+      "kind": "reference"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Hook",
+      "narration": "[curious] Starting a perfume brand?",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-0.mp3",
+      "subtitles": [
+        {
+          "text": "[curious] Starting a perfume brand?",
+          "start": 0,
+          "end": 1.36
+        }
+      ]
+    },
+    {
+      "id": "mahliv",
+      "kind": "intro",
+      "title": "Mahliv Software",
+      "narration": "[warmly] Look what we built for Maison Sélune.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-1.mp3",
+      "subtitles": [
+        {
+          "text": "[warmly] Look what we built for Maison",
+          "start": 0,
+          "end": 1.56
+        },
+        {
+          "text": "Sélune.",
+          "start": 1.56,
+          "end": 2.24
+        }
+      ]
+    },
+    {
+      "id": "concept",
+      "kind": "intro",
+      "title": "Website concept",
+      "narration": "[proudly] A website that feels every bit as luxurious as the fragrance itself.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 5.175918,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-2.mp3",
+      "subtitles": [
+        {
+          "text": "[proudly] A website that feels every bit",
+          "start": 0,
+          "end": 1.813
+        },
+        {
+          "text": "as luxurious as the fragrance itself.",
+          "start": 1.813,
+          "end": 4.16
+        }
+      ]
+    },
+    {
+      "id": "tour",
+      "kind": "intro",
+      "title": "Desktop tour",
+      "narration": "[admiring] An editorial hero. A collection presented like a gallery. Journal stories, a signature campaign, and a clear call to action.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 10.870612,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-5.mp3",
+      "subtitles": [
+        {
+          "text": "[admiring] An editorial hero. A collection presented",
+          "start": 0,
+          "end": 3.472
+        },
+        {
+          "text": "like a gallery. Journal stories, a signature",
+          "start": 3.472,
+          "end": 6.871
+        },
+        {
+          "text": "campaign, and a clear call to action.",
+          "start": 6.871,
+          "end": 9.76
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "kind": "intro",
+      "title": "Mobile",
+      "narration": "[delighted] And every detail feels just as refined on mobile.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 5,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-6.mp3",
+      "subtitles": [
+        {
+          "text": "[delighted] And every detail feels just as",
+          "start": 0,
+          "end": 1.97
+        },
+        {
+          "text": "refined on mobile.",
+          "start": 1.97,
+          "end": 3.04
+        }
+      ]
+    },
+    {
+      "id": "presence",
+      "kind": "intro",
+      "title": "Aesthetic",
+      "narration": "[confidently] A digital presence that earns trust, commands attention, and speaks with quiet authority.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 6.769388,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-7.mp3",
+      "subtitles": [
+        {
+          "text": "[confidently] A digital presence that earns trust,",
+          "start": 0,
+          "end": 2.453
+        },
+        {
+          "text": "commands attention, and speaks with quiet authority.",
+          "start": 2.453,
+          "end": 6.24
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "kind": "intro",
+      "title": "Call to action",
+      "narration": "[passionately] Your brand deserves better. [warmly] Send us a message with the word, perfume, and let's begin.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 9,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-9.mp3",
+      "subtitles": [
+        {
+          "text": "[passionately] Your brand deserves better. [warmly] Send",
+          "start": 0,
+          "end": 2.293
+        },
+        {
+          "text": "us a message with the word, perfume,",
+          "start": 2.293,
+          "end": 4.2
+        },
+        {
+          "text": "and let's begin.",
+          "start": 4.2,
+          "end": 5.2
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "time": "2026-11-25T13:01:34.366Z",
+      "text": "Generating narration 1 of 7"
+    },
+    {
+      "time": "2026-11-25T13:01:34.417Z",
+      "text": "Generating narration 2 of 7"
+    },
+    {
+      "time": "2026-11-25T13:01:34.463Z",
+      "text": "Generating narration 3 of 7"
+    },
+    {
+      "time": "2026-11-25T13:01:34.509Z",
+      "text": "Generating narration 4 of 7"
+    },
+    {
+      "time": "2026-11-25T13:01:34.555Z",
+      "text": "Generating narration 5 of 7"
+    },
+    {
+      "time": "2026-11-25T13:01:34.604Z",
+      "text": "Generating narration 6 of 7"
+    },
+    {
+      "time": "2026-11-25T13:01:34.651Z",
+      "text": "Generating narration 7 of 7"
+    },
+    {
+      "time": "2026-11-25T13:01:34.699Z",
+      "text": "Preparing the video composition"
+    },
+    {
+      "time": "2026-11-25T13:16:25.203Z",
+      "text": "Optimizing MP4 playback and checking the finished file"
+    },
+    {
+      "time": "2026-11-25T13:16:25.612Z",
+      "text": "Your video is ready to watch and download."
+    }
+  ],
+  "sounds": [],
+  "composition": {
+    "entry": "video/Root.tsx",
+    "id": "AgentVideo"
+  },
+  "output": "final.mp4"
+}

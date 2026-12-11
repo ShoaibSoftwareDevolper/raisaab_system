@@ -1,0 +1,51 @@
+{
+  "request": "Centre coach, controlled zoom-in/out cuts, lower crisp text with hair occlusion, Instagram music research, quick sequential render.",
+  "sourceUnchanged": "v3 cut and Hable highlight grade; 2316 frames, 77.2 s. Existing exact-cut RVM/MediaPipe matte reused.",
+  "framing": {
+    "zoom": 1.12,
+    "x": -32,
+    "y": -75
+  },
+  "text": {
+    "y": 750,
+    "size": 190,
+    "sharp": true,
+    "note": "Words were too high in v3; lower placement now intersects hair. No text blur or continuous scale drift.",
+    "maxWidth": 810
+  },
+  "music": {
+    "selected": "Echo Sax End",
+    "file": "public/assets/clients/coachtaf/audio/echo-sax-end.mp3",
+    "trackAt": 48.9,
+    "provenance": "Existing user-supplied client track already used in Reel 04. No Instagram ripping or new download.",
+    "searchLimitation": "Direct instagram.com queries returned no indexed matching reels; indirect sources confirm Reels use, not a verified current trend or a specific coaching reel audition.",
+    "sources": [
+      "https://clipmusic.ai/song/echo-sax-end-caleb-arredondo-76ba1wn",
+      "https://www.youtube.com/channel/UCtJb4UZOyuCnsGI5pL37FgQ"
+    ]
+  },
+  "status": "complete-ready-for-review",
+  "checks": {
+    "javascriptTests": 15,
+    "typecheck": "pass",
+    "styleCheck": "pass",
+    "maskPreview": "three final positions inspected; lower hair overlap and crop-safe width"
+  },
+  "project": "5d72099c-d8f1-4d26-8a34-21de4fda780b",
+  "renderProfile": {
+    "workers": 1,
+    "threads": 1,
+    "x264Preset": "fast",
+    "crf": 14,
+    "resolution": "1080x1920"
+  },
+  "previewFile": "review-v4/mask-preview.jpg",
+  "recovery": {
+    "reason": "Original command ended with exit 143 after four complete picture chunks.",
+    "script": "review-v4/resume-render.py",
+    "reusedPictureFrames": 1800,
+    "validation": "Each reused chunk checked with ffprobe packet count; remaining media rendered with the same project, settings and one worker."
+  },
+  "url": "http://127.0.0.1:3400/?video=5d72099c-d8f1-4d26-8a34-21de4fda780b",
+  "qaPass": true
+}

@@ -1,0 +1,12 @@
+import {z} from 'zod';
+export const optionsSchema = z.object({url:z.string().url().max(2000),prompt:z.string().min(10).max(6000),name:z.string().min(1).max(100),mode:z.enum(['live','demo','agent']),format:z.enum(['landscape','portrait']),quality:z.enum(['standard','high']),voice:z.string().regex(/^[a-zA-Z0-9_-]{1,100}$/),speed:z.number().min(.7).max(1.2),stability:z.number().min(0).max(1),music:z.boolean(),permission:z.literal(true),model:z.string().max(60).optional(),style:z.number().min(0).max(1).optional(),scale:z.number().min(1).max(2).optional()});
+export type Options = z.infer<typeof optionsSchema>;
+export const sceneSchema = z.object({id:z.string().max(80),kind:z.enum(['intro','website','image','outro']),title:z.string().min(1).max(100),narration:z.string().min(1).max(1800),captureId:z.string().max(80),assetId:z.string().max(100),callout:z.string().max(100),duration:z.number().min(3).max(90),zoom:z.number().min(1).max(1.35),slowMotion:z.boolean()});
+export const scenesSchema = z.array(sceneSchema).min(2).max(16);
+export type Scene = z.infer<typeof sceneSchema> & {audio?:string; subtitles?:{text:string;start:number;end:number}[]};
+export type SoundCue = {file:string;start:number;duration:number;volume:number};
+export type Asset = {id:string; file:string;name:string;kind:'reference'|'background'|'logo'|'music'|'video'|'sound'};
+export type Capture = {id:string;url:string;title:string;text:string;screenshot:string;video:string;duration:number;contentStart?:number;actions:string[]};
+export type Status = 'queued'|'exploring'|'analyzing'|'review'|'render_queued'|'narrating'|'rendering'|'done'|'error'|'login_required'|'login_open';
+export type Project = {id:string;createdAt:string;updatedAt:string;options:Options;status:Status;progress:number;message:string;assets:Asset[];captures:Capture[];scenes:Scene[];events:{time:string;text:string}[];runnerPid?:number;composition?:{entry:string;id:string};sounds?:SoundCue[];output?:string;error?:string;job?:'login'|'continue';cancel?:boolean};
+export type Settings = {groqKey:string;elevenKey:string;model:string};

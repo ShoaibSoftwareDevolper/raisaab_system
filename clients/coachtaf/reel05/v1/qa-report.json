@@ -1,0 +1,95 @@
+{
+  "id": "43ff5424-ad0c-4f71-a374-9a3f6ddd9f9b",
+  "url": "http://127.0.0.1:3400/?video=43ff5424-ad0c-4f71-a374-9a3f6ddd9f9b",
+  "duration": 83.866667,
+  "frames": 2516,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "lufs": -14.0,
+  "truePeakDb": -1.4,
+  "qaPass": true,
+  "reviewFlags": [
+    {
+      "type": "fade_out",
+      "start": 80.1333,
+      "end": 83.8333
+    },
+    {
+      "type": "freeze",
+      "start": 81.2333
+    }
+  ],
+  "review": "Expected black logo background and settled logo hold, confirmed in final MP4 at 82 s. No unexpected black/frozen section reported.",
+  "actualFinalFramesInspected": [
+    13.4,
+    33,
+    54.5,
+    58.5,
+    71.5,
+    82
+  ],
+  "typecheck": "pass",
+  "javascriptTests": 9,
+  "pythonTests": 7,
+  "browserComparisonSuite": "not run; disabled after earlier crash",
+  "deliverables": [
+    {
+      "file": "public/assets/clients/coachtaf/deliverables/reel05/Coach-TAF-Reel05-clean.mp4",
+      "bytes": 58792808,
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30/1"
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "78.866667"
+      }
+    },
+    {
+      "file": "public/assets/clients/coachtaf/deliverables/reel05/Coach-TAF-Reel05-final.mp4",
+      "bytes": 79120541,
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "30/1",
+          "side_data_list": [
+            {}
+          ]
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "83.900000"
+      }
+    },
+    {
+      "file": "public/assets/clients/coachtaf/deliverables/reel05/Coach-TAF-Reel05-voice-clean.wav",
+      "bytes": 7571598,
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "78.870000"
+      }
+    }
+  ]
+}

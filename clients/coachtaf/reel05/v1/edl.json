@@ -1,0 +1,1017 @@
+{
+ "duration": 78.86666666666666,
+ "segments": [
+  {
+   "in": 0.03333333333333333,
+   "out": 9.166666666666666,
+   "at": 0.0,
+   "fromFrame": 1,
+   "frames": 274
+  },
+  {
+   "in": 9.733333333333333,
+   "out": 14.633333333333333,
+   "at": 9.133333333333333,
+   "fromFrame": 292,
+   "frames": 147
+  },
+  {
+   "in": 15.333333333333334,
+   "out": 20.066666666666666,
+   "at": 14.033333333333333,
+   "fromFrame": 460,
+   "frames": 142
+  },
+  {
+   "in": 32.96666666666667,
+   "out": 41.666666666666664,
+   "at": 18.766666666666666,
+   "fromFrame": 989,
+   "frames": 261
+  },
+  {
+   "in": 42.166666666666664,
+   "out": 60.333333333333336,
+   "at": 27.466666666666665,
+   "fromFrame": 1265,
+   "frames": 545
+  },
+  {
+   "in": 61.03333333333333,
+   "out": 70.13333333333334,
+   "at": 45.63333333333333,
+   "fromFrame": 1831,
+   "frames": 273
+  },
+  {
+   "in": 70.93333333333334,
+   "out": 77.63333333333334,
+   "at": 54.733333333333334,
+   "fromFrame": 2128,
+   "frames": 201
+  },
+  {
+   "in": 78.1,
+   "out": 83.23333333333333,
+   "at": 61.43333333333333,
+   "fromFrame": 2343,
+   "frames": 154
+  },
+  {
+   "in": 84.0,
+   "out": 90.26666666666667,
+   "at": 66.56666666666666,
+   "fromFrame": 2520,
+   "frames": 188
+  },
+  {
+   "in": 90.7,
+   "out": 96.73333333333333,
+   "at": 72.83333333333333,
+   "fromFrame": 2721,
+   "frames": 181
+  }
+ ],
+ "words": [
+  {
+   "text": "You",
+   "start": 0.017,
+   "end": 0.437
+  },
+  {
+   "text": "can",
+   "start": 0.437,
+   "end": 0.717
+  },
+  {
+   "text": "be",
+   "start": 0.717,
+   "end": 0.837
+  },
+  {
+   "text": "successful",
+   "start": 0.837,
+   "end": 1.197
+  },
+  {
+   "text": "in",
+   "start": 1.197,
+   "end": 1.657
+  },
+  {
+   "text": "almost",
+   "start": 1.657,
+   "end": 2.017
+  },
+  {
+   "text": "every",
+   "start": 2.017,
+   "end": 2.677
+  },
+  {
+   "text": "area",
+   "start": 2.677,
+   "end": 3.017
+  },
+  {
+   "text": "of",
+   "start": 3.017,
+   "end": 3.137
+  },
+  {
+   "text": "your",
+   "start": 3.137,
+   "end": 3.277
+  },
+  {
+   "text": "life,",
+   "start": 3.277,
+   "end": 3.637
+  },
+  {
+   "text": "yet",
+   "start": 4.137,
+   "end": 4.517
+  },
+  {
+   "text": "feel",
+   "start": 4.517,
+   "end": 4.817
+  },
+  {
+   "text": "powerless",
+   "start": 4.817,
+   "end": 5.437
+  },
+  {
+   "text": "when",
+   "start": 5.437,
+   "end": 5.897
+  },
+  {
+   "text": "it",
+   "start": 5.897,
+   "end": 6.057
+  },
+  {
+   "text": "comes",
+   "start": 6.057,
+   "end": 6.357
+  },
+  {
+   "text": "to",
+   "start": 6.357,
+   "end": 6.817
+  },
+  {
+   "text": "your",
+   "start": 6.817,
+   "end": 6.977
+  },
+  {
+   "text": "marriage.",
+   "start": 6.977,
+   "end": 7.397
+  },
+  {
+   "text": "You",
+   "start": 8.017,
+   "end": 8.157
+  },
+  {
+   "text": "can",
+   "start": 8.157,
+   "end": 8.297
+  },
+  {
+   "text": "lead",
+   "start": 8.297,
+   "end": 8.457
+  },
+  {
+   "text": "a",
+   "start": 8.457,
+   "end": 8.597
+  },
+  {
+   "text": "business,",
+   "start": 8.597,
+   "end": 8.937
+  },
+  {
+   "text": "manage",
+   "start": 9.29,
+   "end": 9.53
+  },
+  {
+   "text": "people,",
+   "start": 9.53,
+   "end": 10.09
+  },
+  {
+   "text": "solve",
+   "start": 10.87,
+   "end": 11.21
+  },
+  {
+   "text": "complex",
+   "start": 11.21,
+   "end": 11.61
+  },
+  {
+   "text": "problems",
+   "start": 11.61,
+   "end": 12.11
+  },
+  {
+   "text": "and",
+   "start": 12.11,
+   "end": 12.43
+  },
+  {
+   "text": "make",
+   "start": 12.43,
+   "end": 12.67
+  },
+  {
+   "text": "difficult",
+   "start": 12.67,
+   "end": 13.23
+  },
+  {
+   "text": "decisions.",
+   "start": 13.23,
+   "end": 13.85
+  },
+  {
+   "text": "Yet",
+   "start": 14.19,
+   "end": 14.43
+  },
+  {
+   "text": "you",
+   "start": 14.43,
+   "end": 14.63
+  },
+  {
+   "text": "find",
+   "start": 14.63,
+   "end": 14.85
+  },
+  {
+   "text": "yourself",
+   "start": 14.85,
+   "end": 15.21
+  },
+  {
+   "text": "struggling",
+   "start": 15.21,
+   "end": 15.71
+  },
+  {
+   "text": "to",
+   "start": 15.71,
+   "end": 16.13
+  },
+  {
+   "text": "have",
+   "start": 16.13,
+   "end": 16.27
+  },
+  {
+   "text": "a",
+   "start": 16.27,
+   "end": 16.41
+  },
+  {
+   "text": "conversation",
+   "start": 16.41,
+   "end": 16.87
+  },
+  {
+   "text": "with",
+   "start": 16.87,
+   "end": 17.73
+  },
+  {
+   "text": "your",
+   "start": 17.73,
+   "end": 17.93
+  },
+  {
+   "text": "own",
+   "start": 17.93,
+   "end": 18.19
+  },
+  {
+   "text": "wife.",
+   "start": 18.19,
+   "end": 18.57
+  },
+  {
+   "text": "And",
+   "start": 18.89,
+   "end": 19.15
+  },
+  {
+   "text": "when",
+   "start": 19.15,
+   "end": 19.33
+  },
+  {
+   "text": "your",
+   "start": 19.33,
+   "end": 19.53
+  },
+  {
+   "text": "marriage",
+   "start": 19.53,
+   "end": 19.83
+  },
+  {
+   "text": "begins",
+   "start": 19.83,
+   "end": 20.15
+  },
+  {
+   "text": "to",
+   "start": 20.15,
+   "end": 20.41
+  },
+  {
+   "text": "deteriorate,",
+   "start": 20.41,
+   "end": 21.43
+  },
+  {
+   "text": "the",
+   "start": 21.93,
+   "end": 22.17
+  },
+  {
+   "text": "consequences",
+   "start": 22.17,
+   "end": 22.95
+  },
+  {
+   "text": "rarely",
+   "start": 22.95,
+   "end": 23.93
+  },
+  {
+   "text": "stay",
+   "start": 23.93,
+   "end": 24.27
+  },
+  {
+   "text": "at",
+   "start": 24.27,
+   "end": 24.45
+  },
+  {
+   "text": "home.",
+   "start": 24.45,
+   "end": 24.75
+  },
+  {
+   "text": "Your",
+   "start": 25.41,
+   "end": 25.65
+  },
+  {
+   "text": "sleep,",
+   "start": 25.65,
+   "end": 26.05
+  },
+  {
+   "text": "your",
+   "start": 26.44,
+   "end": 26.62
+  },
+  {
+   "text": "concentration,",
+   "start": 26.62,
+   "end": 27.27
+  },
+  {
+   "text": "your",
+   "start": 27.61,
+   "end": 27.89
+  },
+  {
+   "text": "health",
+   "start": 27.89,
+   "end": 28.41
+  },
+  {
+   "text": "and",
+   "start": 28.41,
+   "end": 29.83
+  },
+  {
+   "text": "even",
+   "start": 29.83,
+   "end": 30.27
+  },
+  {
+   "text": "the",
+   "start": 30.27,
+   "end": 30.59
+  },
+  {
+   "text": "relationship",
+   "start": 30.59,
+   "end": 31.05
+  },
+  {
+   "text": "you",
+   "start": 31.05,
+   "end": 31.31
+  },
+  {
+   "text": "have",
+   "start": 31.31,
+   "end": 31.47
+  },
+  {
+   "text": "with",
+   "start": 31.47,
+   "end": 31.65
+  },
+  {
+   "text": "your",
+   "start": 31.65,
+   "end": 31.83
+  },
+  {
+   "text": "children.",
+   "start": 31.83,
+   "end": 32.25
+  },
+  {
+   "text": "Everything",
+   "start": 32.83,
+   "end": 33.25
+  },
+  {
+   "text": "can",
+   "start": 33.25,
+   "end": 33.65
+  },
+  {
+   "text": "begin",
+   "start": 33.65,
+   "end": 34.01
+  },
+  {
+   "text": "to",
+   "start": 34.01,
+   "end": 34.41
+  },
+  {
+   "text": "suffer.",
+   "start": 34.41,
+   "end": 34.79
+  },
+  {
+   "text": "I",
+   "start": 35.25,
+   "end": 35.55
+  },
+  {
+   "text": "know",
+   "start": 35.55,
+   "end": 35.73
+  },
+  {
+   "text": "what",
+   "start": 35.73,
+   "end": 35.91
+  },
+  {
+   "text": "that's",
+   "start": 35.91,
+   "end": 36.13
+  },
+  {
+   "text": "like.",
+   "start": 36.13,
+   "end": 36.37
+  },
+  {
+   "text": "I've",
+   "start": 36.37,
+   "end": 37.13
+  },
+  {
+   "text": "lived",
+   "start": 37.13,
+   "end": 37.49
+  },
+  {
+   "text": "through",
+   "start": 37.49,
+   "end": 37.79
+  },
+  {
+   "text": "the",
+   "start": 37.79,
+   "end": 37.91
+  },
+  {
+   "text": "breakdown",
+   "start": 37.91,
+   "end": 38.25
+  },
+  {
+   "text": "of",
+   "start": 38.25,
+   "end": 38.53
+  },
+  {
+   "text": "my",
+   "start": 38.53,
+   "end": 38.75
+  },
+  {
+   "text": "marriage,",
+   "start": 38.75,
+   "end": 39.31
+  },
+  {
+   "text": "through",
+   "start": 40.05,
+   "end": 40.51
+  },
+  {
+   "text": "divorce",
+   "start": 40.51,
+   "end": 41.05
+  },
+  {
+   "text": "and",
+   "start": 41.05,
+   "end": 42.47
+  },
+  {
+   "text": "the",
+   "start": 42.47,
+   "end": 42.77
+  },
+  {
+   "text": "difficult",
+   "start": 42.77,
+   "end": 43.15
+  },
+  {
+   "text": "journey",
+   "start": 43.15,
+   "end": 43.49
+  },
+  {
+   "text": "back",
+   "start": 43.49,
+   "end": 43.85
+  },
+  {
+   "text": "to",
+   "start": 43.85,
+   "end": 44.13
+  },
+  {
+   "text": "rebuilding",
+   "start": 44.13,
+   "end": 44.63
+  },
+  {
+   "text": "myself.",
+   "start": 44.63,
+   "end": 45.45
+  },
+  {
+   "text": "Today,",
+   "start": 45.79,
+   "end": 46.15
+  },
+  {
+   "text": "I",
+   "start": 46.17,
+   "end": 46.23
+  },
+  {
+   "text": "coach",
+   "start": 46.23,
+   "end": 46.43
+  },
+  {
+   "text": "men",
+   "start": 46.43,
+   "end": 46.75
+  },
+  {
+   "text": "through",
+   "start": 46.75,
+   "end": 47.23
+  },
+  {
+   "text": "marriage",
+   "start": 47.23,
+   "end": 47.71
+  },
+  {
+   "text": "difficulties,",
+   "start": 47.71,
+   "end": 48.35
+  },
+  {
+   "text": "divorce",
+   "start": 48.81,
+   "end": 49.31
+  },
+  {
+   "text": "and",
+   "start": 49.31,
+   "end": 50.27
+  },
+  {
+   "text": "life",
+   "start": 50.27,
+   "end": 50.53
+  },
+  {
+   "text": "beyond.",
+   "start": 50.53,
+   "end": 50.87
+  },
+  {
+   "text": "For",
+   "start": 51.61,
+   "end": 51.66
+  },
+  {
+   "text": "some",
+   "start": 51.65,
+   "end": 51.91
+  },
+  {
+   "text": "men,",
+   "start": 51.91,
+   "end": 52.15
+  },
+  {
+   "text": "it",
+   "start": 52.16,
+   "end": 52.32
+  },
+  {
+   "text": "means",
+   "start": 52.32,
+   "end": 52.59
+  },
+  {
+   "text": "working",
+   "start": 52.59,
+   "end": 53.05
+  },
+  {
+   "text": "towards",
+   "start": 53.05,
+   "end": 53.45
+  },
+  {
+   "text": "repairing",
+   "start": 53.45,
+   "end": 53.91
+  },
+  {
+   "text": "the",
+   "start": 53.91,
+   "end": 54.11
+  },
+  {
+   "text": "marriage.",
+   "start": 54.11,
+   "end": 54.53
+  },
+  {
+   "text": "And",
+   "start": 54.89,
+   "end": 54.99
+  },
+  {
+   "text": "for",
+   "start": 54.99,
+   "end": 55.15
+  },
+  {
+   "text": "others,",
+   "start": 55.15,
+   "end": 55.61
+  },
+  {
+   "text": "it",
+   "start": 55.79,
+   "end": 55.96
+  },
+  {
+   "text": "means",
+   "start": 55.96,
+   "end": 56.21
+  },
+  {
+   "text": "navigating",
+   "start": 56.21,
+   "end": 56.93
+  },
+  {
+   "text": "separation",
+   "start": 56.93,
+   "end": 57.65
+  },
+  {
+   "text": "without",
+   "start": 57.65,
+   "end": 58.83
+  },
+  {
+   "text": "them",
+   "start": 58.83,
+   "end": 59.17
+  },
+  {
+   "text": "having",
+   "start": 59.17,
+   "end": 59.41
+  },
+  {
+   "text": "to",
+   "start": 59.41,
+   "end": 59.65
+  },
+  {
+   "text": "lose",
+   "start": 59.65,
+   "end": 59.89
+  },
+  {
+   "text": "themselves",
+   "start": 59.89,
+   "end": 60.45
+  },
+  {
+   "text": "in",
+   "start": 60.45,
+   "end": 60.65
+  },
+  {
+   "text": "the",
+   "start": 60.65,
+   "end": 60.77
+  },
+  {
+   "text": "process.",
+   "start": 60.77,
+   "end": 61.25
+  },
+  {
+   "text": "And",
+   "start": 61.603,
+   "end": 61.923
+  },
+  {
+   "text": "for",
+   "start": 61.923,
+   "end": 62.103
+  },
+  {
+   "text": "others,",
+   "start": 62.103,
+   "end": 62.463
+  },
+  {
+   "text": "it's",
+   "start": 62.663,
+   "end": 62.823
+  },
+  {
+   "text": "about",
+   "start": 62.823,
+   "end": 63.043
+  },
+  {
+   "text": "rebuilding",
+   "start": 63.043,
+   "end": 63.643
+  },
+  {
+   "text": "a",
+   "start": 63.643,
+   "end": 63.983
+  },
+  {
+   "text": "life",
+   "start": 63.983,
+   "end": 64.203
+  },
+  {
+   "text": "that",
+   "start": 64.203,
+   "end": 64.403
+  },
+  {
+   "text": "they",
+   "start": 64.403,
+   "end": 64.563
+  },
+  {
+   "text": "can",
+   "start": 64.563,
+   "end": 64.743
+  },
+  {
+   "text": "genuinely",
+   "start": 64.743,
+   "end": 65.263
+  },
+  {
+   "text": "look",
+   "start": 65.263,
+   "end": 65.623
+  },
+  {
+   "text": "forward",
+   "start": 65.623,
+   "end": 65.963
+  },
+  {
+   "text": "to.",
+   "start": 65.963,
+   "end": 66.363
+  },
+  {
+   "text": "You've",
+   "start": 66.717,
+   "end": 66.917
+  },
+  {
+   "text": "worked",
+   "start": 66.917,
+   "end": 67.117
+  },
+  {
+   "text": "hard",
+   "start": 67.117,
+   "end": 67.557
+  },
+  {
+   "text": "to",
+   "start": 67.557,
+   "end": 67.897
+  },
+  {
+   "text": "build",
+   "start": 67.897,
+   "end": 68.137
+  },
+  {
+   "text": "the",
+   "start": 68.137,
+   "end": 68.317
+  },
+  {
+   "text": "life",
+   "start": 68.317,
+   "end": 68.497
+  },
+  {
+   "text": "that",
+   "start": 68.497,
+   "end": 68.657
+  },
+  {
+   "text": "you",
+   "start": 68.657,
+   "end": 68.757
+  },
+  {
+   "text": "have.",
+   "start": 68.757,
+   "end": 69.157
+  },
+  {
+   "text": "Don't",
+   "start": 69.837,
+   "end": 70.077
+  },
+  {
+   "text": "let",
+   "start": 70.077,
+   "end": 70.257
+  },
+  {
+   "text": "marriage",
+   "start": 70.257,
+   "end": 70.617
+  },
+  {
+   "text": "breakdown",
+   "start": 70.617,
+   "end": 70.997
+  },
+  {
+   "text": "become",
+   "start": 70.997,
+   "end": 71.437
+  },
+  {
+   "text": "a",
+   "start": 71.437,
+   "end": 71.757
+  },
+  {
+   "text": "life",
+   "start": 71.757,
+   "end": 72.097
+  },
+  {
+   "text": "breakdown.",
+   "start": 72.097,
+   "end": 72.637
+  },
+  {
+   "text": "I'm",
+   "start": 73.003,
+   "end": 73.263
+  },
+  {
+   "text": "Coach",
+   "start": 73.263,
+   "end": 73.503
+  },
+  {
+   "text": "Taff,",
+   "start": 73.503,
+   "end": 73.843
+  },
+  {
+   "text": "and",
+   "start": 74.243,
+   "end": 74.683
+  },
+  {
+   "text": "if",
+   "start": 74.683,
+   "end": 74.863
+  },
+  {
+   "text": "this",
+   "start": 74.863,
+   "end": 75.143
+  },
+  {
+   "text": "is",
+   "start": 75.143,
+   "end": 75.263
+  },
+  {
+   "text": "where",
+   "start": 75.263,
+   "end": 75.423
+  },
+  {
+   "text": "you",
+   "start": 75.423,
+   "end": 75.543
+  },
+  {
+   "text": "find",
+   "start": 75.543,
+   "end": 75.783
+  },
+  {
+   "text": "yourself,",
+   "start": 75.783,
+   "end": 76.163
+  },
+  {
+   "text": "let's",
+   "start": 76.943,
+   "end": 77.443
+  },
+  {
+   "text": "have",
+   "start": 77.443,
+   "end": 77.563
+  },
+  {
+   "text": "a",
+   "start": 77.563,
+   "end": 77.703
+  },
+  {
+   "text": "conversation.",
+   "start": 77.703,
+   "end": 78.063
+  }
+ ]
+}

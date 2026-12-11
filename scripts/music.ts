@@ -1,0 +1,7 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {eleven} from '../lib/providers';
+import {probe} from '../worker/media';
+// Usage: npm run video:music -- "music description" filename.mp3 seconds
+async function main(){const ci=process.argv.indexOf('--client');const client=ci>0?process.argv[ci+1]:'';if(ci>0&&!/^[a-z0-9-]+$/.test(client||''))throw new Error('Use --client <client-folder-name>.');const args=process.argv.slice(2).filter((a,i,all)=>a!=='--client'&&all[i-1]!=='--client');const sub=client?`clients/${client}/audio`:'audio';const [prompt,name='music.mp3',seconds='30']=args;if(!prompt)throw new Error('Usage: npm run video:music -- "description" filename.mp3 seconds');if(!/^[a-zA-Z0-9_-]+\.mp3$/.test(name))throw new Error('Use a simple MP3 filename.');const duration=Number(seconds);if(!Number.isFinite(duration)||duration<10||duration>180)throw new Error('Music duration must be 10–180 seconds.');const output=path.resolve('public/assets',sub,name);if(fs.existsSync(output))throw new Error('That audio file already exists. Choose a new filename.');const response=await eleven('music?output_format=mp3_44100_192',{prompt,music_length_ms:Math.round(duration*1000),model_id:'music_v1',force_instrumental:true});fs.mkdirSync(path.dirname(output),{recursive:true});fs.writeFileSync(output,Buffer.from(await response.arrayBuffer()));const info=await probe(output);console.log(JSON.stringify({file:sub+'/'+name,duration:Number(info.format.duration)}));}
+main().catch(error=>{console.error(error.message);process.exitCode=1;});

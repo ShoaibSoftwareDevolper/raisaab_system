@@ -1,0 +1,688 @@
+{
+  "version": 1,
+  "client": "coachtaf",
+  "items": [
+    {
+      "id": "blue-translucent-disposable-lighter",
+      "src": "assets_for videos/Blue Translucent Disposable Lighter.png",
+      "name": "Blue Translucent Disposable Lighter",
+      "scope": "shared",
+      "tags": [
+        "lighter",
+        "fire",
+        "spark",
+        "smoking"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 887,
+      "height": 1774,
+      "alpha": true
+    },
+    {
+      "id": "chatgpt-image-dec-9-2026-08_49_43-pm",
+      "src": "assets_for videos/ChatGPT Image Dec 9, 2026, 08_49_43 PM.png",
+      "name": "ChatGPT Image Dec 9, 2026, 08_49_43 PM",
+      "scope": "shared",
+      "tags": [
+        "streetwear",
+        "fashion",
+        "rebel",
+        "masked"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1086,
+      "height": 1448,
+      "alpha": true
+    },
+    {
+      "id": "crumpled-king-of-hearts-card",
+      "src": "assets_for videos/Crumpled King of Hearts Card.png",
+      "name": "Crumpled King of Hearts Card",
+      "scope": "shared",
+      "tags": [
+        "card",
+        "risk",
+        "chance",
+        "love"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1066,
+      "height": 1475,
+      "alpha": true
+    },
+    {
+      "id": "crumpled-marlboro-cigarette-butt-cutout",
+      "src": "assets_for videos/Crumpled Marlboro Cigarette Butt Cutout.png",
+      "name": "Crumpled Marlboro Cigarette Butt Cutout",
+      "scope": "shared",
+      "tags": [
+        "smoking",
+        "cigarette",
+        "habit",
+        "health"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1066,
+      "height": 1475,
+      "alpha": true
+    },
+    {
+      "id": "cyberpunk-sheep-with-neon-hud-goggles",
+      "src": "assets_for videos/Cyberpunk Sheep with Neon HUD Goggles.png",
+      "name": "Cyberpunk Sheep with Neon HUD Goggles",
+      "scope": "shared",
+      "tags": [
+        "technology",
+        "future",
+        "sheep",
+        "playful"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1232,
+      "height": 1277,
+      "alpha": true
+    },
+    {
+      "id": "fluffy-white-skull-and-crossbones",
+      "src": "assets_for videos/Fluffy White Skull and Crossbones.png",
+      "name": "Fluffy White Skull and Crossbones",
+      "scope": "shared",
+      "tags": [
+        "danger",
+        "risk",
+        "skull",
+        "playful"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1285,
+      "height": 1224,
+      "alpha": true
+    },
+    {
+      "id": "futuristic-chrome-cyberpunk-sunglasses",
+      "src": "assets_for videos/Futuristic Chrome Cyberpunk Sunglasses.png",
+      "name": "Futuristic Chrome Cyberpunk Sunglasses",
+      "scope": "shared",
+      "tags": [
+        "fashion",
+        "technology",
+        "sunglasses",
+        "chrome"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1774,
+      "height": 887,
+      "alpha": true
+    },
+    {
+      "id": "futuristic-rebel-with-brown-waves",
+      "src": "assets_for videos/Futuristic Rebel with Brown Waves.png",
+      "name": "Futuristic Rebel with Brown Waves",
+      "scope": "shared",
+      "tags": [
+        "fashion",
+        "rebel",
+        "portrait",
+        "future"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1254,
+      "height": 1254,
+      "alpha": true
+    },
+    {
+      "id": "glossy-3d-devil-emoji-face",
+      "src": "assets_for videos/Glossy 3D Devil Emoji Face.png",
+      "name": "Glossy 3D Devil Emoji Face",
+      "scope": "shared",
+      "tags": [
+        "temptation",
+        "anger",
+        "devil",
+        "playful"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1285,
+      "height": 1224,
+      "alpha": true
+    },
+    {
+      "id": "glossy-blue-glass-dice",
+      "src": "assets_for videos/Glossy Blue Glass Dice.png",
+      "name": "Glossy Blue Glass Dice",
+      "scope": "shared",
+      "tags": [
+        "chance",
+        "risk",
+        "decision",
+        "dice"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1298,
+      "height": 1212,
+      "alpha": true
+    },
+    {
+      "id": "googly-eyed-ghost-under-a-blanket",
+      "src": "assets_for videos/Googly-Eyed Ghost Under a Blanket.png",
+      "name": "Googly-Eyed Ghost Under a Blanket",
+      "scope": "shared",
+      "tags": [
+        "fear",
+        "ghost",
+        "playful"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1024,
+      "height": 1536,
+      "alpha": true
+    },
+    {
+      "id": "leaping-figure-in-teal-streetwear",
+      "src": "assets_for videos/Leaping Figure in Teal Streetwear.png",
+      "name": "Leaping Figure in Teal Streetwear",
+      "scope": "shared",
+      "tags": [
+        "movement",
+        "energy",
+        "fashion",
+        "freedom"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1139,
+      "height": 1381,
+      "alpha": true
+    },
+    {
+      "id": "statue-of-liberty-in-a-blue-puffer-jacket",
+      "src": "assets_for videos/Statue of Liberty in a Blue Puffer Jacket.png",
+      "name": "Statue of Liberty in a Blue Puffer Jacket",
+      "scope": "shared",
+      "tags": [
+        "freedom",
+        "fashion",
+        "new-york"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1047,
+      "height": 1501,
+      "alpha": true
+    },
+    {
+      "id": "translucent-red-glass-dice-pair",
+      "src": "assets_for videos/Translucent Red Glass Dice Pair.png",
+      "name": "Translucent Red Glass Dice Pair",
+      "scope": "shared",
+      "tags": [
+        "chance",
+        "risk",
+        "decision",
+        "dice"
+      ],
+      "reviewed": true,
+      "styles": [
+        "object-pop",
+        "kinetic-editorial"
+      ],
+      "kind": "image",
+      "width": 1278,
+      "height": 1230,
+      "alpha": true
+    },
+    {
+      "id": "728abf6a96ab",
+      "src": "assets/audio/bass-boom-hit.mp3",
+      "name": "bass-boom-hit",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "sound",
+      "duration": 2.507755
+    },
+    {
+      "id": "6454437f9bc2",
+      "src": "assets/audio/bass-whoosh.mp3",
+      "name": "bass-whoosh",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "sound",
+      "duration": 1.515102
+    },
+    {
+      "id": "edc25bfe477a",
+      "src": "assets/audio/cinematic-impact.mp3",
+      "name": "cinematic-impact",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "sound",
+      "duration": 3.030204
+    },
+    {
+      "id": "5954bb849dfd",
+      "src": "assets/audio/message-ding.mp3",
+      "name": "message-ding",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "sound",
+      "duration": 0.835918
+    },
+    {
+      "id": "084fc9831d82",
+      "src": "assets/audio/soft-whoosh.mp3",
+      "name": "soft-whoosh",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "sound",
+      "duration": 0.835918
+    },
+    {
+      "id": "7d3b72c64917",
+      "src": "assets/audio/ui-pop.mp3",
+      "name": "ui-pop",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "sound",
+      "duration": 0.626939
+    },
+    {
+      "id": "9b61bbc89dcf",
+      "src": "refrence_videos/WhatsApp Video 2026-12-09 at 5.28.19 PM.mp4",
+      "name": "WhatsApp Video 2026-12-09 at 5.28.19 PM",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "reference",
+      "duration": 33.055104
+    },
+    {
+      "id": "27ec5f7e34a4",
+      "src": "refrence_videos/WhatsApp Video 2026-12-09 at 5.28.21 PM.mp4",
+      "name": "WhatsApp Video 2026-12-09 at 5.28.21 PM",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "reference",
+      "duration": 25.505625
+    },
+    {
+      "id": "071ddf19311a",
+      "src": "refrence_videos/WhatsApp Video 2026-12-11 at 12.35.46 PM.mp4",
+      "name": "WhatsApp Video 2026-12-11 at 12.35.46 PM",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "reference",
+      "duration": 52.12625
+    },
+    {
+      "id": "40ac0d84d2db",
+      "src": "refrence_videos/refrence_video_for bg_eamples_secene.mp4",
+      "name": "refrence_video_for bg_eamples_secene",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "reference",
+      "duration": 22.718125
+    },
+    {
+      "id": "b78847c6355b",
+      "src": "refrence_videos/refrence_video_for_reel03.mp4",
+      "name": "refrence_video_for_reel03",
+      "scope": "shared",
+      "tags": [],
+      "reviewed": false,
+      "kind": "reference",
+      "duration": 33.891354
+    },
+    {
+      "id": "5710c399a662",
+      "src": "assets/clients/coachtaf/audio/Joel_Sunny_-_Luminary_-_Sped_Up_(mp3.pm).aac",
+      "name": "Joel_Sunny_-_Luminary_-_Sped_Up_(mp3.pm)",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 177.340945,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "a492d2d2dd45",
+      "src": "assets/clients/coachtaf/audio/arrival-of-the-birds-kizomba.mp3",
+      "name": "arrival-of-the-birds-kizomba",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 267.258776,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "a5f17e15de6b",
+      "src": "assets/clients/coachtaf/audio/card-slide.mp3",
+      "name": "card-slide",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 0.835918,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "11e974aa8558",
+      "src": "assets/clients/coachtaf/audio/click.mp3",
+      "name": "click",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 0.522449,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "4a14a5f47a92",
+      "src": "assets/clients/coachtaf/audio/coachtaf-voice2.m4a",
+      "name": "coachtaf-voice2",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 49.9,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "b3618973fe8f",
+      "src": "assets/clients/coachtaf/audio/crack.mp3",
+      "name": "crack",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 1.515102,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "e61f012d1b6d",
+      "src": "assets/clients/coachtaf/audio/crumble.mp3",
+      "name": "crumble",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 2.037551,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "58d73dc9f581",
+      "src": "assets/clients/coachtaf/audio/deep-whoosh.mp3",
+      "name": "deep-whoosh",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 1.227755,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "69823f8afbca",
+      "src": "assets/clients/coachtaf/audio/echo-sax-end.mp3",
+      "name": "echo-sax-end",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 330.788571,
+      "moods": [
+        "reflective",
+        "warm"
+      ],
+      "vocals": "none",
+      "role": "music"
+    },
+    {
+      "id": "c878171ae837",
+      "src": "assets/clients/coachtaf/audio/einaudi-experience.mp3",
+      "name": "einaudi-experience",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 315.585306,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "f723f1c31d0a",
+      "src": "assets/clients/coachtaf/audio/heal-shimmer.mp3",
+      "name": "heal-shimmer",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 2.507755,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "59be0ce1e026",
+      "src": "assets/clients/coachtaf/audio/in-this-shirt.mp3",
+      "name": "in-this-shirt",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 334.158367,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "c335eaee1669",
+      "src": "assets/clients/coachtaf/audio/luminary.m4a",
+      "name": "luminary",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 178.468571,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "e3ebf8fe61c9",
+      "src": "assets/clients/coachtaf/audio/reel02-voice-clean.mp3",
+      "name": "reel02-voice-clean",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 57.835102,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "c8229192ea0e",
+      "src": "assets/clients/coachtaf/audio/reel02-voice-master.wav",
+      "name": "reel02-voice-master",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 57.794479,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "a4062b7642e4",
+      "src": "assets/clients/coachtaf/audio/reel03-voice-master.wav",
+      "name": "reel03-voice-master",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 67.39,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "67c281eeee22",
+      "src": "assets/clients/coachtaf/audio/reel04-voice-master.wav",
+      "name": "reel04-voice-master",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 64.21,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "f526e015ed32",
+      "src": "assets/clients/coachtaf/audio/riser.mp3",
+      "name": "riser",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 2.037551,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "0fcda3934e6b",
+      "src": "assets/clients/coachtaf/audio/snowfall.mp3",
+      "name": "snowfall",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 123.324082,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "50ca0d100997",
+      "src": "assets/clients/coachtaf/audio/sparkle.mp3",
+      "name": "sparkle",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 1.044898,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "64038f3611c5",
+      "src": "assets/clients/coachtaf/audio/three-sticks-no-time-for-caution.aac",
+      "name": "three-sticks-no-time-for-caution",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 252.659889,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "84070b55385a",
+      "src": "assets/clients/coachtaf/audio/typing.mp3",
+      "name": "typing",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 1.515102,
+      "moods": [],
+      "vocals": "unknown"
+    },
+    {
+      "id": "7f2085c25e91",
+      "src": "assets/clients/coachtaf/audio/\u00f8neheart x reidenshi - snowfall.mp3",
+      "name": "\u00f8neheart x reidenshi - snowfall",
+      "scope": "coachtaf",
+      "tags": [],
+      "reviewed": false,
+      "kind": "audio",
+      "duration": 123.324082,
+      "moods": [],
+      "vocals": "unknown"
+    }
+  ]
+}

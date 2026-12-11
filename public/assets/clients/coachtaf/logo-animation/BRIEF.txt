@@ -1,0 +1,52 @@
+COACH TAF: LOGO REVEAL ANIMATION (brief for the motion designer)
+
+What it is
+A short, calm logo reveal of the Coach Taf logo. The gold phoenix rises into place, then the word
+"COACH" (black) and the word "TAF" (gold) slide up and fade in, one after the other.
+The file 00-reference-animation.mp4 shows the exact motion. Please match it, but render it in
+high quality (vector sharp, smooth easing).
+
+Assets in this folder (all vector, use these, do not redraw the logo)
+  01-phoenix-gold.svg            the phoenix, gold #E4B532
+  02-word-COACH-black.svg        "COACH", black #111111
+  03-word-TAF-gold.svg           "TAF", gold #E4B532
+  04-wordmark-COACH-TAF-full.svg  both words together, correct spacing
+  05-full-logo-lockup.svg        final position of everything (phoenix centred above the words)
+  00-reference-animation.mp4     the motion to copy
+
+Colours
+  Gold   #E4B532
+  Black  #111111
+  Background (reference video)  cream #FDF8EA
+
+Layout (final frame = 05-full-logo-lockup.svg)
+  Phoenix centred horizontally above the wordmark.
+  Phoenix width is about 17% of the wordmark width.
+  Gap between phoenix and wordmark is about 3% of the wordmark width.
+
+Timing (total about 2.2 s, then hold)
+  0.00 s  Phoenix starts: from opacity 0, 60 px lower, scale 80%  ->  to opacity 100%, normal position, scale 100%.
+          Duration 2.2 s.
+  0.70 s  "COACH" starts: from opacity 0, 40 px lower  ->  to opacity 100%, normal position. Duration 1.0 s.
+  1.00 s  "TAF" starts: from opacity 0, 40 px lower  ->  to opacity 100%, normal position. Duration 1.0 s.
+  2.20 s  Everything is in place. Hold the final logo (at least 2 s in the video).
+
+  (Pixel values are for a 1920 x 1080 frame where the wordmark is about 1400 px wide; scale them with the logo.)
+
+Easing (important for the feel)
+  All moves use a soft "ease out" curve: cubic-bezier(0.22, 1, 0.36, 1).
+  In After Effects: Easy Ease Out on the first keyframe, and in the Graph Editor pull the outgoing
+  influence high (around 90%) so it starts fast and settles very slowly. No bounce, no overshoot.
+
+Style rules
+  No glow, no light flares, no shine, no particles, no shadows.
+  No extra motion after it settles (no looping, no pulsing).
+  Keep it calm and premium.
+
+Deliverables please
+  1. MP4, 1920 x 1080, 30 or 60 fps, H.264, cream background #FDF8EA.
+  2. MP4, 1080 x 1080 (square, for social), same animation.
+  3. MP4, 1080 x 1920 (vertical, for Reels/Stories), same animation.
+  4. Transparent version: MOV (ProRes 4444 with alpha) or WebM with alpha, 1920 x 1080.
+  5. Optional: Lottie JSON (from After Effects with Bodymovin), so it can play on the website.
+  6. The project file (After Effects .aep or similar).

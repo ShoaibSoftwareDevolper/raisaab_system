@@ -1,0 +1,130 @@
+[
+  {
+    "after": "marriage.",
+    "before": "You",
+    "from": 7.397,
+    "to": 8.017,
+    "quietRuns": [
+      [
+        7.52,
+        7.91
+      ]
+    ]
+  },
+  {
+    "after": "people,",
+    "before": "solve",
+    "from": 10.09,
+    "to": 10.87,
+    "quietRuns": [
+      [
+        10.21,
+        10.76
+      ]
+    ]
+  },
+  {
+    "after": "deteriorate,",
+    "before": "the",
+    "from": 21.43,
+    "to": 21.93,
+    "quietRuns": [
+      [
+        21.55,
+        21.82
+      ]
+    ]
+  },
+  {
+    "after": "home.",
+    "before": "Your",
+    "from": 24.75,
+    "to": 25.41,
+    "quietRuns": [
+      [
+        24.87,
+        24.89
+      ],
+      [
+        24.95,
+        25.3
+      ]
+    ]
+  },
+  {
+    "after": "concentration,",
+    "before": "your",
+    "from": 27.27,
+    "to": 28.11,
+    "quietRuns": [
+      [
+        27.39,
+        27.4
+      ],
+      [
+        27.61,
+        28.0
+      ]
+    ]
+  },
+  {
+    "after": "children.",
+    "before": "Everything",
+    "from": 32.75,
+    "to": 33.33,
+    "quietRuns": [
+      [
+        32.87,
+        33.22
+      ]
+    ]
+  },
+  {
+    "after": "marriage,",
+    "before": "through",
+    "from": 39.81,
+    "to": 40.55,
+    "quietRuns": [
+      [
+        39.93,
+        40.44
+      ]
+    ]
+  },
+  {
+    "after": "beyond.",
+    "before": "For",
+    "from": 51.37,
+    "to": 52.11,
+    "quietRuns": [
+      [
+        51.49,
+        52.0
+      ]
+    ]
+  },
+  {
+    "after": "have.",
+    "before": "Don't",
+    "from": 69.657,
+    "to": 70.337,
+    "quietRuns": [
+      [
+        69.78,
+        70.23
+      ]
+    ]
+  },
+  {
+    "after": "yourself,",
+    "before": "let's",
+    "from": 76.663,
+    "to": 77.443,
+    "quietRuns": [
+      [
+        76.78,
+        77.33
+      ]
+    ]
+  }
+]

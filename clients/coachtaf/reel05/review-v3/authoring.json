@@ -1,0 +1,104 @@
+{
+  "duration": 77.2,
+  "frames": 2316,
+  "walls": [
+    {
+      "at": "successful -0.12",
+      "until": "end:life +0.06",
+      "text": "Successful",
+      "y": 690,
+      "size": 220,
+      "color": "text",
+      "start": 0.717,
+      "end": 3.697
+    },
+    {
+      "at": "powerless -0.12",
+      "until": "end:marriage +0.08",
+      "text": "Powerless",
+      "y": 695,
+      "size": 210,
+      "color": "accent",
+      "start": 4.697,
+      "end": 7.477
+    },
+    {
+      "at": "rebuilding myself -0.12",
+      "until": "Today -0.18",
+      "text": "Rebuilding",
+      "y": 690,
+      "size": 205,
+      "color": "text",
+      "start": 43.21,
+      "end": 44.81
+    }
+  ],
+  "transitions": [
+    {
+      "at": 18.233333333333334,
+      "kind": "focus",
+      "duration": 0.22,
+      "sound": false,
+      "blur": 3.5
+    },
+    {
+      "at": 44.833333333333336,
+      "kind": "focus",
+      "duration": 0.22,
+      "sound": false,
+      "blur": 3.5
+    },
+    {
+      "at": 65.46666666666667,
+      "kind": "focus",
+      "duration": 0.22,
+      "sound": false,
+      "blur": 3.5
+    }
+  ],
+  "wifeEnd": 18.036667,
+  "musicTrackOffset": 3.271333,
+  "sfx": [
+    {
+      "file": "clients/coachtaf/audio/reel05-soft-bass.wav",
+      "start": 0.757,
+      "volume": 0.18
+    },
+    {
+      "file": "clients/coachtaf/audio/reel05-soft-bass.wav",
+      "start": 4.737,
+      "volume": 0.14
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 18.896667,
+      "volume": 0.075
+    },
+    {
+      "file": "clients/coachtaf/audio/reel05-soft-bass.wav",
+      "start": 44.93,
+      "volume": 0.12
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 52.15,
+      "volume": 0.085
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 55.01,
+      "volume": 0.075
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 61.843,
+      "volume": 0.075
+    },
+    {
+      "file": "clients/coachtaf/audio/reel05-soft-bass.wav",
+      "start": 70.363667,
+      "volume": 0.15
+    }
+  ],
+  "wallAdjustment": "Raised 65 pixels before final export for increased readability; matte remains aligned."
+}

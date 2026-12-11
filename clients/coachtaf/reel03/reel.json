@@ -1,0 +1,616 @@
+{
+ "fps": 30,
+ "brand": {
+  "font": {
+   "family": "Plus Jakarta Sans",
+   "files": [
+    [
+     "PlusJakartaSans.ttf",
+     "200 800"
+    ]
+   ]
+  },
+  "accent": "#E4B430",
+  "text": "#FFFFFF",
+  "uiFont": "Plus Jakarta Sans",
+  "extraFonts": [
+   {
+    "family": "Inter",
+    "file": "Inter.ttf",
+    "weight": "100 900"
+   }
+  ],
+  "bigFont": "Inter",
+  "bigWeight": 800
+ },
+ "camera": {
+  "shots": [
+   1.0,
+   1.12,
+   1.03,
+   1.15,
+   1.05,
+   1.12,
+   1.0,
+   1.14,
+   1.06,
+   1.02,
+   1.15,
+   1.05,
+   1.1,
+   1.02,
+   1.14,
+   1.06,
+   1.1,
+   1.18
+  ],
+  "strength": 0.55,
+  "push": 1.05,
+  "blurEvery": 3,
+  "cutBlur": false
+ },
+ "captions": {
+  "y": 1215,
+  "spell": {
+   "realized": "realised",
+   "realizing": "realising",
+   "recognize": "recognise"
+  },
+  "key": [
+   "divorce",
+   "married",
+   "value",
+   "ordinary",
+   "family",
+   "children",
+   "dinner",
+   "frustrating",
+   "hindsight",
+   "important",
+   "years",
+   "life",
+   "sharing",
+   "providing",
+   "present",
+   "profound",
+   "granted",
+   "tomorrow",
+   "memory",
+   "together"
+  ]
+ },
+ "cornerLogo": {
+  "width": 250,
+  "right": 40,
+  "top": 56,
+  "viewBox": [
+   423,
+   246
+  ],
+  "lines": [
+   {
+    "d": "M155.5 81.5 H13.5 V197.5 H81.5 M339.5 197.5 H406.5 V81.5 H264.5",
+    "color": "#FFFFFF",
+    "width": 3
+   }
+  ],
+  "images": [
+   {
+    "src": "assets/clients/coachtaf/logo-animation/01-phoenix-gold.svg",
+    "x": 152,
+    "y": 15,
+    "w": 117,
+    "h": 88.6
+   },
+   {
+    "src": "assets/clients/coachtaf/logo-animation/04-wordmark-COACH-TAF-full.svg",
+    "x": 34,
+    "y": 118.5,
+    "w": 353,
+    "h": 42.1,
+    "white": true,
+    "clipW": 237.5
+   },
+   {
+    "src": "assets/clients/coachtaf/logo-animation/03-word-TAF-gold.svg",
+    "x": 275.7,
+    "y": 118.5,
+    "w": 111.3,
+    "h": 42.1
+   }
+  ],
+  "texts": [
+   {
+    "x": 102,
+    "y": 207,
+    "len": 221,
+    "size": 23.4,
+    "font": "Inter",
+    "weight": 500,
+    "parts": [
+     [
+      "IT\u2019S ",
+      "#FFFFFF"
+     ],
+     [
+      "YOUR",
+      "#E4B532"
+     ],
+     [
+      " TIME",
+      "#FFFFFF"
+     ]
+    ]
+   }
+  ],
+  "shadow": true
+ },
+ "end": {
+  "hold": 1.6,
+  "fade": 2.0,
+  "slow": true,
+  "logo": {
+   "width": 600,
+   "hold": 3.4
+  }
+ },
+ "textShadow": "crisp",
+ "bigwords": [
+  {
+   "at": "what do divorce",
+   "until": "married -0.3",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "what do",
+    "know"
+   ],
+   "lines": [
+    [
+     "Divorced men",
+     "accent",
+     140
+    ]
+   ]
+  },
+  {
+   "at": "married",
+   "until": "sometimes -0.1",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "that",
+    "don't?"
+   ],
+   "lines": [
+    [
+     "Married men",
+     "accent",
+     140
+    ]
+   ]
+  },
+  {
+   "at": "value",
+   "until": "they once -0.05",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "it's the",
+    "of things"
+   ],
+   "lines": [
+    [
+     "Value",
+     "accent",
+     200
+    ]
+   ]
+  },
+  {
+   "at": "considered",
+   "until": "end:ordinary +0.3",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "they once",
+    "considered"
+   ],
+   "lines": [
+    [
+     "Ordinary",
+     "accent",
+     185
+    ]
+   ]
+  },
+  {
+   "at": "divorce can",
+   "until": "your relationship -0.05",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "",
+    "can change"
+   ],
+   "lines": [
+    [
+     "Divorce",
+     "accent",
+     190
+    ]
+   ]
+  },
+  {
+   "at": "that hindsight",
+   "until": "is this -0.05",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "that",
+    "gives you"
+   ],
+   "lines": [
+    [
+     "Hindsight",
+     "accent",
+     175
+    ]
+   ]
+  },
+  {
+   "at": "focused on providing",
+   "until": "for your family -0.02",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "so focused on",
+    ""
+   ],
+   "lines": [
+    [
+     "Providing",
+     "accent",
+     170
+    ]
+   ]
+  },
+  {
+   "at": "forget to be present",
+   "until": "end:present with them +0.2",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "forget to be",
+    ""
+   ],
+   "lines": [
+    [
+     "Present",
+     "accent",
+     195
+    ]
+   ]
+  },
+  {
+   "at": "ask yourself",
+   "until": "end:this question +0.2",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "if you're married,",
+    ""
+   ],
+   "lines": [
+    [
+     "Ask yourself",
+     "accent",
+     140
+    ]
+   ]
+  },
+  {
+   "at": "for granted",
+   "until": "that i would -0.05",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "taking for",
+    "today"
+   ],
+   "lines": [
+    [
+     "Granted",
+     "accent",
+     185
+    ]
+   ]
+  },
+  {
+   "at": "becomes a memory",
+   "until": "before you -0.05",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "becomes a",
+    ""
+   ],
+   "lines": [
+    [
+     "Memory",
+     "accent",
+     195
+    ]
+   ]
+  },
+  {
+   "at": "recognize its value",
+   "until": "$end +0.3",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "recognise its",
+    ""
+   ],
+   "lines": [
+    [
+     "Value",
+     "accent",
+     200
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "voice": "voice",
+  "music": {
+   "asset": "music",
+   "trackAt": 19.68,
+   "alignTo": 0,
+   "levels": [
+    [
+     0,
+     0.13,
+     0.28
+    ],
+    [
+     "coming home -0.3",
+     0.11,
+     0.22
+    ],
+    [
+     "divorce can -0.2",
+     0.06,
+     0.1
+    ],
+    [
+     "you can spend -0.3",
+     0.1,
+     0.18
+    ],
+    [
+     "without realizing -0.2",
+     0.07,
+     0.12
+    ],
+    [
+     "and if -0.2",
+     0.07,
+     0.12
+    ],
+    [
+     "dont wait -0.3",
+     0.1,
+     0.18
+    ]
+   ],
+   "startAt": 0,
+   "fadeIn": 0.02
+  },
+  "auto": {
+   "cutWhoosh": {
+    "asset": "whoosh",
+    "every": 3,
+    "v": 0.12
+   },
+   "bigwordPop": {
+    "asset": "pop",
+    "v": 0.22
+   }
+  },
+  "sfx": [
+   {
+    "asset": "pop",
+    "at": "what you thought",
+    "v": 0.16
+   },
+   {
+    "asset": "pop",
+    "at": "what actually",
+    "v": 0.18
+   },
+   {
+    "asset": "pop",
+    "at": "today",
+    "v": 0.16
+   },
+   {
+    "asset": "pop",
+    "at": "tomorrow",
+    "v": 0.18
+   },
+   {
+    "asset": "boom",
+    "at": "divorce can",
+    "v": 0.2
+   },
+   {
+    "asset": "boom",
+    "at": "forget to be present",
+    "v": 0.18
+   },
+   {
+    "asset": "boom",
+    "at": "for granted",
+    "v": 0.18
+   },
+   {
+    "asset": "whoosh",
+    "at": "coming home -0.3",
+    "v": 0.14
+   },
+   {
+    "asset": "whoosh",
+    "at": "divorce can -0.15",
+    "v": 0.12
+   },
+   {
+    "asset": "whoosh",
+    "at": "forget to be -0.3",
+    "v": 0.12
+   },
+   {
+    "asset": "whoosh",
+    "at": "becomes a memory -0.35",
+    "v": 0.12
+   },
+   {
+    "asset": "crack",
+    "at": "divorce can +0.05",
+    "v": 0.45
+   },
+   {
+    "asset": "crumble",
+    "at": "divorce can +0.3",
+    "v": 0.3
+   },
+   {
+    "asset": "whoosh",
+    "at": "you can spend -0.4",
+    "v": 0.16
+   }
+  ]
+ },
+ "shade": false,
+ "overlays": [
+  {
+   "type": "compare",
+   "at": "what you thought -0.1",
+   "until": "you can spend -0.1",
+   "y": 1230,
+   "cards": [
+    {
+     "small": "What you thought was",
+     "big": "Important",
+     "at": "what you thought",
+     "tone": "dim",
+     "icon": "briefcase"
+    },
+    {
+     "small": "What actually is",
+     "big": "Important",
+     "at": "what actually",
+     "tone": "gold",
+     "icon": "home"
+    }
+   ]
+  },
+  {
+   "type": "calendar",
+   "at": "for granted",
+   "until": "wait -0.1",
+   "today": 2,
+   "todayAt": "today",
+   "tomorrowAt": "tomorrow -0.3",
+   "y": 1345,
+   "month": "December"
+  }
+ ],
+ "bigTiming": {
+  "lead": 0.2,
+  "min": 1.3
+ },
+ "gallery": [
+  {
+   "at": "coming home -0.35",
+   "until": "divorce can +1.35",
+   "cards": [
+    {
+     "src": "assets/clients/coachtaf/images/reel03/broll/coming-home.jpg",
+     "at": "coming home",
+     "slot": "tl"
+    },
+    {
+     "src": "assets/clients/coachtaf/images/reel03/broll/kids-playing.jpg",
+     "at": "hearing your children",
+     "slot": "tr"
+    },
+    {
+     "src": "assets/clients/coachtaf/images/reel03/broll/dinner-together.jpg",
+     "at": "sitting around",
+     "slot": "bl"
+    },
+    {
+     "src": "assets/clients/coachtaf/images/reel03/broll/little-interruptions.jpg",
+     "at": "even the little",
+     "slot": "br"
+    }
+   ],
+   "breakAt": "divorce can",
+   "photoBlur": 3
+  },
+  {
+   "at": "you can spend -0.35",
+   "until": "you can become -0.15",
+   "cards": [
+    {
+     "src": "assets/clients/coachtaf/images/reel03/objects/work-desk.png",
+     "at": "working hard",
+     "slot": "tl",
+     "object": true
+    },
+    {
+     "src": "assets/clients/coachtaf/images/reel03/objects/hourglass-family.png",
+     "at": "how little",
+     "slot": "br",
+     "object": true
+    }
+   ]
+  },
+  {
+   "at": "forget to be -0.35",
+   "until": "and if youre -0.15",
+   "cards": [
+    {
+     "src": "assets/clients/coachtaf/images/reel03/broll/child-waiting.jpg",
+     "at": "forget to be",
+     "slot": "tl"
+    },
+    {
+     "src": "assets/clients/coachtaf/images/reel03/broll/present-together.jpg",
+     "at": "profound difference",
+     "slot": "tr"
+    }
+   ],
+   "photoBlur": 3
+  },
+  {
+   "at": "becomes a memory -0.35",
+   "until": "recognize -0.1",
+   "cards": [
+    {
+     "src": "assets/clients/coachtaf/images/reel03/broll/memory-photo.jpg",
+     "at": "becomes a memory",
+     "slot": "top"
+    }
+   ],
+   "photoBlur": 3
+  }
+ ],
+ "bw": [
+  {
+   "at": "divorce can -0.05",
+   "until": "end:all of these things +0.35"
+  }
+ ]
+}

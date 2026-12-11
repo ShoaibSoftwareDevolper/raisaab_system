@@ -1,0 +1,8 @@
+#!/bin/sh
+# Low-resource defaults for this laptop. Settings affect this process tree only.
+export VIDEOCTL_CPU_THREADS="${VIDEOCTL_CPU_THREADS:-1}"
+export OMP_NUM_THREADS="$VIDEOCTL_CPU_THREADS"
+export OPENBLAS_NUM_THREADS="$VIDEOCTL_CPU_THREADS"
+export MKL_NUM_THREADS="$VIDEOCTL_CPU_THREADS"
+export NUMEXPR_NUM_THREADS="$VIDEOCTL_CPU_THREADS"
+exec nice -n 10 "$(dirname "$0")/.venv/bin/python" "$(dirname "$0")/videoctl.py" "$@"

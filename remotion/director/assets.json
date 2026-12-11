@@ -1,0 +1,254 @@
+[
+  {
+    "id": "blue-translucent-disposable-lighter",
+    "src": "assets_for videos/Blue Translucent Disposable Lighter.png",
+    "tags": [
+      "lighter",
+      "fire",
+      "spark",
+      "smoking"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "chatgpt-image-dec-9-2026-08_49_43-pm",
+    "src": "assets_for videos/ChatGPT Image Dec 9, 2026, 08_49_43 PM.png",
+    "tags": [
+      "streetwear",
+      "fashion",
+      "rebel",
+      "masked"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "crumpled-king-of-hearts-card",
+    "src": "assets_for videos/Crumpled King of Hearts Card.png",
+    "tags": [
+      "card",
+      "risk",
+      "chance",
+      "love"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "crumpled-marlboro-cigarette-butt-cutout",
+    "src": "assets_for videos/Crumpled Marlboro Cigarette Butt Cutout.png",
+    "tags": [
+      "smoking",
+      "cigarette",
+      "habit",
+      "health"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "cyberpunk-sheep-with-neon-hud-goggles",
+    "src": "assets_for videos/Cyberpunk Sheep with Neon HUD Goggles.png",
+    "tags": [
+      "technology",
+      "future",
+      "sheep",
+      "playful"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "fluffy-white-skull-and-crossbones",
+    "src": "assets_for videos/Fluffy White Skull and Crossbones.png",
+    "tags": [
+      "danger",
+      "risk",
+      "skull",
+      "playful"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "futuristic-chrome-cyberpunk-sunglasses",
+    "src": "assets_for videos/Futuristic Chrome Cyberpunk Sunglasses.png",
+    "tags": [
+      "fashion",
+      "technology",
+      "sunglasses",
+      "chrome"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "futuristic-rebel-with-brown-waves",
+    "src": "assets_for videos/Futuristic Rebel with Brown Waves.png",
+    "tags": [
+      "fashion",
+      "rebel",
+      "portrait",
+      "future"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "glossy-3d-devil-emoji-face",
+    "src": "assets_for videos/Glossy 3D Devil Emoji Face.png",
+    "tags": [
+      "temptation",
+      "anger",
+      "devil",
+      "playful"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "glossy-blue-glass-dice",
+    "src": "assets_for videos/Glossy Blue Glass Dice.png",
+    "tags": [
+      "chance",
+      "risk",
+      "decision",
+      "dice"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "googly-eyed-ghost-under-a-blanket",
+    "src": "assets_for videos/Googly-Eyed Ghost Under a Blanket.png",
+    "tags": [
+      "fear",
+      "ghost",
+      "playful"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "leaping-figure-in-teal-streetwear",
+    "src": "assets_for videos/Leaping Figure in Teal Streetwear.png",
+    "tags": [
+      "movement",
+      "energy",
+      "fashion",
+      "freedom"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "statue-of-liberty-in-a-blue-puffer-jacket",
+    "src": "assets_for videos/Statue of Liberty in a Blue Puffer Jacket.png",
+    "tags": [
+      "freedom",
+      "fashion",
+      "new-york"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "translucent-red-glass-dice-pair",
+    "src": "assets_for videos/Translucent Red Glass Dice Pair.png",
+    "tags": [
+      "chance",
+      "risk",
+      "decision",
+      "dice"
+    ],
+    "styles": [
+      "object-pop",
+      "kinetic-editorial"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "repair-heart",
+    "src": "assets_for videos/Embroidered Heart Mended with a Bandage.png",
+    "tags": [
+      "repair",
+      "relationship",
+      "healing"
+    ],
+    "styles": [
+      "clean-explainer",
+      "object-pop"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  },
+  {
+    "id": "decision-rooks",
+    "src": "assets_for videos/Tilted Black and White Chess Rooks.png",
+    "tags": [
+      "strategy",
+      "decisions",
+      "business"
+    ],
+    "styles": [
+      "clean-explainer",
+      "object-pop"
+    ],
+    "scope": "shared",
+    "reviewed": true
+  }
+]

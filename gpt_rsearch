@@ -1,0 +1,1429 @@
+Research report: Agent-driven premium short-form video production
+8 December 2026 · Technical assessment for Mahliv Softwares · Ubuntu 24.04 / Ryzen 5 7430U / 14 GB RAM / no CUDA
+Executive recommendation
+Keep Remotion as the production engine for now, add HyperFrames as a serious second-engine candidate, and move expensive video AI operations to an on-demand GPU. The biggest quality improvements will come from better edit decisions, reusable motion design, subject separation, audio treatment and automated quality control—not from replacing your entire renderer.
+
+The ideal system is:
+Claude Code — Director and editor
+
+Short creative brief → structured edit decisions → validated JSON
+
+
+Speech & edit
+
+STT · EDL · timing
+
+
+Media intelligence
+
+Face · matte · depth
+
+
+Asset planning
+
+Graphics · B-roll · SFX
+
+
+
+
+Scene compiler + brand presets
+
+Validated beat sheet · reusable animations · asset cache
+
+
+Remotion
+
+Main composition engine
+
+
+HyperFrames
+
+Experimental HTML motion renderer
+
+
+
+
+FFmpeg finishing + automated QA
+
+Audio mastering · validation · client-ready MP4
+
+
+Recommended adoption order
+Priority	Technology	Role	Decision
+1	Remotion 4.x + FFmpeg	Final video pipeline	Keep and stabilise
+2	JSON scene compiler	Low-token authoring	Build immediately
+3	GSAP / SVG / Lottie presets	Premium motion design	Build curated library
+4	Deepgram or ElevenLabs Scribe	Word-level transcription	Benchmark against your existing STT
+5	MatAnyone 2 + SAM2	High-quality subject separation	Run on rented GPU
+6	DeepFilterNet / Auphonic / ElevenLabs	Voice enhancement	Tiered quality workflow
+7	HyperFrames	Alternative motion engine	Evaluate in parallel
+8	Automated perceptual QA	Delivery reliability	Make mandatory
+
+Important findings verified against current sources
+Remotion has a material commercial licensing consideration. Its December 2026 documentation permits qualifying individuals and for-profit organisations with up to three employees to use it commercially for free. Larger organisations generally need a company licence. Current published options include $25 per creator seat per month for eligible manual workflows, or $0.01 per render with a $100 monthly minimum for qualifying automated production. An AI agent does not automatically make the automation licence unnecessary. Your exact agency structure and workflow determine eligibility. 
+Remotion+2
+
+
+HyperFrames is now a credible alternative, not merely an idea. HeyGen's open-source repository documents an Apache-2.0 HTML/CSS/JavaScript-to-video engine, seekable animations, agent skills, a CLI and distributed rendering options. Its architecture is especially relevant to the low-token objective. Its claimed determinism is documented, but comparable performance on your Ryzen laptop remains unverified. 
+GitHub+2
+
+
+VEED OpenEdit is another relevant 2026 entrant. VEED's November 5, 2026 guide describes an agent-driven HTML/CSS composition pipeline using VEED Engine locally without a headless browser in the render path. It is worth testing, but not yet a reason to replace a working commercial production system without benchmarking stability and licensing dependencies. 
+VEED Help Center+1
+
+
+MatAnyone 2 is an important matting development. The CVPR 2026 project released inference code in March 2026 and targets fine boundary detail and robustness. It deserves a head-to-head evaluation against your RVM pipeline. Better model quality, however, is not proof of commercial licence eligibility or cost-effective local CPU performance. 
+GitHub+1
+
+Research evidence standard
+The remaining sections distinguish:
+- Verified: Supported by a linked official source, repository, paper or published pricing page.
+- Engineering estimate: A proposed range or calculation, not a benchmark on your exact laptop.
+- Unverified: A claim whose current pricing, licence, compatibility or performance cannot be established reliably.
+No system can guarantee a perfect “100%” edit. A realistic premium standard is a repeatable baseline, objective QA gates and human review for creative judgement and difficult footage.
+1. Composition and rendering engines
+Engine comparison
+Quality is the achievable ceiling with competent templates, not a guarantee of attractive output. CPU figures are planning estimates for your Ryzen 5 7430U, not measured results. All estimates assume 1080 × 1920 at 30 fps, H.264 output and reasonably optimised media.
+Engine	Quality ceiling	CPU render speed, estimated	Stability	Licence	Agent friendliness	Verdict
+Remotion 4.x	Excellent	0.2–2 fps for heavy composites; faster for simple scenes	Good with bounded concurrency	Conditional free/company licence	Very good with templates	Production core
+HyperFrames	Excellent	Unverified; benchmark against Remotion	Promising, less proven in your workload	Apache-2.0	Excellent	Parallel pilot
+Revideo / Motion Canvas	Very good for procedural graphics	Unverified	Depends on project and media path	Check Revideo implementation; Motion Canvas MIT	Good	Specialised graphics
+VEED OpenEdit	Potentially excellent	No comparable verified benchmark	New/beta integration risk	Verify engine/service terms	Excellent	Evaluate
+OpenMontage	Depends on selected renderer	Depends on Remotion/HyperFrames	Orchestration-dependent	AGPL-3.0 in identified main repository	Excellent	Borrow architecture
+OpenCut	Good editing potential	Unverified	Active rewrite	MIT	Planned agent APIs	Not production core yet
+FFmpeg	Excellent for media processing; limited direct motion authoring	Often substantially faster than browser composition	Excellent when bounded	LGPL/GPL build-dependent	Excellent for automation	Editing + finishing core
+
+Remotion and HyperFrames both use browser-oriented composition and FFmpeg. HyperFrames' primary advantage is its plain-HTML authoring contract, not a verified universal speed advantage. OpenCut's repository explicitly says that its editor API, headless automation and MCP server are part of an ongoing rewrite. OpenMontage documents a multi-provider workflow incorporating both Remotion and HyperFrames, but its published licensing needs to be considered before incorporation. 
+GitHub+4
+
+
+A particularly important distinction: OpenMontage is an orchestration system, not a new independent high-performance video renderer. Comparing its FPS directly with Remotion would be misleading.
+Should you use more than one engine?
+Yes, but only under one scene-spec contract. Do not maintain two separate creative timelines.
+
+Use Remotion for talking-head reels, per-client reusable compositions and final overlays. Use FFmpeg for source normalisation, EDL cuts, audio, colour and encoding. Pilot HyperFrames on typography-heavy ads and animated illustrations. Select an engine by scene type only after the same ten test scenes are rendered through both.
+
+Do not rewrite all existing Remotion client compositions merely to save a few agent tokens. That savings is more reliably obtained through a compiler from JSON to React.
+2. Make Remotion stable on 14 GB RAM
+Your disk-filling incident changes the diagnosis. Four-way chunking may have avoided crashes, but that does not establish that Remotion fundamentally needs four chunks to render a 60-second reel.
+
+Start with these settings:
+Configuration	Starting value	Why
+Render concurrency	2	Limits simultaneous Chromium frames
+Alternative benchmarks	1, 2, 3	Find actual throughput/memory knee
+GL renderer	Default for 2D; swangle for software WebGL	Avoid unnecessary GL overhead
+Video decode threads	1–2	Lower simultaneous decoding pressure
+Render chunks	10–15 seconds	Bounds restart cost and resources
+Source proxy	540–720 px editing proxies	Faster iteration
+Final video	1080 × 1920, 30 fps	Platform-ready delivery
+Temporary disk headroom	Target 30–40 GB free	Operational safety target, not fixed requirement
+Cache	Content-hash keyed; capped	Avoid recomputing expensive assets
+
+Remotion 4 documentation recommends swangle on GPU-less environments for WebGL scenes and the default renderer for normal 2D work. It also documents a potential memory-leak problem with angle and recommends splitting long renders. <OffthreadVideo> has configurable decoding threads, whose default is two. 
+Remotion+1
+
+Recommended test command
+
+# From your existing Remotion project
+npx remotion gpu --gl=angle
+
+# First production baseline
+npx remotion render src/index.ts Reel out/test.mp4 \
+  --codec=h264 \
+  --concurrency=2 \
+  --gl=swangle \
+  --offthreadvideo-video-threads=1
+
+
+
+Test the default GL renderer separately; don't assume swangle is faster for 2D. Also check which Remotion CLI flags are supported by your pinned 4.x patch version.
+
+For measurement:
+
+/usr/bin/time -v npx remotion render \
+  src/index.ts Reel out/benchmark.mp4 \
+  --concurrency=2
+
+ffprobe -v error \
+  -show_entries format=duration,size \
+  -of json out/benchmark.mp4
+
+df -h .
+
+
+
+Log elapsed time, maximum resident memory, peak temporary storage, output bytes, dropped/failed frames and median render milliseconds per frame.
+
+Do not choose concurrency based on CPU thread count alone. Chrome instances, video decoders and frame buffers can exhaust memory before all 12 hardware threads are useful.
+OffthreadVideo, Video and alpha intermediate formats
+- Prefer <OffthreadVideo> for frame-accurate extraction from source video when its decoding and alpha support fit the workflow.
+- Test @remotion/media's <Video> where appropriate, particularly transparent playback and modern media support.
+- Keep using VP9-alpha WebM when the files decode correctly and disk economy is important.
+- Use ProRes 4444 when reliable alpha interoperability is more important than size, especially across distributed-render boundaries.
+- Prefer a separate 8-bit or 16-bit grayscale alpha-mask asset over repeatedly encoding transparent source video when the composition can apply the mask efficiently.
+Remotion specifically documents that transparent VP8/VP9 WebM can flicker at Lambda chunk boundaries and recommends ProRes with alpha for supported workflows. It also documents alpha handling differences between <OffthreadVideo> and the newer <Video> component. 
+Remotion+1
+
+Chunking correctly
+Split on exact integer frames, not rounded seconds. Render segments with identical dimensions, FPS, colour space, codec and encoder settings.
+
+For safety:
+1. Preflight free disk space and input availability.
+2. Render each chunk to a temporary filename.
+3. Validate with ffprobe and frame count.
+4. Atomically rename to its cache filename after successful validation.
+5. Concatenate validated chunks and mix the final audio.
+6. Validate the combined A/V duration and remove temporary files.
+For animations with easing, spring physics, simulated camera motion or particles, the render must depend on absolute composition frame time. A chunk starting at frame 600 must render identically to frame 600 in the complete composition.
+
+A naïve FFmpeg concat of separately encoded chunks can introduce boundary problems. Prefer a controlled stitching process that checks PTS/DTS continuity and frame count; re-encode final output if stream-copy concatenation is unreliable.
+Cloud rendering costs
+Cloud option	Cost basis	Indicative 60-second reel	Best use
+Local Ryzen CPU	Electricity and operator time	No incremental cloud fee	Standard reels
+Remotion Lambda	AWS compute + storage + requests + possible Remotion licence	Roughly $0.10–$2, workload-dependent	Parallel browser rendering
+Google Cloud Run	CPU/memory/runtime + storage/network	Roughly $0.05–$1.50, workload-dependent	Container-based rendering
+Runpod L4-class serverless	Published $0.75/GPU-hour	$0.0125 per GPU-minute of billable runtime	Matting/depth, not automatically browser rendering
+Runpod A100 serverless	Published $2.99/GPU-hour	$0.0498 per GPU-minute	Heavier ML inference
+
+Cloud-render reel estimates are unverified engineering budgets, not quotations or benchmarks. They exclude cold starts, transfers, storage, minimum billing, additional CPU/RAM and licence fees. In particular, renting a GPU does not guarantee Remotion's Chromium compositor or video decoder will use it.
+
+Runpod published updated serverless rates in December 2026, including L4-class at $0.75/hour and A100 at $2.99/hour. 
+Runpod+1
+ Remotion's distributed Lambda controls are documented through framesPerLambda and concurrency. 
+Remotion
+
+3. AE-grade motion graphics in code
+The highest-quality result comes from a motion-design language, not from loading more animation libraries.
+Motion technology selection
+Tool / technique	Visual potential	CPU feasibility	Cloud cost	Licence / agent fit	Verdict
+SVG + CSS/Remotion transforms	Excellent for 2D	Excellent	$0	Existing stack; excellent agent fit	Primary
+GSAP	Excellent choreography	Good	$0	Check current commercial terms	Use for complex reusable motion
+Lottie / dotLottie	Excellent for prepared animations	Good–moderate	$0	Runtime licence and asset licence separate	Use selectively
+Rive	Excellent interactive vector work	Moderate	$0	Runtime/editor/asset terms must be checked	Advanced presets
+Three.js / R3F	Excellent 3D	Slow in software rendering	Browser-render cost	Agent complexity high	Pre-render 3D
+Skia	Excellent custom 2D effects	Depends on effect	$0	Verify package/runtime terms	Special effects
+GLSL shaders	Excellent effects	Potentially very slow without usable GPU	GPU runtime cost	Good once encapsulated	Pre-render or selective
+Remotion motion blur	Excellent polish	Moderate–expensive	Render compute	Version-dependent	Selective
+Remotion transitions	Very good	Good	$0	Version-dependent	Standard library
+SVG path morphing	Very good	Excellent–moderate	$0	Good	Keep expanding
+
+These are engineering assessments, not independent visual-quality rankings.
+The five highest-return motion improvements
+
+
+
+
+
+
+
+
+
+
+1. Better typography choreography
+
+Use scale, tracking, blur-to-sharp reveals, word stagger and controlled overshoot. Match motion to the sentence's meaning, not every syllable.
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. Layered depth and compositing
+
+Use foreground subject, background graphic planes, soft shadows and subtle parallax. This creates a professional sense of space with mostly 2D rendering.
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Texture and optical polish
+
+Subtle grain, halation, restrained glow, vignette and occasional light leaks make flat compositions feel cohesive.
+
+
+
+
+
+
+
+
+
+
+
+
+
+4. Real visual metaphors
+
+Animate a decision tree, barrier, expanding circle or split path that helps explain the point. Relevance matters more than complexity.
+
+
+
+
+
+
+
+
+
+
+
+
+
+5. Camera-language presets
+
+Slow push-ins, controlled handheld offsets, whip transitions and virtual camera framing establish rhythm and continuity.
+
+
+
+Suggested animation timing language
+Use a small design-token system:
+Motion	Frames at 30 fps	Easing
+Micro tap / tick	3–5	Ease-out
+Text enter	7–11	Cubic or quintic ease-out
+Punch word	5–9	Overshoot, then settle
+Card reveal	9–15	Cubic ease-out
+Illustration build	15–30	Staggered easing
+Camera push	30–90	Smooth ease-in-out
+Graphic exit	5–9	Ease-in
+
+These timings are creative defaults, not scientifically established retention optimisations.
+
+For a high-quality punch word, animate scale 0.88 → 1.07 → 1.00, with opacity and a short directional blur. Offset the SFX onset by at most a few frames, depending on the intended impact. For depth, separate the face, graphic background and shadow into independently animated layers rather than applying a giant blur to the whole image.
+
+Pre-render expensive motion-blur and particle scenes to reusable alpha or opaque assets. Frame-deterministic transforms are usually a better use of your laptop than live software shaders.
+4. Commercial motion assets and licensing
+Source	Useful assets	Commercial suitability	API / agent access	Verdict
+LottieFiles	Lottie animations	Asset-specific licence	Catalogue/API capabilities require verification	Curated approved pack
+IconScout	Icons, illustrations, Lottie	Plan and asset-specific	API access/rights require verification	Curated approved pack
+Rive	Vector animation	Project/runtime terms	Runtime integration	Build your own
+Freesound	SFX	Mixed Creative Commons licences	API available	Filter licences
+Pixabay	Video, photos, audio	Subject to content licence and restrictions	API availability varies by media type	Useful with metadata
+Pexels	Stock video/images	Permissive with restrictions	Documented media API	Good B-roll
+Wikimedia Commons	Media	File-specific licences	API	Strong auditability
+NASA Image and Video Library	Space/science footage	Usually reusable US government material, exceptions apply	API	Niche B-roll
+
+Treat the commercial/API suitability of any catalogue whose terms were not verified in this research as unverified pending licence review.
+
+The agent should not randomly search the internet, download an animation and place it into paid client media. Instead, give it an approved asset registry:
+{
+  "id": "impact-whoosh-07",
+  "type": "sfx",
+  "path": "assets/sfx/impact-whoosh-07.wav",
+  "source": "approved-library",
+  "license": "commercial-project",
+  "client_use": true,
+  "paid_ads": true,
+  "expiry": null,
+  "sha256": "..."
+}
+
+
+The registry should store the purchase receipt or licence snapshot, asset author, original URL, retrieval date, rights to modify and distribute in client videos, and whether paid advertising is permitted.
+
+For LUTs, grain, light leaks and dust, creating your own procedural library is often safer than sourcing random free packs. A small generated noise/grain asset, an FFmpeg colour preset and a handful of licensed light-leak overlays can cover most needs.
+5. Transcription and intelligent editing
+Word-level STT comparison
+Your current ElevenLabs workflow is a good starting point. Do not replace it without testing error rates on actual client speech, especially names, code-switching and South-Asian accents.
+Tool	Accuracy / timing	CPU feasibility	API cost / minute	Licence	Agent fit	Verdict
+ElevenLabs Scribe v2	High potential, word timestamps	Cloud	~$0.0037 at published $0.22/hour API rate	Commercial service terms	Excellent	Keep baseline
+Deepgram Nova-3	Strong candidate, timestamped output	Cloud	~$0.0048 listed promotional rate	Commercial API	Excellent	Benchmark
+AssemblyAI STT-3.7	Strong candidate, structured output	Cloud	~$0.0035	Commercial API	Excellent	Benchmark
+WhisperX	Word alignment strong when transcript correct	Heavy on CPU with large models	Free locally; GPU runtime otherwise	BSD-2-Clause code; model terms separately	Good	Alignment fallback
+faster-whisper	Good model-dependent ASR	Feasible with smaller quantised models	Free locally	Permissive implementation; check weights	Excellent	Offline fallback
+whisper.cpp	Good model-dependent ASR	Feasible with quantised models	Free locally	Permissive implementation; check weights	Excellent	Lightweight local fallback
+NVIDIA Parakeet	Potentially strong English ASR	Depends on deployment/model size	Cloud GPU if necessary	Check specific weights	Good	Candidate
+NVIDIA Canary	Multilingual/accent candidate	Generally heavy locally	Cloud GPU	Check specific weights	Good	Selective candidate
+
+Published pricing checked: Deepgram lists Nova-3 monolingual at approximately $0.0048/minute on its current pricing page, while AssemblyAI published STT-3.7 batch pricing of $0.21/hour as of November 2026. ElevenLabs' API page advertises Scribe v2 at $0.22/hour on listed tiers. These are service-specific, potentially promotional rates and may not include add-ons. 
+Deepgram+2
+
+
+WhisperX is a BSD-2-Clause project supporting word-level alignment and diarisation. That establishes the software licence, not necessarily every model dependency's commercial terms. 
+GitHub+1
+
+
+The most accurate option for your particular accents remains unverified. Generic vendor accuracy claims cannot establish performance on your speakers.
+Run a real transcription bake-off
+Create a 30-minute evaluation set with:
+- Ten minutes of clear UK-accent coaching speech.
+- Ten minutes of South-Asian-accent English, including Urdu/Arabic names.
+- Ten minutes of noisy, interrupted or rapidly spoken material.
+Annotate 5–10 minutes manually to generate reliable reference word timings. Calculate word error rate and absolute word-boundary error in milliseconds. Also record missed speech, punctuation mistakes and hallucinated words.
+
+A good acceptance target is median boundary error at most 80 ms and 95th-percentile error at most 180 ms after alignment and correction. These are proposed production thresholds, not guaranteed model performance.
+
+Transcription must occur on the original media timeline. EDL cuts then remap words into the final timeline. Avoid retranscribing the final reel merely to recover timing after editing.
+6. Automatic rough cutting and edit decisions
+Editing tool comparison
+Tool / method	Quality	CPU	Cloud cost	Licence	Agent fit	Verdict
+Your Python EDL + FFmpeg	High when reviewed	Excellent	$0	Your code + FFmpeg build	Excellent	Keep
+auto-editor	Good silence-based rough cuts	Excellent	$0	MIT	Excellent	Borrow ideas
+Silero VAD / WebRTC VAD	Good speech activity	Excellent	$0	Check exact package	Excellent	Add if useful
+Forced-alignment word EDL	Very good for precise cuts	Excellent once timestamps exist	STT cost	Implementation-specific	Excellent	Primary
+Audio fingerprinting	Good exact duplicate detection	Excellent	$0	Library-specific	Good	Add
+Transcript semantic similarity	Useful retake detection	Excellent for small scripts	Low LLM cost	Model-specific	Excellent	Add
+Optical flow / RIFE	Variable jump-cut smoothing	Weak locally	GPU time	Model-specific	Moderate	Rare fallback
+
+auto-editor is published under MIT. 
+GitHub
+
+Cutting algorithm
+Your EDL builder should operate at the phrase level rather than blindly deleting all silences.
+
+Pass A — detect: Use VAD, aligned words, breaths, repeated phrases and acoustic energy. Flag candidate cuts; do not immediately remove them.
+
+Pass B — classify: Distinguish deliberate rhetorical pauses from dead air, hesitation, retakes and clipped false starts. Let the agent label a pause as retain, shorten or remove.
+
+Pass C — select takes: Group text-similar utterances in a time window. Score alternatives on completeness, acoustic quality, disfluencies, speaking energy and continuity. The longest or last take should not automatically win.
+
+Pass D — apply edits: Snap all cuts to exact frames, and preserve enough lead-in and tail room for natural consonants and breaths.
+
+Pass E — smooth: Use a 2–5-frame audio crossfade where appropriate and visually hide obvious jumps using punch-ins or B-roll. Do not use AI morphing indiscriminately; faces often develop distortions.
+Example editorial decision policy
+Signal	Suggested decision
+Silence under 120 ms	Usually keep
+Silence 120–350 ms	Context dependent
+Silence over 500 ms	Consider shortening
+Exact filler without semantic role	Candidate for removal
+Repeated unfinished clause	Remove weaker take
+Emphatic pause before punchline	Preserve
+Visible hand crossing face	Avoid jump cut during gesture
+Unexpected emotional expression	Preserve if story-relevant
+
+All numerical thresholds above are starting heuristics.
+How the LLM chooses graphics
+Feed the agent a condensed transcript containing word IDs, utterance timings, scene sentiment, speaker movement, detected faces and the edit brief. Have it produce one decision per meaningful beat, rather than specifying every animation frame.
+
+Recommend these rules:
+- Highlight consequential nouns, verbs, numbers and contrasts—not generic filler words.
+- Use one dominant graphic idea at a time.
+- Place a B-roll insert where a concrete place, action, object or example is introduced.
+- Use punch-ins at emotional emphasis or rhetorical turns.
+- Avoid adding a graphic over important eye contact or expressions.
+- Reserve complex matte-based foreground/background composition for planned hero moments.
+A good starter beat budget for a 60-second coaching reel is approximately 6–12 meaningful visual changes, excluding ordinary caption updates. This is an editorial recommendation, not a measured optimum.
+Published agent systems worth studying
+OpenMontage offers useful patterns around role-specific production stages, provider selection, pre-render quality checks, cost controls and post-render review. Its example library describes reference-driven planning and separate pipelines for talking-head footage and animated explainers. 
+GitHub+1
+
+
+HyperFrames provides a more directly applicable agent-authoring contract through its installed framework skills. 
+GitHub
+
+
+VEED OpenEdit supplies another example of a natural-language editing agent connected to deterministic rendering operations. 
+VEED Help Center
+
+
+Recommendation: borrow their orchestration structures, but keep the authoritative edit plan in your own validated JSON.
+7. Person matting: most important visual upgrade
+Your current RVM + MediaPipe gate solves an important problem: separating a particular person rather than accepting every foreground object. But it can also create a hard silhouette and destroy fine hair detail.
+
+The correct architecture is to keep instance selection separate from fine matting.
+Model comparison
+For the speed column, “local” refers specifically to a 14 GB CPU-only Ryzen system. I have deliberately avoided inventing FPS benchmarks where no comparable measurement was verified.
+Model	Boundary / temporal quality	CPU feasibility	Cloud cost for 60 s	Licence	Agent fit	Verdict
+RVM MobileNetV3	Good, temporally coherent	Feasible; current implementation proves this	GPU runtime only	GPL-3.0 official code	Excellent	Keep fallback; review obligations
+MatAnyone	High research potential	Impractical for full-resolution routine CPU production	GPU runtime; benchmark	Check S-Lab terms	Good	Research only until cleared
+MatAnyone 2	High research potential, improved fine details	Impractical locally	GPU runtime; benchmark	Non-commercial unless permission	Good	Do not use for clients without licence
+SAM2	Strong instance consistency; segmentation rather than fine alpha	Full video too expensive locally	GPU runtime	Apache-2.0	Excellent	GPU mask generator
+SAM2-Matte	Potentially strong	Impractical locally	GPU runtime	Specific project/weights unverified	Good	Evaluate only
+BiRefNet	Strong fine image boundaries	Heavy at HD; test reduced resolution	GPU runtime	MIT code; verify checkpoint	Good	Edge refinement trial
+BackgroundMattingV2	Strong in controlled settings	Likely slow at HD	GPU runtime	Check exact project/weights	Moderate	Controlled studio shoots
+MODNet	Useful fast portrait baseline	Feasible at reduced resolution	Low	Check exact project/weights	Good	Local alternative
+Runway / Unscreen / Cutout.pro	Depends on service and footage	Cloud	Per-minute/API terms unverified	Commercial plan-specific	Excellent	Paid fallback
+Higgsfield	Depends on supported endpoint	Cloud	Endpoint-dependent	Contract/API dependent	Excellent	Test existing account
+
+The official RVM repository explicitly states GPL-3.0, despite some forks and redistributed implementations using different packaging. Its published high FPS figures are from NVIDIA GPUs and must not be mistaken for Ryzen CPU performance. 
+GitHub+1
+
+
+MatAnyone 2's official licence permits non-commercial use and directs commercial users to request permission. Do not put its publicly released weights into a client production pipeline without obtaining those rights. 
+GitHub
+
+
+SAM2's official code and checkpoints use Apache-2.0. BiRefNet's repository code uses MIT, although individual downloaded checkpoints and dependencies still need checking. 
+GitHub+1
+
+GPU costs: realistic interpretation
+At the currently advertised Runpod L4-class rate of $0.75/hour:
+Billable GPU time	Infrastructure cost
+2 minutes	$0.025
+5 minutes	$0.063
+10 minutes	$0.125
+20 minutes	$0.25
+40 minutes	$0.50
+
+These numbers are exact arithmetic from the published hourly rate, not model inference benchmarks.
+
+For 1,800 full-HD frames, a model running at 5 FPS needs six GPU minutes, whereas a model running at 1 FPS needs 30 GPU minutes. Actual throughput must be measured with your model, resolution, worker, pre-processing and export format. Infrastructure billing can also include worker setup and idle time.
+Recommended production matting pipeline
+Edited speaker footage
+
+CFR frames · colour-normalised source
+
+
+SAM2 instance mask
+
+Cloud GPU · identify exact speaker
+
+
+Fine alpha estimator
+
+Commercially cleared model · cloud/local
+
+
+
+
+Confidence-aware alpha fusion
+
+Preserve hair edge · exclude background objects · avoid hard clipping
+
+
+Temporal correction + QA
+
+Flicker / holes / edge colour · export reusable matte
+
+
+Do not simply multiply the SAM2 segmentation mask by the fine alpha output. That can chop hair strands at the mask boundary.
+
+Instead, use the instance mask to establish confident foreground and background regions. Create a transition band around the boundary and let the alpha estimator solve fine detail in that band. Use conservative temporal smoothing away from motion boundaries; aggressive frame averaging produces ghost edges around moving hair and hands.
+
+For difficult footage, generate a clean initial segmentation for one frame, track it through the shot and re-prompt after scene cuts, new objects or occlusions.
+
+The acceptance test should include hair against a bright window, beard edges, moving hands, a microphone adjacent to the face and a plant close to the shoulders. Compare results at 200% zoom and in motion.
+Better approach for “text behind the head”
+You do not need expensive monocular depth for ordinary text-behind-speaker effects.
+
+Use:
+1. Original edited frame as the background.
+2. Text or graphics positioned above the original frame.
+3. Speaker foreground alpha placed above the text.
+Depth maps are only needed when graphics interact with the scene at multiple depth levels, rather than simply sitting behind the speaker.
+Depth comparison
+Model	Best use	CPU viability	Licence	Verdict
+Depth Anything V2 Small	Single-frame depth, light parallax	Feasible at reduced input resolution; full-frame slow	Apache-2.0	Recommended
+Depth Anything V2 Base/Large	Higher-capacity depth	Very slow locally	CC-BY-NC-4.0 weights	Avoid commercially without licence
+Video Depth Anything Small	Temporally coherent video depth	Heavy locally; test sparse frames	Apache-2.0	Cloud or selective
+Video Depth Anything Base/Large	More demanding depth	Not practical locally	CC-BY-NC-4.0 weights	Avoid without licence
+Depth Anything V3	Candidate for newer depth workflows	Not benchmarked	Exact checkpoint terms unverified	Research candidate
+
+The Depth Anything V2 and Video Depth Anything repositories explicitly distinguish commercially usable Small models from non-commercial Base/Large models. 
+GitHub+1
+
+
+For coaching reels, calculate depth at roughly 2–5 FPS for slow parallax, interpolate between maps and limit the virtual camera displacement. This is a suggested optimisation, and abrupt head movements may require denser sampling.
+8. Audio production
+Audio improvement may deliver more perceived polish per engineering hour than replacing your rendering engine.
+
+Your current two-pass loudnorm and music ducking are useful foundations. The next step is consistency across recordings, control of harsh speech peaks and sound effects that feel integrated rather than added randomly.
+Voice enhancement comparison
+Tool	Voice quality potential	CPU feasibility	Cloud cost	Licence / usage	Agent fit	Verdict
+DeepFilterNet	Very good noise suppression	Good	Free locally	MIT/Apache-2.0 code and weights	Excellent	Default local cleaner
+ElevenLabs Voice Isolator	Potentially excellent for noisy voice	API	Subscription/credit dependent	Commercial plan terms	Excellent	Difficult recordings
+Adobe Podcast Enhance	Good intelligibility; may alter timbre	Cloud	Plan/API availability unverified	Adobe service terms	Moderate	Manual comparison
+Auphonic	Excellent level consistency and production processing	Cloud	Monthly/minute pricing; confirm	Commercial service terms	Excellent	Premium mastering option
+Resemble Enhance	Very good research potential	Heavy for full-resolution CPU	GPU infrastructure	Exact weight terms unverified	Good	Evaluate
+FFmpeg audio filters	Very good conventional processing	Excellent	Free	Build-dependent LGPL/GPL	Excellent	Mandatory mastering
+RNNoise	Good lightweight noise reduction	Excellent	Free	Verify build	Excellent	Fast fallback
+
+DeepFilterNet's official repository explicitly licences its software and model weights under MIT or Apache-2.0, making it a strong candidate for commercial local use. 
+GitHub
+
+Recommended mastering chain
+
+Source analysis and restoration
+
+Remove DC offset, inspect clipping, apply moderate noise suppression and optional dereverb. Never assume aggressive isolation improves every clean microphone recording.
+
+
+
+
+Corrective EQ
+
+High-pass approximately 65–90 Hz as appropriate for the voice. Reduce muddiness or boxiness when present; avoid a universal EQ curve.
+
+
+
+
+Compression + de-essing
+
+Start around 2:1–3:1 speech compression with controlled gain reduction. De-ess only as needed, typically in the upper speech-presence/sibilance region.
+
+
+
+
+Music + SFX mix
+
+Add musical background and event-driven SFX. Duck to protect intelligibility, not merely to produce a visually smooth automation curve.
+
+
+
+
+Final loudness + true-peak verification
+
+Use −14 LUFS integrated as an internal delivery target and approximately −1 dBTP maximum true peak, then listen on phone and headphones.
+
+
+
+Important: −14 LUFS is a useful working target, not a universal official Instagram or TikTok specification. Different platform processing and programme dynamics may change perceived loudness.
+
+Your two-pass loudnorm must operate on the final mix or be followed by a final mix-level verification. Normalising voice and then adding music and impacts can raise the final integrated loudness and peaks.
+
+Example final analysis:
+
+ffmpeg -hide_banner -i final.mp4 \
+  -filter_complex "ebur128=peak=true" \
+  -f null - 2> reports/loudness.txt
+
+
+
+For sidechain ducking, consider FFmpeg sidechaincompress on the music bus driven by the voice signal. Add smoothing so the music does not audibly pump between syllables.
+9. Music, beat detection and SFX
+Music analysis tools
+Tool	Function	CPU	Cloud cost	Licence	Agent fit	Verdict
+librosa	Tempo/onset analysis	Good	Free	BSD-style	Excellent	Default
+Essentia	Music descriptors, rhythm	Good	Free	AGPL/copyleft concerns; verify deployment	Good	Selective
+madmom	Beat/downbeat detection	Good	Free	Licence/dependency restrictions to review	Good	Benchmark
+BeatNet	Streaming beat tracking	Model-dependent	Free/GPU	Check repository/weights	Good	Optional
+Demucs v4 / HT-Demucs	Stem separation	Slow locally	GPU runtime	Code/model terms to verify	Good	Cloud only when needed
+FFmpeg sidechaincompress	Music ducking	Excellent	Free	FFmpeg build	Excellent	Use
+
+For coaching content, synchronise selected graphics with strong musical onsets while preserving the speaker's natural timing. Do not move spoken words to arbitrary beat-grid positions.
+
+Run beat analysis once per track, save a JSON of beat timestamps, downbeats and energy regions, and reuse it for every client edit that uses the same licensed track.
+Commercial music sources
+Source	Agency suitability	Key restriction to verify
+Epidemic Sound	High potential	Client sublicensing, paid ads, account and channel coverage
+Artlist	High potential	Subscription tier, client projects, paid advertising
+Musicbed	High-end productions	Quote/use-specific licence scope
+Soundstripe	Agency workflows	Business licence, client and advertising rights
+Instagram/TikTok native music catalogue	Sometimes useful for native posts	Commercial content eligibility and platform restrictions
+
+I could not reliably verify December 2026 API catalogue rights or current per-track agency licence pricing for these music providers. Their usage policies should be checked directly before standardising procurement. The existence of an API does not mean it grants downloading, remixing and sublicensing rights.
+
+For client promotional reels, don't assume that a popular song available in the consumer Instagram music library can be legally incorporated into a commercial advertisement. You need the appropriate rights covering the composition, recording, advertising use, platforms, territories and duration.
+Sound design rules
+Use three classes of SFX:
+- Functional: clicks, UI confirmation, swipes, interface toggles.
+- Physical: whooshes, drops, movements, pops, object impacts.
+- Emotional: tonal risers, tension swells, low hits, transitions.
+Each visual action should have an optional sound event. The default should be silence when sound adds no value.
+
+Create a curated kit of approximately 40–60 reliable, licensed effects instead of generating every whoosh through an AI API. Keep metadata for intensity, tonal range, duration and approved context.
+
+ElevenLabs SFX is useful for unusual custom sounds already in your workflow. Stable Audio and other generators may help for textures and ambience, but output rights are product- and plan-specific; commercial terms for their December 2026 offerings remain unverified here.
+Example SFX event
+{
+  "event": "punch_word",
+  "frame": 342,
+  "asset": "impact-soft-03",
+  "gain_db": -13,
+  "offset_frames": 0,
+  "fade_out_frames": 4
+}
+
+
+Do not use fixed gain values for every effect; incorporate SFX LUFS/peak metadata and a target perceived intensity. Protect the voice first.
+10. Enhancement and smart reframing
+Image and video enhancement comparison
+Tool	Best function	Ryzen CPU feasibility	Cloud cost	Licence	Agent fit	Verdict
+FFmpeg hqdn3d / nlmeans	Denoising	Good / moderate	Free	FFmpeg build	Excellent	Default
+Real-ESRGAN	Upscaling	Heavy; small clips or stills	GPU time	Check weights separately	Good	Cloud selectively
+Topaz Video AI	Premium enhancement	Not suitable locally without supported GPU	Desktop/software pricing	Commercial proprietary	Low automation fit	External workstation
+RIFE	Frame interpolation	Heavy locally	GPU time	Check implementation/weights	Good	Selective
+FILM	Frame interpolation	Heavy locally	GPU time	Check model/dependencies	Good	Alternative
+FFmpeg vidstab	Stabilisation	Good	Free	Build-dependent	Excellent	Use
+FFmpeg LUT/curves	Colour grading	Excellent	Free	Your LUT rights	Excellent	Use
+Face restoration/retouch models	Skin detail	Usually expensive locally	GPU time	Check model weights	Good	Conservative use
+
+Don't apply an upscaler to clean 1080p speaker footage just because it is available. Enhancement can make skin waxy, eyes uncanny or captions oversharpened.
+
+Use a quality router: diagnose blur, noise, compression and exposure; then apply only the necessary treatment. For client coaching reels, natural skin texture and accurate identity are more important than artificially smooth faces.
+
+Example FFmpeg finishing stage:
+
+ffmpeg -i input.mp4 \
+  -vf "hqdn3d=1.5:1.5:3:3,eq=contrast=1.03:saturation=1.04" \
+  -c:v libx264 -preset medium -crf 18 \
+  -pix_fmt yuv420p \
+  -c:a aac -b:a 192k \
+  output.mp4
+
+
+
+This is a starting example, not a universal colour grade. For best results, grade each source under a saved client camera preset and confirm the proper colour transfer before applying LUTs.
+Auto-reframe to 9:16
+Use MediaPipe face landmarks or another lightweight face detector to construct a time series of face centres. Combine face position, upper-body landmarks and shot boundaries.
+
+The crop should behave like a camera operator:
+- Keep the eyes in an appropriate upper portion of the frame.
+- Leave look-room in the direction of gaze when useful.
+- Smooth camera movement with a low-pass filter or critically damped spring.
+- Limit pan velocity and acceleration.
+- Recompute framing at hard scene cuts, rather than dragging the crop across a discontinuity.
+- Preserve room for captions and graphic overlays.
+For a 1920 × 1080 horizontal source cropped to a 9:16 vertical frame at full source height, the crop width is approximately 608 pixels. That severe loss of horizontal space makes subject tracking especially important.
+
+Avoid face-only tracking that follows every head nod. It creates distracting micro-panning. Track a stable head-and-shoulders region instead.
+11. Generated B-roll
+Generated footage is best used for clearly differentiated narrative visuals, not as a replacement for genuine client product demos, screen captures or factual footage.
+Model comparison
+Model/provider	Strength	Local CPU	Cost	Commercial usage	Agent fit	Verdict
+Google Veo 3.1	Cinematic clips, native audio options	Not local	Verified $0.05–$0.60/sec depending on tier/resolution	API terms and content policies	Excellent	Premium choice
+Kling	Motion and image-to-video	Not local	Endpoint/model-specific; unverified	Provider/API terms	Excellent	Test
+Runway	Video generation/editing ecosystem	Not local	Credit/model-dependent; unverified	Subscription/API terms	Excellent	Premium alternative
+Seedance	Video generation	Not local	Endpoint/model-specific; unverified	Provider/region terms	Excellent	Test
+Higgsfield API	Cinematic motion workflows	Not local	Existing account/endpoint rates	API contract	Excellent	Keep
+Image generation + 2.5D	Controlled product/still animation	Local composition	Model cost + rendering	Model/asset-specific	Excellent	Best budget default
+
+Google's published Gemini API page lists Veo 3.1 tiers at $0.05/sec for 720p Lite, $0.08/sec for 1080p Lite, $0.10–$0.12/sec for Fast and $0.40/sec for Standard 1080p video with audio. 
+Google AI+1
+
+Example: one 6-second Veo 3.1 insert at 1080p
+Lite
+$0.48
+
+Fast
+$0.72
+
+Standard
+$2.40
+
+
+Published rate multiplied by six seconds; excludes retries, related assets, editing and taxes.
+For product advertising, I'd prioritise the actual product screenshot, animated screen recording, masked UI elements and a well-designed motion sequence. Generated video should introduce atmosphere or demonstrate an otherwise difficult-to-film concept.
+
+Do not use generic AI clips of people as misleading depictions of actual customer experiences, clinical outcomes or product performance.
+12. Low-token agent architecture
+This is the part most likely to give your agency a durable competitive advantage.
+
+The agent should make editorial decisions, not implement animations from scratch on every job.
+Recommended repository
+
+video-production/
+├── clients/
+│   └── client-a/
+│       ├── brand.json
+│       ├── editorial-policy.json
+│       ├── captions.json
+│       └── outro/
+├── projects/
+│   └── reel-001/
+│       ├── brief.json
+│       ├── transcript.json
+│       ├── edl.json
+│       ├── scenes.json
+│       ├── assets.lock.json
+│       └── reports/
+├── packages/
+│   ├── schema/
+│   ├── timeline-compiler/
+│   ├── remotion-renderer/
+│   ├── hyperframes-renderer/
+│   ├── motion-presets/
+│   ├── audio-engine/
+│   ├── matte-engine/
+│   └── qa-engine/
+├── assets/
+│   ├── sfx/
+│   ├── music/
+│   ├── lottie/
+│   ├── overlays/
+│   └── fonts/
+├── tools/
+│   ├── ingest.py
+│   ├── transcribe.py
+│   ├── build_edl.py
+│   ├── track_face.py
+│   ├── build_matte.py
+│   ├── preview.py
+│   ├── render.py
+│   └── qa.py
+├── .claude/
+│   └── skills/
+│       ├── edit-reel/
+│       ├── design-motion/
+│       ├── sound-design/
+│       ├── make-broll/
+│       └── review-video/
+├── cache/
+└── manifests/
+    └── model-licenses.json
+
+
+
+Scene-spec example
+This is an illustrative schema instance, not an existing public standard.
+
+{
+  "schema_version": "1.0",
+  "project_id": "coach-reel-001",
+  "client": "client-a",
+  "fps": 30,
+  "resolution": [1080, 1920],
+  "duration_frames": 1800,
+  "template": "premium-coach-v2",
+  "edit": {
+    "edl": "edl.json",
+    "face_track": "cache/face-track.json",
+    "matte": "cache/matte.mov"
+  },
+  "beats": [
+    {
+      "start": 0,
+      "end": 120,
+      "type": "hook",
+      "layout": "speaker-center",
+      "camera": "push-01",
+      "caption_style": "bold-contrast",
+      "emphasis_word_ids": [3, 7],
+      "graphics": [
+        {
+          "preset": "word-impact",
+          "text": "THE REAL PROBLEM",
+          "anchor": "behind-speaker",
+          "start": 18,
+          "duration": 40,
+          "variant": "premium"
+        }
+      ],
+      "sfx": [
+        {
+          "preset": "impact-soft",
+          "frame": 18
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "voice_chain": "warm-clear-v2",
+    "music_preset": "subtle-inspiring",
+    "target_lufs": -14,
+    "max_true_peak_db": -1
+  },
+  "qa": {
+    "preset": "instagram-reel-strict"
+  }
+}
+
+
+
+The agent only chooses a small number of parameters: timing, selected words, composition and preset IDs.
+
+The animation implementation should live in stable code with exhaustive unit and visual tests.
+Preset library to build first
+Preset family	Initial quantity	Examples
+Typography	12	Punch, split, masked reveal, tracking expand
+Speaker camera	6	Push, pull, side-shift, emphasis zoom
+Diagrams	10	Compare, staircase, choice tree, timeline
+Backgrounds	8	Grid, soft gradient, editorial cards
+Transitions	8	Wipe, match cut, hard flash, whip
+Caption styles	6	Minimal, bold, highlighted, editorial
+Sound events	12	Ticks, swipes, hits, risers
+Outros	Per client	Branded CTA, end card, simple logo
+
+A library of 40–60 coherent presets is more valuable than hundreds of loosely styled effects.
+Token budgeting
+Make Claude Code call compact CLI tools that return structured summaries rather than lengthy FFmpeg logs or frame-by-frame metadata.
+
+For example:
+
+videoctl ingest raw.mp4 --project reel-001
+
+videoctl analyse reel-001 --json
+
+videoctl plan reel-001 \
+  --template premium-coach-v2
+
+videoctl preview reel-001 \
+  --beats 0,2,4 --scale 0.5
+
+videoctl render reel-001 \
+  --profile production
+
+videoctl qa reel-001 --strict
+
+
+
+videoctl is a proposed internal tool, not an existing installed executable.
+
+The analyse response should contain only essential data such as duration, speaker boxes, transcript summary, recommended cuts, asset availability, rights status and estimated cost.
+
+Avoid sending full transcripts and all animation source code to the model repeatedly. Provide searchable chunks and concise component descriptions.
+Cache design
+Hash key examples
+transcript:
+sha256(audio + stt_model + stt_settings)
+
+edl:
+sha256(transcript_hash + edit_policy)
+
+face-track:
+sha256(video_hash + detector_version)
+
+matte:
+sha256(edited_video_hash + mask_model + matte_model + settings)
+
+graphic:
+sha256(preset_version + props + frame_range)
+
+render:
+sha256(scene_spec + assets_lock + renderer_version)
+
+
+A change to caption colour should not trigger transcription or person matting again.
+
+A change to the edit cuts, however, may invalidate timing and foreground caches. Cache your original-source tracks separately and transform them through the EDL where possible.
+Claude Code skills vs MCP
+Use skills for stable workflows and decision policies, such as how to cut a coaching reel or check visual hierarchy. Use MCP tools for executable operations such as searching licensed assets, generating a preview, reporting QA failures or submitting a cloud GPU job.
+
+The distinction saves tokens and limits unstructured tool execution.
+
+Borrow these concepts:
+Project	Pattern worth borrowing	What not to copy
+HyperFrames	Compact agent skills, seekable animation contract	Framework-specific assumptions unless adopted
+OpenMontage	Workflow routing, cost estimates, provider selection, QA gates	Huge skill/context library loaded on every reel
+OpenEdit	Natural-language editing backed by concrete edit operations	Cloud dependencies without cost controls
+OpenChatCut	Editable multitrack timeline and MCP model	AGPL code without compliance review
+OpenCut	Emerging headless/editor architecture	Unfinished APIs
+Your existing EDL	Frame-exact, auditable cutting	Hard-coded assumptions across clients
+
+OpenChatCut's documentation identifies AGPL-3.0-or-later for its open-source edition. OpenMontage's identified main repository reports AGPL-3.0. OpenCut is MIT but its architecture remains under redevelopment. 
+OpenChatCut+2
+
+
+AGPL does not automatically prohibit commercial usage. It creates obligations that can be material, particularly when software is modified, deployed as a network service or distributed. Treat it as a legal architecture question, not a blanket ban.
+13. Automated quality assurance
+Your QA system should operate at three stages: before render, during render and after render.
+QA gates
+Problem	Detection method	Proposed acceptance test	Action
+Text over face	Face boxes × text bounding boxes	Zero unintended overlap in protected facial region	Reposition or fail
+Matte holes	Connected-component analysis inside foreground	No persistent large internal holes	Regenerate matte
+Matte flicker	Temporal alpha differences compensated for motion	Flag spikes and changing hair boundaries	Review
+Caption drift	Word time versus caption frame	Typically within 2–3 frames after manual alignment	Rebuild captions
+Loudness	FFmpeg ebur128 / loudnorm	Internal target −14 LUFS ±1	Re-master
+True peak	FFmpeg true-peak analysis	At most −1 dBTP target	Limit/remaster
+Black frames	FFmpeg blackdetect	No unintended black frames	Fail
+Frozen frames	FFmpeg freezedetect	No unintended freezes beyond threshold	Review
+A/V sync	PTS checks + speech correlation	Within approximately 1–2 frames	Review/re-encode
+Reels safe zones	Text masks vs configured exclusion polygons	No required text in blocked UI areas	Re-layout
+Missing assets	Manifest and path validation	Zero missing/unlicensed assets	Fail
+Output dimensions	ffprobe	1080 × 1920 at 30 fps	Fail
+Encoding	ffprobe/decode test	Full decode succeeds	Fail
+
+QA thresholds are proposed internal delivery standards, not platform specifications.
+
+For speech sync, waveform/onset correlation or specialised lip-sync analysis can identify gross offsets, but a single fixed mouth-motion offset is not a reliable ground truth. Flag suspect clips for manual inspection.
+Practical FFmpeg checks
+
+# Decode test
+ffmpeg -v error -i final.mp4 \
+  -f null - 2> reports/decode-errors.txt
+
+# Black frames
+ffmpeg -i final.mp4 \
+  -vf "blackdetect=d=0.10:pix_th=0.05" \
+  -an -f null - 2> reports/black.txt
+
+# Frozen frames
+ffmpeg -i final.mp4 \
+  -vf "freezedetect=n=-50dB:d=0.50" \
+  -an -f null - 2> reports/freeze.txt
+
+# Stream structure and timestamps
+ffprobe -v error \
+  -show_streams -show_format \
+  -of json final.mp4 > reports/probe.json
+
+
+
+Make QA produce a machine-readable report:
+{
+  "status": "review_required",
+  "technical_pass": true,
+  "issues": [
+    {
+      "type": "caption_face_overlap",
+      "severity": "high",
+      "frame_start": 330,
+      "frame_end": 358,
+      "suggested_fix": "move-caption-lower"
+    }
+  ],
+  "delivery_allowed": false
+}
+
+
+Safe-zone strategy
+Do not hard-code one universal Instagram safe zone. Feed-specific overlays vary by placement, account, screen and platform.
+
+Create configurable guides for Reels, Reels feed previews, Stories, TikTok and paid ad placements. Keep primary titles, captions, logos and CTAs inside conservative protected polygons. Re-test against up-to-date screenshots and platform specifications.
+
+For each beat, check not only whether text intersects the face but whether its animated path temporarily crosses a face or UI exclusion region.
+14. What premium short-form looks like in 2025–2026
+There isn't a universal scientifically proven “cuts per second” target. In coaching content, aggressive editing can reduce perceived credibility and emotional connection.
+
+A polished premium reel should contain:
+- An immediate, topic-specific opening that communicates a reason to watch.
+- Meaningful editing that removes friction without destroying natural delivery.
+- Captions that are accurate and legible, with selective emphasis.
+- An intentional visual hierarchy, not five competing moving elements.
+- Sound design at major beats rather than a whoosh on every word.
+- Strong, contextually relevant B-roll or metaphors.
+- Clean visual continuity and a restrained brand identity.
+Recommended editorial density
+Category	Suggested style	Proposed baseline
+Coaching / thoughtful discussion	Calm premium	1 major visual change every 4–8 sec
+Fast educational explainers	Energetic	1 major change every 2–5 sec
+Product demonstrations	Clear and kinetic	Change with UI action or benefit
+Paid performance ads	Front-loaded proof	Hook within roughly first 1–3 sec
+Emotional stories	Deliberate	Preserve meaningful pauses
+Captions	1–2 lines, selective emphasis	Readability over speed
+Graphics	One primary idea at a time	Avoid constant clutter
+
+These are creative operating ranges. They are not verified platform retention benchmarks and should be tested on each client's audience.
+References for style study
+
+
+
+
+
+
+
+
+
+
+Alex Hormozi
+
+Study direct hooks, statement-led editing, aggressive information hierarchy and caption emphasis. Use this as a performance-marketing reference, not necessarily as your premium coaching aesthetic.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ali Abdaal
+
+Study explanatory diagrams, relaxed pace, precise B-roll and how graphics clarify complex ideas.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Johnny Harris
+
+Study visually motivated motion graphics, maps, layering, editorial typography and storytelling through compositing.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Daniel Schiffer
+
+Study product transitions, lighting, sound synchronisation and visual impact for commercial ads.
+
+
+
+These are style-study references, not a verified December 2026 ranking of the best-performing editors or agencies. Their relative retention performance and current editing teams were not independently established.
+
+For a thoughtful coach or author, I would combine restrained editorial storytelling with carefully chosen kinetic moments—not attempt to make every recording look like a hyperactive sales advertisement.
+15. Concrete build plan — ordered by quality gain per hour
+The quality gains below are prioritisation judgements, not experimental measurements.
+01
+
+Build the JSON compiler and preset registry
+
+High
+
+Define scene schema, temporal validation, 15 foundational components and brand tokens.
+Agent produces one complete 60-second reel with no newly authored animation component.
+
+
+
+
+02
+
+Improve edit intelligence
+
+High
+
+Add phrase-aware silence editing, retake groups and transcript-linked beat decisions.
+On ten source recordings, no accidental word clipping and each removed retake is explainable.
+
+
+
+
+03
+
+Create a premium motion kit
+
+High
+
+Build typography, editorial illustrations, camera and transition presets with coherent easing.
+Render a 20-second showreel of ten presets with no visibly broken frame boundaries.
+
+
+
+
+04
+
+Standardise audio processing
+
+High
+
+Integrate DeepFilterNet, voice EQ/compression, dynamic music ducking and final loudness QA.
+All test reels pass loudness/true-peak gates and human A/B listening against the current chain.
+
+
+
+
+05
+
+Stabilise and measure rendering
+
+High
+
+Preflight disk, cap render concurrency, benchmark GL modes and introduce cache manifests.
+Twenty consecutive 60-second renders finish successfully with no unexplained cache growth.
+
+
+
+
+06
+
+Improve mattes and speaker tracking
+
+High but more expensive
+
+Benchmark existing RVM, MODNet, commercially cleared fine-alpha models and SAM2 GPU masking.
+All hard-shot samples pass human edge review; no prominent plant/microphone contamination or temporal flicker.
+
+
+
+
+07
+
+Add automatic layout and visual QA
+
+High
+
+Test caption/face overlap, UI safe zones, frame integrity, alpha holes and exact output duration.
+Synthetic fault clips are correctly rejected by the corresponding QA rule.
+
+
+
+
+08
+
+Pilot HyperFrames and OpenEdit
+
+Medium
+
+Rebuild the same five scenes under each renderer and record exact time, memory, output and visual parity.
+New engine only adopted if quality/maintenance or measured throughput beats the existing pipeline.
+
+
+
+
+09
+
+Introduce bounded generated B-roll
+
+Medium
+
+Build commercial asset registry, approval gates, model router and per-job spend limit.
+Every inserted asset has reproducible source, rights, cost and accepted visual output.
+
+
+
+
+Recommended evaluation set
+Before migrating any critical component, freeze ten representative reels with different challenges: clean talking head, noisy phone speech, dark footage, curly hair, moving hands, nearby microphone, busy background, repeated takes, horizontal product demo and heavy motion graphics.
+
+Store their source media, manually approved edit plan, reference frames, expected audio characteristics and QA annotations.
+
+Changes should be evaluated on these fixed inputs, rather than on whichever new reel happens to be in production.
+16. Initial installation and version strategy
+Pin exact versions after testing, rather than installing every package's latest release into the existing project.
+
+For production, I recommend preserving your known working Remotion 4.x patch and Node 22 environment in the lockfile while testing Remotion 5 separately. Remotion's own December 2026 docs document changes in version 5, including rendering defaults and licensing details. 
+Remotion+1
+
+Core packages
+
+# Existing production project
+npm install --save-exact gsap zod
+
+# Match the existing Remotion patch version when adding packages
+npm install --save-exact \
+  @remotion/lottie@YOUR_REMOTION_VERSION \
+  @remotion/transitions@YOUR_REMOTION_VERSION
+
+# Ubuntu dependencies
+sudo apt update
+sudo apt install -y \
+  ffmpeg jq python3-venv \
+  libvips-tools
+
+# Python environment
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install \
+  numpy scipy pillow opencv-python-headless \
+  librosa soundfile pydantic
+
+
+
+These commands are a starting setup, not a verified compatibility-locked dependency manifest. Review the package lock, model dependencies and Python 3.12 compatibility before promoting to production.
+Optional local audio enhancement
+
+source .venv/bin/activate
+python -m pip install deepfilternet
+
+# Inspect CLI options after installation
+deepFilter --help
+
+
+
+Official project: DeepFilterNet.
+Optional offline transcription
+
+source .venv/bin/activate
+python -m pip install faster-whisper
+
+# Optional separate local whisper.cpp experiment
+git clone https://github.com/ggml-org/whisper.cpp
+cmake -S whisper.cpp -B whisper.cpp/build
+cmake --build whisper.cpp/build \
+  --config Release -j 4
+
+
+
+WhisperX should be installed in a separate Python environment or container because of model, PyTorch and alignment dependencies.
+HyperFrames pilot
+
+# Use a separate pilot project or Git worktree
+npx hyperframes skills update
+
+# Inspect available CLI functions
+npx hyperframes --help
+
+
+
+HyperFrames documents these skills-management commands in its repository. Verify Node, package and render runtime requirements before running its CLI. 
+GitHub
+
+VEED OpenEdit pilot
+
+# Execute only in a disposable pilot workspace
+npx skills add veedstudio/open-edit \
+  --skill open-edit
+
+
+
+This installation route is described in VEED's official repository. Since it installs agent instructions, review the skill files and permissions before allowing the agent to execute commands or spend credits. 
+GitHub
+
+Model deployment isolation
+Use a separate Python/containers environment for ML models. Do not add PyTorch, SAM2, fine matting and diffusion dependencies directly to the lightweight editing CLI's environment.
+
+You want one stable production renderer, one lightweight analysis environment and one cloud GPU image for approved high-cost workloads.
+17. What a reel should cost
+A 60-second video is not necessarily a 60-second input: transcription may process several minutes of raw recording, matting may run on only selected scenes, and generated assets are billed by generation duration rather than final reel duration.
+
+For budgeting, the examples below assume approximately three minutes of source audio, 60 seconds of edited output and 10–20 seconds of graphics layered behind a speaker.
+Per-reel cost model
+Illustrative
+
+
+LocalHybridGeneration-heavy
+
+Estimated variable cost / reel
+$1.58
+
+For 30 reels
+$47.52
+
+
+Reels per month
+
+30
+
+
+
+
+Transcription
+
+$0.01
+
+
+
+
+Matting
+
+$0.25
+
+
+
+
+Generated video
+
+$0.72
+
+
+
+
+Audio
+
+$0.25
+
+
+
+
+Rendering
+
+$0.25
+
+
+
+
+SFX
+
+$0.10
+
+
+
+
+
+Cloud matting + one 6-second Veo Fast insert. These figures mix published API rate calculations and illustrative infrastructure allowances. They exclude human labour, Claude Code/API tokens, recurring subscriptions, music licences, taxes and failed generations.
+For cost governance, authorise generation only after a projected budget is calculated, then set provider-specific retry and spending caps. A failed generated video can otherwise consume the cost of multiple normal edits.
+Hidden fixed costs
+Your cost ledger must also include:
+- Remotion licensing if your organisation and automation use case require it.
+- Audio subscriptions and asset licences.
+- Claude Code usage, including retries and long-context reviews.
+- Storage and transfer fees for cloud video processing.
+- GPU startup/idle time.
+- Human editorial and final quality review.
+The cheapest production workflow often avoids generating any B-roll and uses the client's genuine video, screenshots, licensed stock and reusable motion presets.
+18. “Do not use” and licence-risk list
+Technology / practice	Status	Reason
+MatAnyone 2 published code/weights for paid reels	Do not use without permission	S-Lab non-commercial licence
+Depth Anything V2 Base/Large weights	Do not use without licence	CC-BY-NC-4.0
+Video Depth Anything Base/Large weights	Do not use without licence	CC-BY-NC-4.0
+RVM official GPL implementation embedded into a proprietary distributed product	Review first	GPL-3.0 obligations
+OpenMontage AGPL code copied into proprietary platform	Review first	AGPL obligations
+OpenChatCut open-source code without compliance review	Review first	AGPL-3.0-or-later
+Remotion company automation without required licence	Avoid	Commercial licence exposure
+Full SAM2 inference on every 1080p frame locally	Avoid	Poor CPU fit
+Software-rendered live 3D everywhere	Avoid	High rendering cost
+Heavy diffusion/video generation on your laptop	Avoid	No CUDA, limited RAM
+Random free SFX/music from social media	Avoid	Unclear commercial rights
+Hard binary segmentation as the final hair alpha	Avoid	Jagged edges and lost hair
+Aggressive motion interpolation for every jump cut	Avoid	Facial and motion artefacts
+Automated smoothing of every facial feature	Avoid	Identity/detail degradation
+LLM-generated custom graphics code on every reel	Avoid	Token, consistency and maintenance waste
+Migrating core rendering solely for “AI-native” branding	Avoid	Unproven quality/throughput gain
+
+The most consequential restrictions above are verified in the model/project repositories. 
+GitHub+6
+
+
+The GPL and AGPL flags require careful assessment of how you integrate, modify, distribute or provide access to the software. Simply producing a video with a GPL-licensed executable does not inherently mean the rendered client video becomes GPL-licensed.
+19. Primary sources and verification register
+The following are the most consequential official sources, current repositories and documentation pages. Dates refer to the source publication, release or verification period where identifiable—not necessarily the date a page was first created.
+Source	Date / status	What it establishes
+Remotion licence FAQ	Updated December 2026	Employee thresholds, agent usage, automation licensing
+Remotion GL options	Checked Dec 2026	GPU/software renderer selection and warnings
+Remotion alpha rendering	Checked Dec 2026	WebM alpha, ProRes 4444 and Lambda limitations
+HyperFrames official repository	Checked Dec 2026	Apache licence, HTML rendering, agent workflow
+VEED OpenEdit	November–December 2026	Agent-driven editing pipeline
+OpenMontage	Checked Dec 2026	Orchestration architecture, AGPL licence
+OpenCut	Checked Dec 2026	MIT licence and development status
+WhisperX	Checked Dec 2026	Word-level alignment and BSD licence
+Deepgram pricing	Checked Dec 2026	STT API pricing
+AssemblyAI pricing	November–December 2026	Batch STT pricing
+ElevenLabs API pricing	Checked Dec 2026	Scribe API pricing
+Meta SAM2	Checked Dec 2026	Video segmentation and Apache licence
+MatAnyone 2	CVPR 2026, released March 2026	Matting method and project licence
+Robust Video Matting	WACV 2022; checked Dec 2026	Temporal matting and GPL licence
+Depth Anything V2	NeurIPS 2024; checked Dec 2026	Model variants and commercial-use restrictions
+Video Depth Anything	CVPR 2025; checked Dec 2026	Temporal depth model and checkpoint licensing
+DeepFilterNet	Checked Dec 2026	CPU voice enhancement and permissive licence
+Runpod GPU rates	Updated December 1, 2026	Cloud GPU infrastructure prices
+Google Gemini/Veo pricing	Checked Dec 2026	Veo 3.1 per-second generation prices
+auto-editor	Checked Dec 2026	Automated rough-cut software
+OpenChatCut documentation	Checked Dec 2026	Editor architecture and AGPL distinction
+
+Areas that remain unverified
+The research establishes a viable architecture, but it does not establish these as facts:
+- Exact Remotion versus HyperFrames versus OpenEdit FPS and peak memory on your laptop.
+- Which STT model wins on your own British and South-Asian speech corpus.
+- Commercial permission for MatAnyone 2 without a separate agreement.
+- A commercially cleared and demonstrably superior fine-alpha model for every difficult scene.
+- Precise 60-second matting inference costs for each candidate model.
+- Current commercial music catalogue API and sublicensing arrangements.
+- Exact December 2026 licensing and pricing for every Kling, Runway, Seedance and Higgsfield endpoint.
+- A verified universal short-form cut-rate or caption-density optimum.
+Those questions should be resolved through licence checks, vendor quotations and a controlled local/GPU benchmark—not fabricated rankings.
+
+Final decision for Mahliv Softwares
+Keep: Remotion, FFmpeg, your EDL system, existing ElevenLabs integration and per-client compositions.
+
+
+Build: A scene-spec compiler, premium motion preset kit, face-aware layout engine, speech-aware editing improvements, audio processing chain and strict QA.
+
+
+Move to cloud selectively: SAM2 instance tracking, computationally expensive commercially licensed fine matting, high-end enhancement and occasional generated B-roll.
+
+
+Benchmark: HyperFrames, OpenEdit, alternative STT providers and commercial fine-alpha options against your current production pipeline.
+
+
+
+The most important architectural rule is:
+
+Claude Code should decide what the edit means; the production system should already know how to make it look and sound premium.
+
+That separation gives you consistent visual identity, shorter agent prompts, lower token consumption, reproducible renders and a path to scaling client production without rebuilding the entire editing system each time.
+
+The immediate engineering priorities are the JSON-to-scene compiler, ten premium reusable motion presets, reliable audio mastering and a verified QA pipeline. Those are achievable without a new GPU or an expensive rendering migration.

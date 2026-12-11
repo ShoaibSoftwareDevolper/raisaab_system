@@ -1,0 +1,250 @@
+# Coach TAF — historical edit log
+
+Archived on Dec 11, 2026 to keep current context concise. These are historical decisions and checkpoints, not current direction. Current approval and defaults are in `../CONTEXT.md`.
+
+- **Dec 9, 2026 (Reel 03 v5, current):**
+  - **"Divorce" moment:** the picture turns black & white (reel.json `bw`); every gallery card cracks (white zigzag), splits in two and falls outward (`gallery.breakAt`), with crack and crumble SFX. The speaker returns full-screen and stays B&W through "…all of these things"; colour returns at "hindsight". The gold "Divorce" stays in colour.
+  - **Graph replaces the cutaway:** the yellow bar/cell cutaway and the progress bar are removed (user). The speaker pushes back and a light white line graph ("Over the years", Year 1–10) appears above: a gold "Work" line rises on "working hard", and a dark "Time with them" line falls on "how little" (`gallery.chart`, `GraphLight` in explain.tsx). The empty-chair card was dropped.
+  - Render: http://127.0.0.1:3400/?video=1c13e03a-5416-4652-82c3-69c56a0cc469 (QA pass). Final replaced; the clean video and voice are already current.
+- **Dec 9, 2026 (Reel 03 v4):**
+  - **Cut:** "Sometimes" had been clipped. Local ASR had collapsed it, and `videoctl fixwords` (also run automatically by `transcribe`) now snaps such words to the audio onset. Hook and "Sometimes it's…" are now one continuous shot; the edit is 67.07 s.
+  - **Chips removed** (user).
+  - **Pro redesign, no glow:** compare cards (frosted glass, briefcase vs home+heart icons; the first card strikes through when the second arrives, and the ✓ draws). Calendar widget: the gold pill counts MON→TODAY, then slides to TOMORROW on the word.
+  - **Push-back gallery** (user's 2nd reference `refrence_video_for bg_eamples_secene.mp4`): reel.json `gallery`. The speaker shrinks into a rounded card on a light backdrop and keeps talking, while photo cards fly in at the corners; the corner logo hides meanwhile. Used for coming home…interruptions (4 cards), empty chair, child waiting + reading together, and the memory photo. The working-late cutaway stays.
+  - **Music:** from frame 1, track from its 5 s point.
+  - **Pipeline:** render_range no longer deletes other runs' temp files; chunk retry added.
+  - Render: http://127.0.0.1:3400/?video=8830decd-1816-42e7-8938-e54976bddf23 (69.5 s, QA pass). All three deliverables rebuilt.
+- **Dec 9, 2026 (Reel 03 v3, cinematic):** The user gave feedback on v2 and generated 9 photoreal B-roll images in ChatGPT from my prompts. Originals are in `images/reel03/`; clean JPGs are in `images/reel03/broll/`.
+  - **B-roll:** new overlay type `broll` in `remotion/reel/explain.tsx`: full-screen photo, Ken Burns push and drift, dissolves. The cutaway can take a `bg` photo. Shots: coming-home, kids-playing, dinner-together, little-interruptions (9.7–20 s, chips on top); working-late behind the "Working hard" bar; empty-chair under the progress bar; child-waiting with "Present"; present-together at "profound difference"; memory-photo with "Memory".
+  - **Timing:** big words enter 0.2 s early and stay at least 1.3 s (reel.json `bigTiming`). The cutaway runs until "how little", so it now completes.
+  - **Text:** gradient descenders fixed (padding), so "Hindsight" shows its full g.
+  - **Font:** Plus Jakarta Sans (OFL, `fonts/PlusJakartaSans.ttf`) for words and UI; Inter stays for the logo tagline.
+  - **Camera:** no cut blur (`camera.cutBlur:false`); the user felt the cuts "stutter".
+  - **Music:** starts with the video at frame 1, no fade-in (trackAt 20.25 aligned to "divorce can"). Per-moment levels: hook; B-roll memories higher; dip on Divorce; cutaway up; question section sober; close up.
+  - **SFX:** soft whooshes on the B-roll; light bass on Divorce, Present and Granted; no boom at the end.
+  - Render: http://127.0.0.1:3400/?video=b885ccec-69e4-4406-9df8-895ec96668da (QA pass). Deliverable final replaced.
+- **Dec 9, 2026 (Reel 03 v2, reference style, superseded):** The user supplied `refrence_video_for_reel03.mp4` (a tool promo showing a talking-head reel) and asked for Reel 03 to match it 100%, with explanatory graphics and no cheap animation. Built `remotion/reel/explain.tsx`:
+  - white iOS-like chips;
+  - dark glass compare cards;
+  - an orange progress bar with a flame knob;
+  - a full-screen yellow bar-chart cutaway;
+  - a week calendar (today gold, tomorrow red).
+  Also a `kinetic` big-word style: lead words left/right, plus the big word in a gold gradient that scales in from a blur, with no glow. Captions lift and shrink while a lower-third graphic is on screen.
+  **Beats:** Divorced men / Married men, Value, Ordinary; chips (coming home, kids playing, dinner together, little interruptions) that strike through on "Divorce"; Hindsight; compare thought vs actually important; "Working hard" cutaway with "a better life"; a progress bar (time actually shared, 14%); Providing, Present, Ask yourself, Granted; the calendar; Memory, Value.
+  Render: http://127.0.0.1:3400/?video=297e0b28-844a-41e8-a7f3-c93aa6860520 (2068 frames, −14.0 LUFS, QA pass); the deliverable final was replaced.
+- **Dec 9, 2026 (Reel 03 music):** At the user's request the music is silent until 10 s, then fades in over 2 s (reel.json `music.startAt`/`fadeIn`). The track keeps running underneath, so the beat drop still lands on "Divorce can change…". Re-rendered audio only (`videoctl render --audio-only`, 3.5 min). Verified: −91 dB at 4.4 s (silent), music audible from about 12 s. Render: http://127.0.0.1:3400/?video=e9338334-86aa-47b7-bf10-234a1245b434. Deliverable final replaced; the clean video and voice are unchanged.
+- **Dec 9, 2026: Reel 03 delivered internally** (`coach_new2`, "What do divorced men know that married men don't?"). Not yet sent to Taf.
+  - **Edit:** free local transcript. The retake "hindsight gives you…" was cut and the first take kept ("what actually is important"). 82 s became 66.4 s, graded (`--grade`).
+  - **Audio:** voice chain v2 with denoise.
+  - **Style:** the approved Reel 02 style; 8 crisp big words (divorced men know, ordinary, coming home, hindsight, actually important, be present, for granted, a memory); corner logo; Snowfall music with its beat drop on "Divorce can change…"; a boom on "memory"; a slow fade to black.
+  - Render: http://127.0.0.1:3400/?video=e0b6fe15-ba5e-4f2f-9824-dbd396169548 (68.9 s, 2068 frames, −14.0 LUFS, QA pass).
+  - Three files are in `deliverables/reel03/`: final, clean (−16.8 LUFS, no text or music) and voice WAV.
+  - Next: Reel 04 from `coach_mew_3`.
+- **Dec 8, 2026 (v15):** The user asked for a slightly sharper video with light, better colour, and no vignette or shadow.
+  - `videoctl edl --grade`: unsharp 0.75, a soft S-curve, vibrance 0.18, slightly less warm; applied while re-cutting from raw, so there is one encode.
+  - reel.json `shade:false` removes the top/bottom darkening gradient.
+  - Render: http://127.0.0.1:3400/?video=286bafa8-a4aa-4979-b692-da33d6f1c6cb (QA pass). Final and clean replaced with the graded video.
+  - **Reel 03:** set up (graded edit still to do), render paused until the user says go.
+- **Dec 8, 2026 (v14):**
+  - **Captions fixed:** big words that had been lengthened for the illustrations hid spoken words (e.g. "the shame"). Reverted to the six original short big words; every spoken word now gets a caption, except "that you" under "carrying pain".
+  - **Text:** the user wants NO glow on text. The engine default is now `textShadow:"crisp"` (a tight 2–3 px shadow only).
+  - Render: http://127.0.0.1:3400/?video=71381a00-d2eb-4312-96a0-98205b87a38c (QA pass). Final replaced; the clean video and clean voice are already current.
+  - **Reel 02 is approved by the user** ("yeh fit hai").
+- **Dec 8, 2026 (v13, FINAL STYLE for Reel 02):** The user removed all animation and illustration assets. Reel 02 is now simple:
+  - coach video with captions and big words;
+  - voice chain v2;
+  - a slow fade to black at the end;
+  - a small Reel 01-style corner logo top-right (reel.json `cornerLogo`). It is a light variant, because the corner is dark here: white COACH (the full wordmark clipped to COACH) and white lines, gold TAF, phoenix and YOUR, with a soft shadow. It fades out when speech ends.
+  Derived art copies and the art brief were deleted. The user's own GPT images are kept in `images/reel2_assets/` unless they ask otherwise. Render: http://127.0.0.1:3400/?video=54ce8681-cd54-4c2c-b007-ff10bc631701 (QA pass, −14.0 LUFS); the deliverable final was replaced.
+- **Dec 8, 2026 (v12):** The user wanted the art BEHIND the text at low opacity, image swaps that cannot be noticed, and no cloud on the childhood photo.
+  - reel.json `artMode:"behind"`, `artOpacity:.5`. The art is centred behind the word and starts below the beard (y ≥ 1045), never on the face.
+  - Image pairs were re-cropped on a shared frame (house, flower, burden). All heart images are fitted to one size and position, and the halves form the whole heart.
+  - Crossfades: the new image fades in on top while the old one stays fully visible underneath, then cuts. No dip, no jump.
+  Render: http://127.0.0.1:3400/?video=f3282b9d-cc63-400b-9f15-9e4df6655b62 (QA pass, −14.0 LUFS); the deliverable final was replaced.
+- **Dec 8, 2026 (v11):** The user generated the illustrations in ChatGPT from `reel02/art-brief.md` (woman in a hijab; the child drawn from Coach Taf's childhood photo, which the user approved for use). The originals stay untouched in `images/reel2_assets/`; trimmed and renamed copies are in `images/reel02/art/`. The one fake-checkerboard image was cut out with BiRefNet, and faint haze was removed. New engine feature: image-layer art (`remotion/reel/art.tsx`): layers with pop, fade, float, breathe, move and rotate, plus code rain, sparkle, glow, dust and a polaroid frame, set per big word in reel.json. Beats: grief (man on crate + rain cloud), wilt (flower up → wilted + falling petal), couple (heart cracks and halves fly; happy → sad), family (child turns and walks away), house (whole → broken + dust), "long before my divorce" = **Taf's real childhood photo in a polaroid with a rain cloud**, burden (red sack → grey and numb at "stop"), heartbreak, heal (halves rejoin → gold kintsugi glow). Render: http://127.0.0.1:3400/?video=2f72915c-04af-4603-9f02-87d41e8f3541 (1809 frames, −14.0 LUFS, QA pass). Deliverable final replaced.
+- **Dec 8, 2026 (v10):** The user asked to (1) enhance the voice properly, with noise cancellation, and (2) show illustrations WITH the big words, in the style of a polished vector family illustration (no outlines, gradients), transparent.
+  - **Voice chain v2** (`videoctl voice`): gate, light denoise, warm/clear EQ with air, de-ess, compression. Real pauses went from about −47 dB to about −80 dB.
+  - **Vector kit** `remotion/mg/vector.tsx`: VPerson rig (coach look, woman, child), VHeart, and vignettes grief, wilt, couple, family, house, cloudman, burden, heartbreak, heal. They are attached to big words via `art` in reel.json, sit on the right over the vest (clear of the mic and face), with the text on the left.
+  - Three new word beats: fell apart, my children, the future.
+  - DeepFilterNet could not be used: the pip package needs a Rust compiler, and the prebuilt "slim" wheel has no license.
+  - Higgsfield had 0.1 credits, so the art is code-drawn.
+  - Render: http://127.0.0.1:3400/?video=236d949b-b2ff-4431-8dcf-ae71bcc97a6b (1809 frames, −14.0 LUFS, QA pass). Final, clean video and clean voice deliverables replaced.
+- **Dec 8, 2026 (v9):** The user asked to remove the masking and ALL background animation, and to drop the logo outro. Reel 02 is now plain:
+  - the coach video only, with captions and big words;
+  - when he finishes, the last frame holds and fades slowly to black over 2.5 s, music included (reel.json `end`);
+  - scene SFX removed; the person matte file was deleted.
+  Render: http://127.0.0.1:3400/?video=327a795a-997c-483b-ad99-fe30ce629a64 (60.3 s, 1809 frames, −14.0 LUFS, QA pass); the deliverable was replaced. The cartoon and line-art kits stay in `remotion/mg` for future use.
+- **Dec 8, 2026 (v8):** The user asked for a better coach mask, and for 2D cartoon "imagination" scenes behind him, so the viewer pictures the story while listening. New kit `remotion/mg/cartoon.tsx`: a character rig (man like the coach with grey swept hair and beard, woman, child; walk cycle, moods) and the presets couple, family, toonhouse, burden (pain variant) and toonheart, wired in `reel02/reel.json`. The line-art version is kept as `reel02/reel-lineart.json`. Mask v5: RVM at downsample 0.5 with a guided-filter edge snap (BiRefNet-portrait was sharpest but takes 42 s per frame on this CPU). Render: http://127.0.0.1:3400/?video=bf688dc2-8c0e-4fac-a34c-d9885d2b8783 (1872 frames, −14.0 LUFS, QA pass, deliverable replaced, old version pruned).
+- **Dec 8, 2026 (v7):** Reel 02 final rendered by `videoctl render` with the motion-graphics scenes and mask v4: http://127.0.0.1:3400/?video=34ee2a1e-b558-4ee2-96dd-bb0ce1869df5. 1872 frames, −14.0 LUFS, QA pass; the deliverable final was replaced. The user works alone, so Remotion is free for them.
+- **Dec 8, 2026 (system):**
+  - Reel 02 is now data-driven: `reel02/reel.json` plus the shared engine `remotion/reel`. It reproduces the old hand-coded composition pixel for pixel (diff 0.0 on 7 frames); the old Composition and Scenes files were removed.
+  - Motion-graphic scenes come from the shared presets in `remotion/mg/scenes.tsx`.
+  - Mask v4 = RVM gated by mediapipe, plus plant/green-spill removal and a 2 px choke (`tools/matte.py`).
+  - Renders go through `tools/videoctl render`.
+  - Reel 03 and later: copy `clients/_template/reel/` and follow `remotion/reel/README.md`.
+  - Message drafted for Taf (not yet sent by the user): work started; a tip to film from further back.
+- **Dec 8, 2026 (cleanup):** With the user's standing OK, deleted 53 superseded or failed render projects (16 GB). Kept: Reel 01 494dad8f (with music) and fa4cc08e (without music), and the current Reel 02 115ab4bc. The older render links in this log no longer work. The coach mask was rebuilt with Robust Video Matting (RVM; scratchpad rvm.py): mediapipe cut his right ear and left a room-coloured halo on the hair. RVM keeps the ear and fine hair, and uses its decontaminated foreground colour at the edges. Re-rendered into 115ab4bc; deliverable final replaced (−14 LUFS).
+- **Dec 8, 2026 (v6):** User feedback: the bass/deep voice FX sounded wrong, so the voice is back to the clean master and the two bass booms under it were removed. Graphics looked like they were breaking and the coach was not masked cleanly. Changes: a new person matte (mediapipe plus a guided filter on the frame, less temporal lag), and smooth scene motion (1–1.3 s eases; no shakes, flashes, shards, falling tiles or dust). Graphics now sit far back like an animated-film background (55% opacity, 1.6px blur) over the darkened room. Punch-ins are smaller and ease over 0.8 s, with a soft blur on every cut. `render_range.ts` now bundles with a slim public dir and deletes its own temp files: Remotion's default bundle copied all of public/ (2 GB) to /tmp on every render, which filled the disk and caused the "54 s crashes". 17 GB of old temp copies were deleted with the user's OK. Render: http://127.0.0.1:3400/?video=115ab4bc-68ee-4608-a428-ea484c26cda4. Deliverable final replaced. Also drafted a message to Taf: work has started; a tip to film further from the camera (re-record if possible, otherwise we work with the current clips); first reel update on Dec 8.
+- **Dec 7, 2026 (v5):** The user called the emoji icons cheap and asked for pixel-perfect animated SVG illustrations BEHIND the coach, like their reference reels (giant dial or word behind the speaker's head). Built `reel02/Scenes.tsx` with 5 scenes over a darkened backdrop with a coloured halo, and the person matte (`videos/reel02-person.webm`) on top: a gold diamond ring halo that cracks on "apart"; a house whose lights go out and roof crumbles on "building"; marble pillars that crack under the weight on "responsibility"; a pain dial that climbs into the red on "pain" and greys out on "stop recognising"; and a heart that beats, cracks on "wound", splits, dims, then heals with gold kintsugi seams and rays on "healing". New ElevenLabs SFX: crack.mp3, crumble.mp3, heal-shimmer.mp3. Render scale changed to 1 (1080x1920). A single long render crashes Remotion's compositor near 54s, so the final is built with `reel02/render_range.ts`: 4 muted chunks plus one audio pass, joined with ffmpeg copy. Render: http://127.0.0.1:3400/?video=60d3364e-1a3c-41aa-9f06-8d0ba5c76a0f. Deliverable final replaced (−14 LUFS).
+- **Dec 7, 2026 (v4):** The ending now uses Reel 01's brand reveal: dissolve to cream, then the phoenix rises, COACH lands, then TAF in gold (4.6s), with a whoosh into it and a boom on TAF. Added voice FX at key moments (`reel02/voice_fx.py` → `audio/reel02-voice-fx.wav`): deeper voice (pitch −1.2 st plus bass lift) on "the grief", "long before my divorce", "the deepest wound of my life" and "healing from it", and an echo tail on the last word of key lines. Bass booms sit under "grief" and "deepest". Lip-sync drift is under 10 ms. The clean deliverable voice stays without FX. Render: http://127.0.0.1:3400/?video=5ea72fcc-d34d-4af7-97d0-12b54c326649. The final in deliverables was replaced (62.4s, −14 LUFS).
+- **Dec 7, 2026:** Reel 02 v3. The user said the graphics were weak and the voice was buried. Music is now Ludovico Einaudi "Experience" (`audio/einaudi-experience.mp3`); its 1:51 string entry lands on "Because surviving something", and per-moment levels keep it under the voice. The voice was mastered from −37.5 to −17.6 LUFS (`audio/reel02-voice-master.mp3`). The graphics are now Fluent Emoji 3D icons (MIT, `images/reel02/fluent/`): ring→broken heart, father+son, house→derelict house, pillar building, backpack, broken heart, mending heart. They sit in the top corners in front, off the face. Big gold words on the chest, Poppins captions, SFX kept. Render: http://127.0.0.1:3400/?video=2d31b082-f395-4894-abdd-75c682a1f6e3. The final in `deliverables/reel02/` was replaced (−14.1 LUFS, 60.5s). Waiting for the user's review before it goes to Taf.
+- **Dec 7, 2026:** Reel 02 graphics redone. The user said the small corner icons were cheap and asked for bold graphics like example 1. Because the shot is tight (head about x 270–830), the bold gold gradient graphics now **frame the coach** in the free side columns and above the hair, never on the face:
+  - rings, struck out on "loss";
+  - father and child drifting apart;
+  - a house framing him, struck out on "building";
+  - a temple of columns for "relied upon".
+  Music from 0:55 of Arrival of the Birds, with SFX kept. Render: http://127.0.0.1:3400/?video=8c1396a3-c911-4372-9b78-cc9ba835ae9c. The final in `deliverables/reel02/` was replaced.
+- **Dec 7, 2026 (later):** the user rejected the example-3 style. **Reel 02 rebuilt in the example_video1 style:**
+  - Taf on screen throughout; one-word Poppins captions on the chest.
+  - Big two-tone words on the chest: "the grief", "not everything", "long before / my divorce", "carrying pain", "deepest wound", "healing".
+  - Gold line icons in the top corners, drawn on and struck through: rings, family, house, pillar.
+  - Punch-ins with soft blur cuts; a dimmed end frame with the logo.
+  - No b-roll and no parchment.
+  - Music: **Arrival of the Birds (Kizomba Cinematic)**, `audio/arrival-of-the-birds-kizomba.mp3`, starting at about 155 s so that the track's break falls under "the deepest wound" and its re-entry lands on "Because surviving something". It is ducked under the voice, as in Reel 01.
+  - Render: http://127.0.0.1:3400/?video=a0aacb0e-bba9-4659-be9e-c76a9cb77de6. The final (−14.3 LUFS) replaced the old one in `deliverables/reel02/`; the clean video and voice files are unchanged.
+  - The old composition is kept as `reel02/Composition-example3-style.tsx`.
+  - Lesson: with this tight framing, text behind the head is hidden, so big words go on the chest.
+- **Dec 7, 2026:** **Reel 02 delivered internally**, not yet sent to Taf. Source: `coach_new1`. Edit cut from 76s to 57.8s; the duplicated ending line was dropped. Style follows example 3, with Three Sticks music. Render: http://127.0.0.1:3400/?video=f5b5d35f-d99e-4f81-8920-1c53c6241f87. Three files are in `assets/deliverables/reel02/`: final (−14.8 LUFS), clean (no text/graphics/music) and the voice WAV. Code is in `reel02/` (`build_edl.py`, `Composition.tsx`, `project.json`). B-roll is CC0 (credits in `assets/images/reel02/CREDITS.md`). SFX were generated with ElevenLabs (click, sparkle, deep-whoosh, typing, card-slide, riser).
+- **Dec 7, 2026:** Taf moved to a one-month editing trial (4 original reels plus up to 4 from his recordings, $10 per reel, 3 files per reel). The strategy review is on hold. The user supplied 3 new clips, 3 style examples, an SFX reference and the Three Sticks music, now sorted into `videos/`, `videos/examples/` and `audio/`. Started Reel 02 from `coach_new1` (76s, one take; ElevenLabs transcript in `reel02/transcript.json`).
+- **Dec 3, 2026:** delivered Reel 01 v2 (with and without music). Client approved and sent the thumbnail brief, the "Speak to Him" principle and the strategy review request. We replied that the thumbnail will be made as described and the strategy feedback is in progress.
+- **Dec 4, 2026:** user decisions: (1) re-price with an Investment page; the amounts are still to come from the user. (2) Taf's team films the launch; we supply the shot list, consent pack and edit. (3) Brand system: Inter + black/white/gold (D9 changed). (4) v2 in GPT's decision-document order. Built **Strategy Review v2** (16 pages) with `strategy-review/build_v2.py` → `assets/docs/Coach-Taf-Strategy-Review-v2.pdf`. v1 is kept. Prices show "$ — TO CONFIRM". Not sent.
+- **Dec 4, 2026:** GPT critiqued our review: a good diagnosis, but not yet a delivery proposal. Corrections applied in the PDF (AI wording, paired Trial Reels test, reviews as a process, launch countdown with owners, standards "tested in the pilot"). Open decisions: fees/scope, launch film owner, brand system, v2 structure. See `research/11`.
+- **Dec 4, 2026:** GPT profile-name research was checked and logged in `research/11` and `12` (D21). Page 7 now shows the proposed Name "Coach Taf | Muslim Men's Coach", Bio 1 (outcome-first, book CTA) and LinkedIn Headline 1. The report phones now use iPhone mockup (`images/phone-frame.png`) with Reel 01 video frames (`images/frames/`).
+- **Dec 4, 2026:** made the report **visual-first** (16 pages). Added platform logos (Simple Icons SVG, in `assets/images/logos/`), phone mockups with real photos, an Instagram profile before/after, the §25 funnel, donut charts, an A/B test flow, the launch radial map, an evidence chart set, a risk heat-map, a publishing calendar and an icon roadmap. Built by `strategy-review/build.py` (+ `style.css`), which writes `report.html` and the PDF.
+- **Dec 4, 2026:** user rejected the first design. Rebuilt the Strategy Review PDF in the **Mahliv Softwares house style**: Poppins light + bold-italic headlines, diamond bullets, thin borders, circle icons, Mahliv logo on the cover and in the footer, green accent. Same file path. Content unchanged.
+- **Dec 4, 2026:** built the **Strategy Review PDF v1**: 15 pages, A4 landscape, Poppins and Inter, off-white with green accents, real photos only. Saved at `assets/docs/Coach-Taf-Strategy-Review-v1.pdf`. Higgsfield brief for optional visuals (upscale real photos; generated scenes with no people). Not sent to Taf yet.
+- **Dec 4, 2026:** received manual **V2.0** (sent first, later deleted by Taf). Saved as `assets/Coach_Taf_Manual_V2.0_superseded.pdf` and compared in `research/13`. Taf's V2.1 note says the six stages, three hooks, 24/month research and pilot scripts are "for consultation". Decisions v1 updated (D1, D7, D20).
+- **Dec 4, 2026:** wrote `research/12-decisions-v1.md`. Decided no more AI research is needed; the remaining gaps are Taf's own data (questions in §6). Next: the graphical PDF, after the user approves v1.
+- **Dec 4, 2026:** answers from Gemini, Grok and GPT were checked and logged in `research/11-ai-research.md`. GPT was the most reliable; Gemini had 2 invented or mis-cited facts. Found the **Bradford launch on 19 Dec 2026** (Khidmat Community Centre, 1–3 PM, hosted by Victoria) on Eventbrite. This is a content opportunity: film it, with consent. Next: write the synthesis for Taf's 8 questions.
+- **Dec 4, 2026:** research completed: website (10 pages), Substack, Amazon, Tea For Two, MuslimMatters, CreatorDB and web search. Organised into `research/00–10`. Website photos and the book trailer were saved to `assets/web/` and `assets/videos/`.
+
+- **Dec 9, 2026 (Reel 03 v6):** Changes from the user's feedback:
+  - Music now starts at full level on frame 1, from track 8 s (the part that used to play at video 3 s). There is no fade-in.
+  - The compare cards use the user's liquid-glass icons (`images/reel03/icons/icon-work.png`, `icon-family.png`) on white frosted cards. Captions are hidden while the cards are on screen.
+  - The "working hard" chart is gone. The push-back gallery shows photos instead: `working-late` at "working hard" and `empty-chair` at "how little".
+  - The ending no longer freezes. `videoctl edl --tail 2` keeps about 0.5 s of real footage after the last word. With `end.slow`, the engine speed-ramps that footage over the hold while picture, logo and music fade to black together.
+  - The edit (67.37 s) and the voice master were rebuilt. The clean video and clean voice deliverables were rebuilt from them.
+- **Dec 9, 2026 (Reel 03 v7, final per the user):**
+  - The working-hard gallery now shows the user's liquid-glass icons on white glass tiles instead of the dark photos. The briefcase floats in at "working hard" and the home appears at "how little"; then the briefcase grows and the home shrinks to show the imbalance.
+  - Big words are now set in Inter 800 (`brand.bigFont`), with a slightly cleaner gold.
+  - Voice chain v3 (`videoctl voice --rnn`): RNNoise (`tools/models/rnnoise-sh.rnnn`, local) plus a light FFT pass. Pauses went from −59.5 to −77.9 dB, with the highs intact.
+  - The snowfall track has its own fade-in over 0–18 s. Music now starts at track 19.68 s, on the downbeat where it reaches full level, so it is at full strength from frame 1.
+  - The clean video and clean voice deliverables were rebuilt with the v3 voice.
+- **Dec 9, 2026 (Reel 03 v8):**
+  - **Work section** (white screen): the user's Google Flow clips play in the top card. `Man_typing_on_laptop` plays from "working hard"; `Boy_asks_father_to_play` takes over at "how little". Both are project assets `work-video` and `family-video`.
+  - **Objects:** the user's realistic transparent PNGs float in at the bottom corners: files, lamp and clock (`images/reel03/objects/work-desk.png`), then the hourglass with the family photo (`hourglass-family.png`). These replaced the glass icons, which the user didn't want repeated.
+  - **Photo cards:** 3 px blur (`gallery.photoBlur`).
+  - **Calendar:** now white glass.
+  - **Ending:** the centred COACH TAF logo fades in on black with blur-to-focus (`end.logo`, 560 px, 2.2 s), with no SFX. Music fades out under it.
+- **Dec 9, 2026 (Reel 03 v9):** The user removed the Flow video clips. The two object PNGs now sit at the top above the coach instead: work-desk top-left at "working hard", hourglass-family top-right at "how little".
+- **Dec 9, 2026 (Reel 03 v10):**
+  - **Compare cards:** the user asked to remove the two glass icon images and to use our own transparent SVG animation in the style of their reference (thin lines that draw on). `explain.tsx` now has `LineIcon`:
+    - a briefcase draws on, then a clock badge pops in with its hands sweeping (years passing);
+    - a gold house draws on, then the heart fills and beats once.
+    - Cards are 370 px tall at y 1230.
+  - **End logo:** now the Reel 01 brand reveal from `logo-animation/BRIEF.txt`, on black with no SFX. The phoenix rises over 0–2.2 s, COACH comes in at 0.7 s and TAF at 1.0 s (ease 0.22,1,0.36,1); then the frame lines draw and the "IT'S YOUR TIME" tagline settles. `end.logo` is 600 px wide with a 3.4 s hold, so the reel is about 72.4 s.
+  - **Standing rule:** for brand endings, reuse the vector files in `logo-animation/` with the BRIEF timing. Never use a plain fade.
+- **Dec 9, 2026 (Reel 03 v11):**
+  - Object PNGs are now drawn BEHIND the speaker card (gallery back layer): work-desk top-left, hourglass bottom-right peeking out from the corner.
+  - "Married men" now enters on "married" (it used to enter on "that", about 1 s early), and "Divorced men" holds until "married −0.3" so the two don't overlap.
+  - **Lesson:** a big word must start on its own key word, not on the filler word before it.
+- **Dec 9, 2026 (Reel 04 started, source `coach_mew_3`, 73 s):**
+  - **Topic:** husbands use their work "fix-it" skills in marriage; ask "Do you want me to help you find a solution, or do you want me to listen?"
+  - **Transcript:** `reel04/transcript.json`. There is a retake: "There's a question I'd like every husband to ask" (46.2–49.4) is redone at 50.2 as "…I'd encourage…". Keep the second take.
+  - **References:** `refrence_vioes_reel1/` (two WhatsApp videos).
+    - Ref A (finish.edits): condensed headline text behind the speaker's head, hand-drawn circle and arrow annotations, chalkboard-style explainer, number pills, a B&W close-up.
+    - Ref B (edita.club): split layout with the speaker cut out into a coloured card, realistic 3D object cutouts popping in with pill labels, big single words.
+  - **Next:** the user generates 7 realistic transparent PNGs from our prompts into `images/reel04/`.
+- **Dec 9, 2026 (image library):**
+  - The user wanted one prompt plus a spreadsheet so ChatGPT can make a reusable asset library.
+  - Built `docs/CoachTaf-Image-Library-50.xlsx`: 50 rows, each with file name, type, use and a full prompt. The 7 Reel 04 images come first and are highlighted. The rest cover marriage, divorce, emotions, work, faith and family.
+  - **Shared style anchor:** photoreal transparent PNG, warm light from the left, 2048².
+  - **Shared characters:** husband (British South Asian Muslim, early 40s, navy crew-neck), wife (beige hijab) and son (~8).
+  - Finished images go in `images/library/`; Reel 04 copies go in `images/reel04/`.
+- **Dec 9, 2026 (Reel 04 v1, `coach_mew_3` → 63.5 s edit plus logo):**
+  - **Edit:** cut the retake (raw 46.05–50.0), graded, `--tail 2`; voice chain v3 (`--rnn`, pauses −85 dB).
+  - **Images:** the user's 7 images are trimmed into `images/reel04/cut/`. ChatGPT gave two rings versions and no trophy, so "rewarded" uses pills instead.
+  - **New engine presets (from the references):**
+    - `bigwords[].circle`: hand-drawn ring around a word;
+    - gallery `pill` cards: white pill with a gold tick that draws;
+    - object `label`: dark tag on the object's outer corner;
+    - compare `plain:true`: two equal options with no strike or tick;
+    - LineIcon `wrench` and `listen` (speech bubble + heart + sound arcs).
+  - **Scenes:**
+    - Big words: Marriage, Business (circled), Instinctively, Frustrated (circled, B&W), Understand, Every husband, Strengths, Valuable (circled), Marriage.
+    - Push-backs:
+      - pills "Solving problems / Making decisions / Getting results" + rings-planner;
+      - couple-fixing + tools "Fix it";
+      - husband-frustrated (B&W);
+      - couple-listening;
+      - pocket watch "Knowing when".
+    - Question cards: "Help you find / A solution?" vs "Or do you want me to / Listen?".
+  - **Music:** Luminary from 0:00. Its build at track 54 s lands on "Because solving problems…".
+  - **End:** speed-ramp, fade, and the Reel 01 logo reveal.
+  - **Deliverables:** clean video + voice-clean are in `deliverables/reel04/`.
+- **Dec 9, 2026 (Reel 04 v2, rebuilt in the reference editing style):**
+  - **Feedback on v1:** the user rejected it. They don't want the previous look or any men/women images; they want animation, and the editing style of the two WhatsApp references.
+  - **v1 kept** as `reel04/reel-v1.json`.
+  - **New engine presets:**
+    - `walls`: huge Anton caps between the plate and the RVM person matte (`videos/reel04-person.webm`). They sit at y 285, so the letters show around the hair; the corner logo fades while they're up.
+    - bigword `style:'ref'`: a small Inter line plus big Anton lines, with `strikeAt` (red chalk strike) and `circle`.
+    - gallery `tone` (teal / white / board / cream), `x`/`y` frame placement and `noCaption`.
+    - `board` chalk items (box, arrow, text, cross, wrench, clock, underline), drawn with a chalk displacement filter and Caveat handwriting.
+  - **Fonts added** (OFL): `fonts/Anton-Regular.ttf`, `fonts/Caveat.ttf`.
+  - **Scenes:**
+    - SKILLS, then wall MARRIAGE, then "successful in BUSINESS" (circled);
+    - teal panel with three tick pills;
+    - "with a PROBLEM", then gold wall INSTINCTIVELY;
+    - chalkboard: "Her problem → Your fix" (wrench), "She doesn't respond", the fix crossed out;
+    - B&W: wall FRUSTRATED, "I'M TRYING / TO HELP", "WANT / FROM ME?";
+    - white panel: SOLVE struck through, then gold UNDERSTAND;
+    - wall EVERY HUSBAND;
+    - teal panel with the question cards;
+    - gold STRENGTHS;
+    - chalkboard clock: "Knowing / when to solve / = the most valuable skill";
+    - gold wall MARRIAGE, then the logo reveal.
+  - **Music:** the user supplied two songs. Picked Echo Sax End (`audio/echo-sax-end.mp3`, instrumental) from track 14 s, so its quiet dip falls on "You get frustrated". Rejected In This Shirt because it has vocals. Both are copied to `audio/`.
+- **Dec 9, 2026 (Reel 04 v3):**
+  - **Words behind the head:** the user asked to remove the effect and put the text up. Added `wallMode:'top'`: the same Anton words sit in front, above the head (y 190, ≤170 px), with no matte. The RVM matte file was deleted (superseded).
+  - **Cuts:** the user said the cutting wasn't right. No cut clipped a word; the issue was long mid-sentence pauses hidden by ASR word timings.
+    - New `videoctl edl --tighten 0.3`: detects real pauses from the audio (noise floor + 9 dB) and shortens each to about 0.22 s.
+    - Removed ~4 s across 12 pauses ("At… work", "instead… asked", etc.).
+  - **Hook:** the reel now opens cold on the question "Do you want me to help you find a solution, or do you want me to listen to you?" (raw 55.55–61.1) with the question cards, then goes straight into "Because sometimes he's using the same skills…".
+  - **Phrase indexing changed:** the later question uses "do you want#3", "help you find#2" and "listen#2".
+  - **Music:** Echo Sax End now starts at track 48.9 s, on the phrase re-entry after the song's break. The old 14 s start was mid-phrase.
+  - **Edit:** 64.2 s, 25 segments. The clean video and voice deliverables were rebuilt.
+
+- **Dec 9, 2026 (shared motion-engine repair):** User requested web research and a repair of the creation tool against this folder's reference videos. Audited both WhatsApp references, example 3 and the existing Reel 04 output. Fixed shared headline/font fitting, board text clipping, gallery text jumps and duplicate graph rendering. Missing fonts and missing required mattes now fail clearly. Preview FPS follows the composition; failed QA cannot replace deliveries. Added free local `videoctl reference VIDEO --out SHEET.jpg [--crop x:y:w:h]`. See `research/09-assets.md` for reference findings and official sources. Current Reel 04 explicitly uses top-mode wall words; the matte described in an earlier log is absent. Typecheck, existing tests and two new pipeline regressions passed; review render verification pending at this log entry.
+- **Dec 9, 2026 (Reel 04 v4):** User feedback and the changes made:
+  - **Glow on the coach:** the raw phone footage is already bright and soft, and the old grade lifted the highlights further. Added `videoctl edl --grade natural`: highlights pulled down, a touch more contrast and detail, no glow. The edit was re-cut with it.
+  - **Green panels, cheap frames:** gallery tones `black` and `blackboard` (chalk on black, no wood frame). The speaker frame now has a 1.5 px white hairline on black panels.
+  - **Gradient text:** silver gradient (`SILVER`) on white Anton words, both top words and ref headlines; gold gradient stays on accent words.
+  - **Transitions:** the speaker frame gets a soft blur (sin curve, up to 7 px) while moving into and out of a panel.
+  - **Engine note:** a code-review pass (around 20:10) changed the engine. Walls and ref headlines now use `brand.bigFont`, text is measured with `mg/typography.ts`, and failed QA no longer delivers. Reel 04 sets `brand.bigFont: "Anton"`, `bigWeight: 400`.
+  - **Tests:** `npm test` and `python3 -m unittest` pass.
+  - The clean deliverable was rebuilt from the new edit; the voice is unchanged.
+
+- **Dec 11, 2026 (new direction and Reel 05):** User wants future references treated as a source of reusable editing principles, not copied scenes. Motion graphics, realistic PNGs and authentic/generated supporting assets must be relevant to the narration; avoid generic AI-looking decoration. The agent may choose a suitable supplied reference and the background music. New authorized edit: `videos/03. The Coach.MP4` (96.9 s, 1080×1920, 30 fps), to be organized as `reel05`. Process sequentially on the laptop; no concurrent heavy jobs. Read/transcribe before deciding story beats; keep voice authentic and use the established brand ending. Reference observations and asset provenance go in `research/09-assets.md` and the reel's notes. Status: transcript complete; 78.87 s timeline authored, two duplicate takes removed. Sequential source-cut encoding completed. Selected the edita.club reference for clean diagrams and object reveals, adapted to dark Coach TAF branding. Music selected: existing Snowfall instrumental, with section-based levels and word-timed ducking. Final render/QA complete; see Reel 05 delivery log below.
+
+- **Dec 11, Reel 05 follow-up:** User explicitly requested related image assets. Inspected the expanded shared PNG folder; selected chess rooks for business decisions and an embroidered mended heart for repairing marriage, alongside the generated navigation compass. Copies and provenance are saved with Reel 05.
+
+- **Dec 11, 2026 (Reel 05 completed internally):** `03. The Coach.MP4`, titled “The Coach”. 96.9 s source → 78.87 s clean cut; final with moving fade and logo 83.87 s. Third “marriage begins to deteriorate” take kept; two retakes removed. Original voice cleaned locally (RNNoise + mastering).
+  - Reference-inspired clean explainer, dark/brass palette, Inter bold. Shared `cause-map` and `pathway` presets; smooth speaker push-back with tighter source crop; restrained emphasis zooms.
+  - Related PNGs: supplied chess rooks for decisions, supplied embroidered mended heart for repairing marriage, generated realistic compass for navigating separation. No invented personal memories. Exact provenance and generation prompt in `reel05/README.md`.
+  - Music: existing Snowfall instrumental, ducked by word timing and lowered for personal experience / closing warning. Quiet timed SFX.
+  - [Preview](http://127.0.0.1:3400/?video=43ff5424-ad0c-4f71-a374-9a3f6ddd9f9b); final, clean and voice WAV saved in `assets/deliverables/reel05/`. Internal delivery only, not sent to the client.
+  - QA pass: 2516 frames, 1080×1920/30fps, −14.0 LUFS, −1.4 dBTP. Logo-ending review flags inspected and expected. Two preview rounds plus actual exported frames reviewed. Typecheck, 9 JS tests, 7 Python tests pass.
+  - Laptop fix: source cuts encode one at a time; measured encoder RAM fell from roughly 7.5 GB (old trim/concat graph, stopped) to roughly 0.5 GB. Full render used one worker and 15 s chunks. Local preview server restored after the crash.
+
+- **Dec 11, Reel 05 revision requested:** User rejected the pathway/card look and artificial-looking asset treatment. Improve realistic, relevant graphics; generate matching assets instead of forcing library images. Re-review references, cut timing, natural colour, sharpness and smooth sound design. Explicitly **no vignette**. Persist a step-by-step standard for other agents. Source metadata audit found BT.2020 HLG (`arib-std-b67`); v1 lacked explicit HDR→SDR tone mapping. V2 must correct this before creative grading, preserve original speech and retain v1 until the revision passes QA. Status: review and grade comparisons underway.
+
+- **Latest clarification (supersedes proposed photo scenes):** Keep Coach TAF in the main frame. Use animated transparent PNG objects only when they fit, otherwise explain the narration with authored graphics over the footage. No chess, no simple black text boxes/checklist cards, no full-photo replacements, no vignette. V2 generated room/rings/park photographs are unused. Generated ring cutouts also failed the halo-quality review and are not used. Repair/separation use clean animated ring diagrams; rebuilding uses a progressive line drawing.
+
+
+- **Dec 11, Reel 05 v2 implementation checkpoint:** 79.37 s / 2381-frame clean cut (9 segments), original voice rebuilt. Corrected BT.2020 HLG input via linear-light Hable tone mapping, neutral colour correction and modest luma sharpening. Final source `videos/reel05-edit-v2-sdr.mp4` explicitly uses BT.709 matrix/primaries/transfer. No vignette or facial smoothing. Full-frame coach, cause-map plus animated repair/separation/rebuilding diagrams; all photo/card/chess overlays removed per latest clarification. Eight preview frames inspected; typecheck, style-check and 10 Python regressions passed. Sequential full render in progress; do not call this delivered yet. See `docs/editing-system/EDITORIAL-STANDARD.md`. User explicitly confirmed the previously shown Hable colour grade; retain that treatment, not Higgsfield effects.
+
+
+- **Dec 11, Reel 05 v2 completed internally:** User-confirmed Hable grade is active. Clean cut 79.37 s / 2381 frames; final 84.37 s / 2531 frames. BT.2020 HLG converted before natural grading and modest sharpening. Concentration/health breath preserved by merging the source segments. Full-frame coach with narration-timed consequence branches, repair/separation circles and rebuilding line; no chess, black cards, photo scenes or vignette. No PNG overlays in v2; rejected generated assets remain unused.
+  - Current preview: http://127.0.0.1:3400/?video=59dc0ee3-275e-4c3d-aa09-0359d84335b5. All three final/clean/voice deliverables refreshed. V1 plan and prior project retained. Internal delivery only, not sent to client.
+  - QA pass: 1080×1920/30 fps, −14 LUFS / −1.3 dBTP. Twelve actual export frames inspected, including logo hold. Preview HTTP 200, video range HTTP 206. Full realtime playback/listening not claimed; browser suite remains disabled. Current validation: typecheck, style-check and ten Python tests.
+  - Handoff: `reel05/README.md`, `reel05/qa-report.json`, `reel05/review-v2/`, and `docs/editing-system/EDITORIAL-STANDARD.md`. Hable is baked into both videos; the clean file is BT.709 limited range and the Remotion composition is tagged BT.601 full range. Preserve actual tags unless converting pixels.

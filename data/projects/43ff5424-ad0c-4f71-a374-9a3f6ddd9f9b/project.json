@@ -1,0 +1,220 @@
+{
+  "id": "43ff5424-ad0c-4f71-a374-9a3f6ddd9f9b",
+  "createdAt": "2026-12-11T08:41:00.827Z",
+  "updatedAt": "2026-12-11T08:41:01.526Z",
+  "options": {
+    "name": "Coach TAF | Reel 05: The Coach",
+    "prompt": "Original 03. The Coach.MP4 edited to remove two repeated takes. Authentic voice; clean explainer diagrams, three coaching pathways, relevant chess, mended-heart and realistic compass cutouts, restrained Inter typography and Snowfall instrumental. Logo ending follows the speech. No generated narration.",
+    "url": "",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "original-recording",
+    "speed": 1,
+    "stability": 0.5,
+    "music": true,
+    "permission": true
+  },
+  "status": "done",
+  "progress": 100,
+  "message": "Your video is ready to watch and download.",
+  "assets": [
+    {
+      "id": "edit",
+      "file": "1c0d9060-8d3f-4c0e-bb99-843b1e74b5f9.mp4",
+      "name": "reel05-edit.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "85d6204c-ae6b-4c10-8bc4-5de7ea9c087f.wav",
+      "name": "reel05-voice-master.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "e95852ab-6459-4143-9326-eb3cc431b44c.mp3",
+      "name": "snowfall.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "compass",
+      "file": "7000ad30-b3b5-4686-b294-28f8590d8c03.png",
+      "name": "brass-compass.png",
+      "kind": "reference"
+    },
+    {
+      "id": "whoosh",
+      "file": "38ef1e53-9445-483c-b06e-fac63e9eee0d.mp3",
+      "name": "soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "pop",
+      "file": "89712505-dec0-4f1c-b4dd-b372682b5172.mp3",
+      "name": "ui-pop.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "30d56b52-b4f4-45ae-95a3-993e39f578e6.mp3",
+      "name": "bass-boom-hit.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "repair-heart",
+      "file": "a61035ba-7e52-4aaa-bb71-cf4357078777.png",
+      "name": "repair-heart.png",
+      "kind": "reference"
+    },
+    {
+      "id": "decision-rooks",
+      "file": "96fded4c-3415-478b-9d75-210096e59236.png",
+      "name": "decision-rooks.png",
+      "kind": "reference"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Success and powerlessness",
+      "narration": "You can be successful in almost every area of your life, yet feel powerless when it comes to your marriage.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 8.017,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "authority",
+      "kind": "intro",
+      "title": "Work and marriage",
+      "narration": "You can lead a business, manage people, solve complex problems and make difficult decisions. Yet you find yourself struggling to have a conversation with your own wife.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.873,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "impact",
+      "kind": "intro",
+      "title": "Effects beyond home",
+      "narration": "And when your marriage begins to deteriorate, the consequences rarely stay at home. Your sleep, your concentration, your health and even the relationship you have with your children. Everything can begin to suffer.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 16.36,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "experience",
+      "kind": "intro",
+      "title": "Lived experience",
+      "narration": "I know what that's like. I've lived through the breakdown of my marriage, through divorce and the difficult journey back to rebuilding myself.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.54,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "paths",
+      "kind": "intro",
+      "title": "Three coaching paths",
+      "narration": "Today, I coach men through marriage difficulties, divorce and life beyond. For some men, it means working towards repairing the marriage. And for others, it means navigating separation without them having to lose themselves in the process. And for others, it's about rebuilding a life that they can genuinely look forward to.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 20.927,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "close",
+      "kind": "intro",
+      "title": "An invitation to talk",
+      "narration": "You've worked hard to build the life that you have. Don't let marriage breakdown become a life breakdown. I'm Coach TAF, and if this is where you find yourself, let's have a conversation.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 12.149667,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "events": [],
+  "sounds": [
+    {
+      "file": "86a037d2-e97c-42ca-b03b-7676cf34f659.mp3",
+      "start": 4.697,
+      "duration": 0.835918,
+      "volume": 0.08
+    },
+    {
+      "file": "d2168a71-2dce-4710-9be1-52217a81bd71.mp3",
+      "start": 18.74,
+      "duration": 0.835918,
+      "volume": 0.1
+    },
+    {
+      "file": "250d868c-98e6-4b23-b4b1-82fe6d922b35.mp3",
+      "start": 25.65,
+      "duration": 0.626939,
+      "volume": 0.065
+    },
+    {
+      "file": "caeab193-68fa-4db9-800e-2500e86eb074.mp3",
+      "start": 26.62,
+      "duration": 0.626939,
+      "volume": 0.065
+    },
+    {
+      "file": "003ab3de-1ff0-43d7-8d3d-27792a97184f.mp3",
+      "start": 27.89,
+      "duration": 0.626939,
+      "volume": 0.065
+    },
+    {
+      "file": "aedefed8-27f3-4b49-9fb4-563f4cb80030.mp3",
+      "start": 31.83,
+      "duration": 0.626939,
+      "volume": 0.065
+    },
+    {
+      "file": "f714aa57-b517-44cb-872b-9ed4707bc9fb.mp3",
+      "start": 51.51,
+      "duration": 0.835918,
+      "volume": 0.1
+    },
+    {
+      "file": "4cd59de1-5381-4e4c-9b6c-7c135c47f66d.mp3",
+      "start": 56.21,
+      "duration": 0.835918,
+      "volume": 0.08
+    },
+    {
+      "file": "be884084-13f9-452e-8b7f-5b147110eee6.mp3",
+      "start": 63.043,
+      "duration": 0.835918,
+      "volume": 0.08
+    },
+    {
+      "file": "4f310c94-ce63-426d-9abc-43a7c2ea3463.mp3",
+      "start": 71.757,
+      "duration": 2.507755,
+      "volume": 0.1
+    }
+  ],
+  "composition": {
+    "entry": "clients/coachtaf/reel05/Root.tsx",
+    "id": "AgentVideo"
+  },
+  "output": "final.mp4"
+}

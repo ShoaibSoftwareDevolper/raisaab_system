@@ -1,0 +1,181 @@
+{
+  "name": "Coach TAF | Reel 05: The Coach",
+  "brief": "Original 03. The Coach.MP4 edited to remove two repeated takes. Authentic voice; clean explainer diagrams, three coaching pathways, relevant chess, mended-heart and realistic compass cutouts, restrained Inter typography and Snowfall instrumental. Logo ending follows the speech. No generated narration.",
+  "format": "portrait",
+  "quality": "high",
+  "voice": "original-recording",
+  "music": true,
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Success and powerlessness",
+      "narration": "You can be successful in almost every area of your life, yet feel powerless when it comes to your marriage.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 8.017,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "authority",
+      "kind": "intro",
+      "title": "Work and marriage",
+      "narration": "You can lead a business, manage people, solve complex problems and make difficult decisions. Yet you find yourself struggling to have a conversation with your own wife.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.873,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "impact",
+      "kind": "intro",
+      "title": "Effects beyond home",
+      "narration": "And when your marriage begins to deteriorate, the consequences rarely stay at home. Your sleep, your concentration, your health and even the relationship you have with your children. Everything can begin to suffer.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 16.36,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "experience",
+      "kind": "intro",
+      "title": "Lived experience",
+      "narration": "I know what that's like. I've lived through the breakdown of my marriage, through divorce and the difficult journey back to rebuilding myself.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.54,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "paths",
+      "kind": "intro",
+      "title": "Three coaching paths",
+      "narration": "Today, I coach men through marriage difficulties, divorce and life beyond. For some men, it means working towards repairing the marriage. And for others, it means navigating separation without them having to lose themselves in the process. And for others, it's about rebuilding a life that they can genuinely look forward to.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 20.927,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "close",
+      "kind": "intro",
+      "title": "An invitation to talk",
+      "narration": "You've worked hard to build the life that you have. Don't let marriage breakdown become a life breakdown. I'm Coach TAF, and if this is where you find yourself, let's have a conversation.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 12.149667,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "edit",
+      "file": "clients/coachtaf/videos/reel05-edit.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "clients/coachtaf/audio/reel05-voice-master.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "clients/coachtaf/audio/snowfall.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "compass",
+      "file": "clients/coachtaf/images/reel05/brass-compass.png",
+      "kind": "reference"
+    },
+    {
+      "id": "whoosh",
+      "file": "audio/soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "pop",
+      "file": "audio/ui-pop.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "audio/bass-boom-hit.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "repair-heart",
+      "file": "clients/coachtaf/images/reel05/repair-heart.png",
+      "kind": "reference"
+    },
+    {
+      "id": "decision-rooks",
+      "file": "clients/coachtaf/images/reel05/decision-rooks.png",
+      "kind": "reference"
+    }
+  ],
+  "sounds": [
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 4.697,
+      "volume": 0.08
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 18.74,
+      "volume": 0.1
+    },
+    {
+      "file": "audio/ui-pop.mp3",
+      "start": 25.65,
+      "volume": 0.065
+    },
+    {
+      "file": "audio/ui-pop.mp3",
+      "start": 26.62,
+      "volume": 0.065
+    },
+    {
+      "file": "audio/ui-pop.mp3",
+      "start": 27.89,
+      "volume": 0.065
+    },
+    {
+      "file": "audio/ui-pop.mp3",
+      "start": 31.83,
+      "volume": 0.065
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 51.51,
+      "volume": 0.1
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 56.21,
+      "volume": 0.08
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 63.043,
+      "volume": 0.08
+    },
+    {
+      "file": "audio/bass-boom-hit.mp3",
+      "start": 71.757,
+      "volume": 0.1
+    }
+  ]
+}

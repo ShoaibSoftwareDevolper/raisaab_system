@@ -1,0 +1,71 @@
+{
+ "website": "https://example.com/",
+ "format": "portrait",
+ "quality": "high",
+ "voice": "cgSgspJ2msm6clMCkdW9",
+ "speed": 1.0,
+ "stability": 0.0,
+ "music": true,
+ "model": "eleven_v3",
+ "scale": 1,
+ "name": "Coach TAF \u2014 Reel 03: What divorced men know",
+ "brief": "Talking-head edit of coach_new2 in the approved Reel 02 style: captions + big words (crisp, no glow), corner logo, clean voice, Snowfall music ducked, slow fade to black.",
+ "scenes": [
+  {
+   "id": "hook",
+   "kind": "intro",
+   "title": "Hook",
+   "narration": "[softly] Coach TAF.",
+   "captureId": "",
+   "assetId": "",
+   "callout": "",
+   "duration": 3,
+   "zoom": 1,
+   "slowMotion": false
+  }
+ ],
+ "assets": [
+  {
+   "id": "edit",
+   "file": "clients/coachtaf/videos/reel03-edit.mp4",
+   "kind": "video"
+  },
+  {
+   "id": "voice",
+   "file": "clients/coachtaf/audio/reel03-voice-master.wav",
+   "kind": "sound"
+  },
+  {
+   "id": "music",
+   "file": "clients/coachtaf/audio/snowfall.mp3",
+   "kind": "sound"
+  },
+  {
+   "id": "whoosh",
+   "file": "audio/soft-whoosh.mp3",
+   "kind": "sound"
+  },
+  {
+   "id": "pop",
+   "file": "audio/ui-pop.mp3",
+   "kind": "sound"
+  },
+  {
+   "id": "boom",
+   "file": "audio/bass-boom-hit.mp3",
+   "kind": "sound"
+  },
+  {
+   "id": "crack",
+   "file": "clients/coachtaf/audio/crack.mp3",
+   "kind": "sound"
+  },
+  {
+   "id": "crumble",
+   "file": "clients/coachtaf/audio/crumble.mp3",
+   "kind": "sound"
+  }
+ ],
+ "sourceProject": "",
+ "sounds": []
+}

@@ -1,0 +1,61 @@
+@font-face{font-family:P;src:url(../../../public/assets/fonts/Poppins-Light.ttf);font-weight:300}
+@font-face{font-family:P;src:url(../../../public/assets/fonts/Poppins-LightItalic.ttf);font-weight:300;font-style:italic}
+@font-face{font-family:P;src:url(../../../public/assets/fonts/Poppins-Regular.ttf);font-weight:400}
+@font-face{font-family:P;src:url(../../../public/assets/fonts/Poppins-Italic.ttf);font-weight:400;font-style:italic}
+@font-face{font-family:P;src:url(../../../public/assets/fonts/Poppins-Medium.ttf);font-weight:500}
+@font-face{font-family:P;src:url(../../../public/assets/fonts/Poppins-SemiBold.ttf);font-weight:600}
+@font-face{font-family:P;src:url(../../../public/assets/fonts/Poppins-Bold.ttf);font-weight:700}
+@font-face{font-family:P;src:url(../../../public/assets/fonts/Poppins-BoldItalic.ttf);font-weight:700;font-style:italic}
+@font-face{font-family:P;src:url(../../../public/assets/fonts/Poppins-ExtraBold.ttf);font-weight:800}
+:root{--bg:#FAF9F7;--ink:#16161C;--mute:#77767E;--soft:#A3A2A8;--line:#DEDDDA;--g:#2E6B3A;--gt:#EEF2EC}
+@page{size:297mm 210mm;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:P;font-weight:400;color:var(--ink);font-size:9.6pt;line-height:1.5}
+.page{width:297mm;height:210mm;position:relative;overflow:hidden;padding:17mm 18mm 18mm;page-break-after:always;background:var(--bg)}
+.eye{font:400 7.4pt P;letter-spacing:.38em;text-transform:uppercase;color:var(--mute)}
+h1{font:300 27pt P;line-height:1.12;margin:3.5mm 0 3mm;letter-spacing:-.005em}
+h1 b{font-weight:700;font-style:italic}
+.lead{font:300 10pt P;color:var(--mute);max-width:205mm;margin:0;line-height:1.6}
+h3{font:700 11pt P;margin:0 0 1.5mm}
+.box{border:.3mm solid var(--line);padding:6mm;background:var(--bg)}
+.box.g{border-color:var(--g);background:var(--gt)}
+.box.k{background:var(--ink);border-color:var(--ink);color:#FAF9F7}
+.row{display:flex;gap:6mm}
+.col{flex:1}
+.desc{font:300 8.4pt P;color:var(--mute);line-height:1.45}
+.lab{font:400 7pt P;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+.lab.g{color:var(--g)}
+.n{font:300 italic 9pt P;color:var(--soft)}
+.big{font:700 28pt P;line-height:1}
+.big i{font-weight:700}
+.q{border-left:.8mm solid var(--ink);padding:.5mm 0 .5mm 6mm;font:400 italic 12.5pt P;line-height:1.45}
+.tick{font:400 7pt P;color:var(--mute)}
+.flow{display:flex;align-items:flex-start}
+.flow .st{flex:1;text-align:center;display:flex;flex-direction:column;align-items:center}
+.flow .ar{color:#C9C8C4;font-size:11pt;margin-top:4.5mm}
+.st h4{font:700 9pt P;margin:0}
+.foot{z-index:5;position:absolute;left:18mm;right:18mm;bottom:10mm;display:flex;justify-content:space-between;align-items:center;font:400 7pt P;letter-spacing:.3em;color:var(--mute)}
+.foot .tri{display:inline-block;width:0;height:0;border-left:1.6mm solid transparent;border-right:1.6mm solid transparent;border-bottom:2.6mm solid var(--mute);margin-right:3mm;vertical-align:-.3mm}
+img.ph{display:block;object-fit:cover}
+.tile{border:.3mm solid var(--line);padding:6mm 6mm 3mm;display:flex;flex-direction:column;align-items:stretch}
+.tile>div:first-child{margin:0 auto}
+.it{display:flex;gap:3.5mm;align-items:center;padding:2.6mm 0;border-top:.25mm solid #E8E7E4;font-size:9.2pt}
+.vis h3{margin-top:2mm}
+.ill{height:24mm;display:flex;align-items:center;justify-content:center;margin:2mm 0}
+.phone{position:relative;flex:none;margin:0 auto}
+.phone .scr{position:absolute;left:2.88%;right:2.52%;top:1.05%;bottom:1.05%;border-radius:10.6%/5%;overflow:hidden;background:#000}
+.phone .scr>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.phone .frame{position:absolute;inset:0;width:100%;height:100%}
+.phone .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 40%,rgba(0,0,0,0) 62%,rgba(0,0,0,.55) 100%)}
+.phone .ph-lab{position:absolute;left:7%;top:8%;font:600 5.6pt P;letter-spacing:.2em;text-transform:uppercase;color:#fff;opacity:.9}
+.phone .ph-hook{position:absolute;left:7%;right:12%;top:12.5%;font-family:P;font-weight:700;color:#fff;line-height:1.15;text-align:left}
+.phone .ph-ui{position:absolute;right:5%;bottom:9%;display:flex;flex-direction:column;gap:2.5mm}
+.prof{zoom:1.15;width:76mm;border:.3mm solid var(--line);background:#fff;padding:4.5mm;flex:none}
+.so{border-top:.25mm solid var(--line);padding-top:2mm;margin-top:2.5mm;font-size:8.6pt;font-weight:600}
+.so:before{content:"So: ";color:var(--g)}
+.src{font:300 6.6pt P;color:var(--mute);margin-top:1.5mm}
+.fade{-webkit-mask-image:linear-gradient(to top,transparent 0%,#000 30%),linear-gradient(to left,transparent 0%,#000 25%),linear-gradient(to right,transparent 0%,#000 12%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.mult{mix-blend-mode:multiply}
+@font-face{font-family:I;src:url(../../../public/assets/fonts/Inter.ttf);font-weight:100 900}
+.igp{width:74mm;flex:none;background:#fff;border:.3mm solid var(--line);padding:4mm 4mm 0;zoom:1.2}

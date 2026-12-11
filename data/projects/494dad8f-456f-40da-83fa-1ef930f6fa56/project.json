@@ -1,0 +1,126 @@
+{
+  "id": "494dad8f-456f-40da-83fa-1ef930f6fa56",
+  "createdAt": "2026-12-03T15:13:36.658Z",
+  "updatedAt": "2026-12-03T15:21:35.770Z",
+  "options": {
+    "name": "Coach TAF — Raising emotionally articulate men",
+    "prompt": "Talking-head edit for Coach TAF: best takes, word captions, shot-size cuts, SVG story graphics, ducked music, logo top-left.",
+    "url": "https://example.com/",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "cgSgspJ2msm6clMCkdW9",
+    "speed": 1,
+    "stability": 0,
+    "music": true,
+    "permission": true,
+    "model": "eleven_v3",
+    "scale": 1.3333333333333333
+  },
+  "status": "done",
+  "progress": 100,
+  "message": "Your video is ready to watch and download.",
+  "assets": [
+    {
+      "id": "music",
+      "file": "2d42d777-40c4-4015-8cd2-500fdaf01043.m4a",
+      "name": "luminary.m4a",
+      "kind": "music"
+    },
+    {
+      "id": "whoosh",
+      "file": "bc77b1c9-4915-4347-90cf-dc5654b1df19.mp3",
+      "name": "soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "pop",
+      "file": "7c2e9d69-e6b3-43fa-9a43-5ea0585bfb8f.mp3",
+      "name": "ui-pop.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "ding",
+      "file": "d1d6b324-db58-4c57-9856-61febe92419b.mp3",
+      "name": "message-ding.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "impact",
+      "file": "87a79e49-4f35-4771-8822-a14cc2cf0f7e.mp3",
+      "name": "cinematic-impact.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "edit",
+      "file": "e595ea3c-b1bf-4234-9de0-46e79170b635.mp4",
+      "name": "coachtaf-edit2.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "person",
+      "file": "1f1c5497-78a2-41f1-9022-ba51b43688c5.webm",
+      "name": "coachtaf-person3.webm",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "ec1e8f1a-f1ae-4bea-9c15-feb64ed43a69.m4a",
+      "name": "coachtaf-voice2.m4a",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "8cf4652e-e458-48b2-8269-d94c6a30a023.mp3",
+      "name": "bass-boom-hit.mp3",
+      "kind": "sound"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Hook",
+      "narration": "[softly] Coach TAF.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3.007755,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-0.mp3",
+      "subtitles": [
+        {
+          "text": "[softly] Coach TAF.",
+          "start": 0,
+          "end": 2.48
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "time": "2026-12-03T15:13:36.834Z",
+      "text": "Generating narration 1 of 1"
+    },
+    {
+      "time": "2026-12-03T15:13:38.984Z",
+      "text": "Preparing the video composition"
+    },
+    {
+      "time": "2026-12-03T15:21:35.241Z",
+      "text": "Optimizing MP4 playback and checking the finished file"
+    },
+    {
+      "time": "2026-12-03T15:21:35.768Z",
+      "text": "Your video is ready to watch and download."
+    }
+  ],
+  "sounds": [],
+  "composition": {
+    "entry": "video/Root.tsx",
+    "id": "AgentVideo"
+  },
+  "output": "final.mp4"
+}

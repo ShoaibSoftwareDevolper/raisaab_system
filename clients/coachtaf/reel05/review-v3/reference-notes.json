@@ -1,0 +1,28 @@
+{
+  "revision": "v3",
+  "references": [
+    "public/assets/clients/coachtaf/videos/examples/example_video_3.mp4",
+    "public/refrence_videos/WhatsApp Video 2026-12-09 at 5.28.21 PM.mp4"
+  ],
+  "observations": [
+    "Large background keywords remain mostly above the head, with only a lower central portion occluded.",
+    "Front captions and background emphasis should not repeat the same word after its spoken moment.",
+    "Use smooth entrances and short clear holds rather than stacking multiple effects."
+  ],
+  "adaptation": "Full-frame coach, Inter only, three sparse behind-head words, existing explanation diagrams. Real aligned matte; no fake head-shaped mask. Lower highlights subtly over Hable, preserve original speech and add quiet bass accents.",
+  "sources": [
+    {
+      "title": "Remotion transparent video compositing",
+      "url": "https://www.remotion.dev/docs/transparent-videos"
+    },
+    {
+      "title": "Adobe basic colour correction",
+      "url": "https://helpx.adobe.com/premiere/desktop/correct-color/color-correction-fundamentals/basic-color-correction-options.html"
+    },
+    {
+      "title": "Adobe J/L cuts",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html"
+    }
+  ],
+  "cutPolicy": "Tighten measured quiet interiors; keep breath before concentration/health. Do not overlap spoken words just to smooth picture. Use deliberate camera cues and short focus transitions only at narrative boundaries."
+}

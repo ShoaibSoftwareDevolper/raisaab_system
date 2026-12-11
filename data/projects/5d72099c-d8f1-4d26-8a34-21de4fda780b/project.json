@@ -1,0 +1,190 @@
+{
+  "id": "5d72099c-d8f1-4d26-8a34-21de4fda780b",
+  "createdAt": "2026-12-11T14:37:52.426Z",
+  "updatedAt": "2026-12-11T14:37:53.033Z",
+  "options": {
+    "name": "Coach TAF | Reel 05: The Coach",
+    "prompt": "V4: centred full-frame coach with shared picture/matte/text crop, crisp words lower behind the hair, deliberate zoom-in/out on narrative cuts. Retain Hable highlight grade, speech-safe cut and caption duplicate fix. Existing Echo Sax End instrumental replaces Snowfall, ducked beneath original voice.",
+    "url": "",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "original-recording",
+    "speed": 1,
+    "stability": 0.5,
+    "music": true,
+    "permission": true
+  },
+  "status": "done",
+  "progress": 100,
+  "message": "Your video is ready to watch and download.",
+  "assets": [
+    {
+      "id": "edit",
+      "file": "041d8c7c-61da-4c08-8523-7ae4571c8680.mp4",
+      "name": "reel05-edit-v3.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "b248e233-2097-4084-b8cf-954d52afae0a.wav",
+      "name": "reel05-voice-master-v3.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "18890e29-c841-49b4-9a52-61fa7c35a2c5.mp3",
+      "name": "echo-sax-end.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "whoosh",
+      "file": "d37cf550-486f-4dde-9b37-9be60a8ae215.mp3",
+      "name": "soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "person",
+      "file": "a33b7b02-993e-46b5-aa87-75944ccabe17.webm",
+      "name": "reel05-person-v3.webm",
+      "kind": "video"
+    },
+    {
+      "id": "softbass",
+      "file": "18b14a71-99b4-4b03-944f-05063022912a.wav",
+      "name": "reel05-soft-bass.wav",
+      "kind": "sound"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Success and powerlessness",
+      "narration": "You can be successful in almost every area of your life, yet feel powerless when it comes to your marriage.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 7.817,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "authority",
+      "kind": "intro",
+      "title": "Work and marriage",
+      "narration": "You can lead a business, manage people, solve complex problems and make difficult decisions. Yet you find yourself struggling to have a conversation with your own wife.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.539667,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "impact",
+      "kind": "intro",
+      "title": "Effects beyond home",
+      "narration": "And when your marriage begins to deteriorate, the consequences rarely stay at home. Your sleep, your concentration, your health and even the relationship you have with your children. Everything can begin to suffer.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 16.426666,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "experience",
+      "kind": "intro",
+      "title": "Lived experience",
+      "narration": "I know what that's like. I've lived through the breakdown of my marriage, through divorce and the difficult journey back to rebuilding myself.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.206667,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "paths",
+      "kind": "intro",
+      "title": "Coaching possibilities",
+      "narration": "Today, I coach men through marriage difficulties, divorce and life beyond. For some men, it means working towards repairing the marriage. And for others, it means navigating separation without them having to lose themselves in the process. And for others, it's about rebuilding a life that they can genuinely look forward to.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 20.627,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "close",
+      "kind": "intro",
+      "title": "An invitation to talk",
+      "narration": "You've worked hard to build the life that you have. Don't let marriage breakdown become a life breakdown. I'm Coach TAF, and if this is where you find yourself, let's have a conversation.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 11.583,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "events": [],
+  "sounds": [
+    {
+      "file": "f5e91cba-ea87-480e-9061-c8f86d80280c.wav",
+      "start": 0.757,
+      "duration": 0.9,
+      "volume": 0.18
+    },
+    {
+      "file": "883c900b-e329-4f85-8f21-af54b5d88a34.wav",
+      "start": 4.737,
+      "duration": 0.9,
+      "volume": 0.14
+    },
+    {
+      "file": "10527a4e-37e6-4153-9cb4-3c32daffa207.mp3",
+      "start": 18.896667,
+      "duration": 0.835918,
+      "volume": 0.075
+    },
+    {
+      "file": "5e422d8e-a1eb-405c-90bb-2fb90ed6b8cf.wav",
+      "start": 44.93,
+      "duration": 0.9,
+      "volume": 0.12
+    },
+    {
+      "file": "295e9b90-74e2-4fe4-a9ca-31b7725db7ae.mp3",
+      "start": 52.15,
+      "duration": 0.835918,
+      "volume": 0.085
+    },
+    {
+      "file": "1e6c4144-e33a-435d-911e-b7efed2efa57.mp3",
+      "start": 55.01,
+      "duration": 0.835918,
+      "volume": 0.075
+    },
+    {
+      "file": "6a49fa57-e34f-4217-bc0a-016d980e18e2.mp3",
+      "start": 61.843,
+      "duration": 0.835918,
+      "volume": 0.075
+    },
+    {
+      "file": "1c9b3e9b-2319-4869-98cd-d0a6abda65a8.wav",
+      "start": 70.363667,
+      "duration": 0.9,
+      "volume": 0.15
+    }
+  ],
+  "composition": {
+    "entry": "clients/coachtaf/reel05/Root.tsx",
+    "id": "AgentVideo"
+  },
+  "output": "final.mp4"
+}

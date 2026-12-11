@@ -1,0 +1,703 @@
+{
+ "fps": 30,
+ "brand": {
+  "font": {
+   "family": "Plus Jakarta Sans",
+   "files": [
+    [
+     "PlusJakartaSans.ttf",
+     "200 800"
+    ]
+   ]
+  },
+  "accent": "#E4B430",
+  "text": "#FFFFFF",
+  "uiFont": "Plus Jakarta Sans",
+  "extraFonts": [
+   {
+    "family": "Inter",
+    "file": "Inter.ttf",
+    "weight": "100 900"
+   },
+   {
+    "family": "Anton",
+    "file": "Anton-Regular.ttf",
+    "weight": "400"
+   },
+   {
+    "family": "Caveat",
+    "file": "Caveat.ttf",
+    "weight": "400 700"
+   }
+  ],
+  "bigFont": "Anton",
+  "bigWeight": 400
+ },
+ "camera": {
+  "shots": [
+   1.0,
+   1.12,
+   1.03,
+   1.15,
+   1.05,
+   1.12,
+   1.0,
+   1.14,
+   1.06,
+   1.02,
+   1.15,
+   1.05,
+   1.1,
+   1.02,
+   1.14,
+   1.06,
+   1.1,
+   1.18
+  ],
+  "strength": 0.55,
+  "push": 1.05,
+  "blurEvery": 3,
+  "cutBlur": false
+ },
+ "cornerLogo": {
+  "width": 250,
+  "right": 40,
+  "top": 56,
+  "viewBox": [
+   423,
+   246
+  ],
+  "lines": [
+   {
+    "d": "M155.5 81.5 H13.5 V197.5 H81.5 M339.5 197.5 H406.5 V81.5 H264.5",
+    "color": "#FFFFFF",
+    "width": 3
+   }
+  ],
+  "images": [
+   {
+    "src": "assets/clients/coachtaf/logo-animation/01-phoenix-gold.svg",
+    "x": 152,
+    "y": 15,
+    "w": 117,
+    "h": 88.6
+   },
+   {
+    "src": "assets/clients/coachtaf/logo-animation/04-wordmark-COACH-TAF-full.svg",
+    "x": 34,
+    "y": 118.5,
+    "w": 353,
+    "h": 42.1,
+    "white": true,
+    "clipW": 237.5
+   },
+   {
+    "src": "assets/clients/coachtaf/logo-animation/03-word-TAF-gold.svg",
+    "x": 275.7,
+    "y": 118.5,
+    "w": 111.3,
+    "h": 42.1
+   }
+  ],
+  "texts": [
+   {
+    "x": 102,
+    "y": 207,
+    "len": 221,
+    "size": 23.4,
+    "font": "Inter",
+    "weight": 500,
+    "parts": [
+     [
+      "IT\u2019S ",
+      "#FFFFFF"
+     ],
+     [
+      "YOUR",
+      "#E4B532"
+     ],
+     [
+      " TIME",
+      "#FFFFFF"
+     ]
+    ]
+   }
+  ],
+  "shadow": true
+ },
+ "textShadow": "crisp",
+ "shade": false,
+ "bigTiming": {
+  "lead": 0.15,
+  "min": 1.1
+ },
+ "captions": {
+  "y": 1215,
+  "spell": {
+   "Ask": "asked"
+  },
+  "key": [
+   "marriage",
+   "business",
+   "rewarded",
+   "problems",
+   "decisions",
+   "results",
+   "wife",
+   "fix",
+   "solution",
+   "frustrated",
+   "help",
+   "understand",
+   "husband",
+   "listen",
+   "strengths",
+   "valuable",
+   "skills"
+  ]
+ },
+ "walls": [
+  {
+   "at": "marriage",
+   "until": "successful -0.1",
+   "text": "Marriage",
+   "y": 190
+  },
+  {
+   "at": "instinctively",
+   "until": "you try -0.2",
+   "text": "Instinctively",
+   "color": "accent",
+   "y": 190
+  },
+  {
+   "at": "frustrated",
+   "until": "im trying -0.2",
+   "text": "Frustrated",
+   "y": 190
+  },
+  {
+   "at": "every husband",
+   "until": "and that -0.1",
+   "text": "Every husband",
+   "y": 190
+  },
+  {
+   "at": "into your marriage",
+   "until": "end:marriage#2",
+   "text": "Marriage",
+   "color": "accent",
+   "y": 190
+  }
+ ],
+ "bigwords": [
+  {
+   "at": "same skills",
+   "until": "marriage -0.1",
+   "y": 1150,
+   "style": "ref",
+   "lines": [
+    [
+     "the same",
+     "text",
+     52
+    ],
+    [
+     "Skills",
+     "text",
+     210
+    ]
+   ]
+  },
+  {
+   "at": "successful",
+   "until": "think -0.05",
+   "y": 1150,
+   "style": "ref",
+   "lines": [
+    [
+     "that made him successful in",
+     "text",
+     50
+    ],
+    [
+     "Business",
+     "accent",
+     230
+    ]
+   ],
+   "circle": true
+  },
+  {
+   "at": "problem",
+   "until": "what do -0.1",
+   "y": 1150,
+   "style": "ref",
+   "lines": [
+    [
+     "when your wife comes to you with a",
+     "text",
+     46
+    ],
+    [
+     "Problem",
+     "text",
+     220
+    ]
+   ]
+  },
+  {
+   "at": "im trying",
+   "until": "what more -0.1",
+   "y": 1150,
+   "style": "ref",
+   "lines": [
+    [
+     "you're thinking",
+     "text",
+     50
+    ],
+    [
+     "I'm trying",
+     "text",
+     175
+    ],
+    [
+     "to help",
+     "text",
+     175
+    ]
+   ]
+  },
+  {
+   "at": "what more",
+   "until": "from me +0.6",
+   "y": 1150,
+   "style": "ref",
+   "lines": [
+    [
+     "what more does she",
+     "text",
+     50
+    ],
+    [
+     "Want",
+     "text",
+     175
+    ],
+    [
+     "from me?",
+     "text",
+     175
+    ]
+   ]
+  },
+  {
+   "at": "solve a",
+   "until": "understand -0.15",
+   "y": 1290,
+   "style": "ref",
+   "lines": [
+    [
+     "she wasn't asking you to",
+     "text",
+     48
+    ],
+    [
+     "Solve",
+     "text",
+     230
+    ]
+   ],
+   "strikeAt": "instead"
+  },
+  {
+   "at": "understand",
+   "until": "her +0.5",
+   "y": 1290,
+   "style": "ref",
+   "lines": [
+    [
+     "asked you to",
+     "text",
+     48
+    ],
+    [
+     "Understand",
+     "accent",
+     200
+    ]
+   ]
+  },
+  {
+   "at": "strengths",
+   "until": "but knowing -0.3",
+   "y": 1150,
+   "style": "ref",
+   "lines": [
+    [
+     "one of your biggest",
+     "text",
+     50
+    ],
+    [
+     "Strengths",
+     "accent",
+     220
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "compare",
+   "at": "do you want",
+   "until": "because -0.15",
+   "y": 1300,
+   "plain": true,
+   "cards": [
+    {
+     "small": "Help you find",
+     "big": "A solution?",
+     "at": "help you find",
+     "tone": "dim",
+     "icon": "wrench"
+    },
+    {
+     "small": "Or do you want me to",
+     "big": "Listen?",
+     "at": "listen",
+     "tone": "gold",
+     "icon": "listen"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "at": "do you want#3",
+   "until": "because solving -0.15",
+   "y": 1300,
+   "plain": true,
+   "cards": [
+    {
+     "small": "Help you find",
+     "big": "A solution?",
+     "at": "help you find#2",
+     "tone": "dim",
+     "icon": "wrench"
+    },
+    {
+     "small": "Or do you want me to",
+     "big": "Listen?",
+     "at": "listen#2",
+     "tone": "gold",
+     "icon": "listen"
+    }
+   ]
+  }
+ ],
+ "gallery": [
+  {
+   "at": "think about -0.3",
+   "until": "results +0.8",
+   "tone": "black",
+   "scale": 0.6,
+   "y": -230,
+   "cards": [
+    {
+     "pill": "Solving problems",
+     "at": "solving",
+     "x": 80,
+     "y": 1380,
+     "src": "",
+     "slot": "tl"
+    },
+    {
+     "pill": "Making decisions",
+     "at": "making",
+     "x": 150,
+     "y": 1495,
+     "src": "",
+     "slot": "tl"
+    },
+    {
+     "pill": "Getting results",
+     "at": "getting",
+     "x": 220,
+     "y": 1610,
+     "src": "",
+     "slot": "tl"
+    }
+   ]
+  },
+  {
+   "at": "you try -0.35",
+   "until": "you get -0.3",
+   "tone": "blackboard",
+   "scale": 0.42,
+   "x": 265,
+   "y": 540,
+   "noCaption": true,
+   "cards": [],
+   "board": [
+    {
+     "at": "you try",
+     "kind": "box",
+     "x": 50,
+     "y": 230,
+     "w": 440,
+     "h": 200,
+     "text": "Her problem",
+     "size": 86
+    },
+    {
+     "at": "fix it -0.15",
+     "kind": "arrow",
+     "x": 505,
+     "y": 330,
+     "x2": 620,
+     "y2": 330
+    },
+    {
+     "at": "fix it",
+     "kind": "box",
+     "x": 635,
+     "y": 230,
+     "w": 400,
+     "h": 200,
+     "text": "Your fix",
+     "size": 86
+    },
+    {
+     "at": "fix it +0.35",
+     "kind": "wrench",
+     "x": 700,
+     "y": 470,
+     "w": 280
+    },
+    {
+     "at": "doesnt respond -0.1",
+     "kind": "arrow",
+     "x": 270,
+     "y": 450,
+     "x2": 270,
+     "y2": 700
+    },
+    {
+     "at": "doesnt respond",
+     "kind": "text",
+     "x": 60,
+     "y": 820,
+     "text": "She doesn't respond",
+     "size": 100
+    },
+    {
+     "at": "your solution",
+     "kind": "cross",
+     "x": 645,
+     "y": 235,
+     "w": 380,
+     "h": 190
+    }
+   ]
+  },
+  {
+   "at": "but what -0.3",
+   "until": "her +0.6",
+   "tone": "black",
+   "scale": 0.56,
+   "y": -280,
+   "cards": []
+  },
+  {
+   "at": "do you want#3 -0.35",
+   "until": "because solving -0.2",
+   "tone": "black",
+   "scale": 0.58,
+   "y": -250,
+   "cards": []
+  },
+  {
+   "at": "but knowing -0.3",
+   "until": "skills#2 +0.5",
+   "tone": "blackboard",
+   "scale": 0.42,
+   "x": 265,
+   "y": 540,
+   "noCaption": true,
+   "cards": [],
+   "board": [
+    {
+     "at": "knowing when",
+     "kind": "clock",
+     "x": 60,
+     "y": 230,
+     "w": 440
+    },
+    {
+     "at": "knowing",
+     "kind": "text",
+     "x": 540,
+     "y": 400,
+     "text": "Knowing",
+     "size": 130
+    },
+    {
+     "at": "when to",
+     "kind": "text",
+     "x": 540,
+     "y": 560,
+     "text": "when to solve",
+     "size": 104
+    },
+    {
+     "at": "solve them",
+     "kind": "underline",
+     "x": 540,
+     "y": 590,
+     "w": 250
+    },
+    {
+     "at": "most valuable -0.1",
+     "kind": "text",
+     "x": 60,
+     "y": 900,
+     "text": "= the most valuable skill",
+     "size": 104,
+     "color": "#f5c542"
+    }
+   ]
+  }
+ ],
+ "bw": [
+  {
+   "at": "you get -0.1",
+   "until": "but what -0.3"
+  }
+ ],
+ "end": {
+  "hold": 1.6,
+  "fade": 2.0,
+  "slow": true,
+  "logo": {
+   "width": 600,
+   "hold": 3.4
+  }
+ },
+ "audio": {
+  "voice": "voice",
+  "music": {
+   "asset": "music",
+   "trackAt": 48.9,
+   "alignTo": 0,
+   "startAt": 0,
+   "fadeIn": 0.02,
+   "levels": [
+    [
+     0,
+     0.1,
+     0.18
+    ],
+    [
+     "you get -0.2",
+     0.08,
+     0.14
+    ],
+    [
+     "but what -0.2",
+     0.1,
+     0.18
+    ],
+    [
+     "because solving -0.3",
+     0.11,
+     0.2
+    ]
+   ]
+  },
+  "auto": {
+   "cutWhoosh": {
+    "asset": "whoosh",
+    "every": 3,
+    "v": 0.12
+   },
+   "bigwordPop": {
+    "asset": "pop",
+    "v": 0.18
+   }
+  },
+  "sfx": [
+   {
+    "asset": "whoosh",
+    "at": "think about -0.3",
+    "v": 0.14
+   },
+   {
+    "asset": "pop",
+    "at": "solving",
+    "v": 0.14
+   },
+   {
+    "asset": "pop",
+    "at": "making",
+    "v": 0.14
+   },
+   {
+    "asset": "pop",
+    "at": "getting",
+    "v": 0.16
+   },
+   {
+    "asset": "whoosh",
+    "at": "you try -0.35",
+    "v": 0.12
+   },
+   {
+    "asset": "boom",
+    "at": "frustrated",
+    "v": 0.16
+   },
+   {
+    "asset": "whoosh",
+    "at": "but what -0.3",
+    "v": 0.12
+   },
+   {
+    "asset": "whoosh",
+    "at": "do you want#3 -0.35",
+    "v": 0.12
+   },
+   {
+    "asset": "pop",
+    "at": "help you find#2",
+    "v": 0.15
+   },
+   {
+    "asset": "pop",
+    "at": "listen#2",
+    "v": 0.17
+   },
+   {
+    "asset": "whoosh",
+    "at": "but knowing -0.3",
+    "v": 0.12
+   },
+   {
+    "asset": "boom",
+    "at": "into your marriage",
+    "v": 0.14
+   },
+   {
+    "asset": "pop",
+    "at": "help you find",
+    "v": 0.15
+   },
+   {
+    "asset": "pop",
+    "at": "listen",
+    "v": 0.17
+   }
+  ]
+ },
+ "wallMode": "top"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "286bafa8-a4aa-4979-b692-da33d6f1c6cb",
+  "createdAt": "2026-12-08T15:51:37.358Z",
+  "updatedAt": "2026-12-08T15:51:37.606Z",
+  "options": {
+    "name": "Coach TAF \u2014 Reel 02: Surviving isn't healing",
+    "prompt": "Talking-head edit of coach_new1 in the style of example_video1: coach on screen throughout, one-word Poppins captions, big two-tone words behind the head, gold line icons with strike-throughs, punch-ins and soft blur cuts, dimmed end frame with logo. Music: Arrival of the Birds (Kizomba Cinematic), ducked; its re-entry lands on the final line.",
+    "url": "https://example.com/",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "cgSgspJ2msm6clMCkdW9",
+    "speed": 1,
+    "stability": 0,
+    "music": true,
+    "permission": true,
+    "model": "eleven_v3",
+    "scale": 1
+  },
+  "status": "done",
+  "progress": 100,
+  "message": "Your video is ready to watch and download.",
+  "assets": [
+    {
+      "id": "edit",
+      "file": "638717a3-7c0a-450e-bd0b-c06fad330d15.mp4",
+      "name": "reel02-edit.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "07611c59-ebba-456b-8438-8d33c3e05651.wav",
+      "name": "reel02-voice-master.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "click",
+      "file": "0ab2e7d4-01b8-45a3-879a-506bf7fd5f94.mp3",
+      "name": "click.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "whoosh",
+      "file": "b0e184c2-ae2a-49a3-934d-be561da94f6d.mp3",
+      "name": "soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "pop",
+      "file": "1d61a0f5-3b1d-4c85-8fe1-e4f477c1921e.mp3",
+      "name": "ui-pop.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "2583ecd4-6b2c-4ed7-b33e-99c15ae62796.mp3",
+      "name": "bass-boom-hit.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "feafb8f3-5224-4391-b055-b0f83e1c3111.mp3",
+      "name": "einaudi-experience.mp3",
+      "kind": "music"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Hook",
+      "narration": "[softly] Coach TAF.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "events": [],
+  "sounds": [],
+  "composition": {
+    "entry": "clients/coachtaf/reel02/Root.tsx",
+    "id": "AgentVideo"
+  },
+  "output": "final.mp4"
+}

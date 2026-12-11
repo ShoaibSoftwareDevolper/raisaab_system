@@ -1,0 +1,153 @@
+{
+  "id": "f8b8f2fc-03b9-403e-b94c-20f115af8be9",
+  "createdAt": "2026-12-11T13:09:23.637Z",
+  "updatedAt": "2026-12-11T13:09:24.004Z",
+  "options": {
+    "name": "Coach TAF | Reel 05: The Coach",
+    "prompt": "V2: full-frame Coach TAF with narration-led animated diagrams; no chess, cards, photo scenes or vignette. Correct HLG to Rec.709 conversion, natural grade, modest luma sharpening. Preserve concentration/health breath. Original voice with restrained Snowfall bed and soft transitions.",
+    "url": "",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "original-recording",
+    "speed": 1,
+    "stability": 0.5,
+    "music": true,
+    "permission": true
+  },
+  "status": "review",
+  "progress": 0,
+  "message": "Preparing the agent-authored video.",
+  "assets": [
+    {
+      "id": "edit",
+      "file": "c63be94c-7b03-4ab1-a08b-13398339dd56.mp4",
+      "name": "reel05-edit-v2-sdr.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "495bbb8c-2bd7-4539-be37-53b61d293efa.wav",
+      "name": "reel05-voice-master-v2.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "a095b4c2-6855-4765-961e-9f8b6600038d.mp3",
+      "name": "snowfall.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "whoosh",
+      "file": "c8016166-5c0e-4ba7-9e4b-2d167c1c8a85.mp3",
+      "name": "soft-whoosh.mp3",
+      "kind": "sound"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Success and powerlessness",
+      "narration": "You can be successful in almost every area of your life, yet feel powerless when it comes to your marriage.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 8.017,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "authority",
+      "kind": "intro",
+      "title": "Work and marriage",
+      "narration": "You can lead a business, manage people, solve complex problems and make difficult decisions. Yet you find yourself struggling to have a conversation with your own wife.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.873,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "impact",
+      "kind": "intro",
+      "title": "Effects beyond home",
+      "narration": "And when your marriage begins to deteriorate, the consequences rarely stay at home. Your sleep, your concentration, your health and even the relationship you have with your children. Everything can begin to suffer.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 16.86,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "experience",
+      "kind": "intro",
+      "title": "Lived experience",
+      "narration": "I know what that's like. I've lived through the breakdown of my marriage, through divorce and the difficult journey back to rebuilding myself.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.54,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "paths",
+      "kind": "intro",
+      "title": "Coaching possibilities",
+      "narration": "Today, I coach men through marriage difficulties, divorce and life beyond. For some men, it means working towards repairing the marriage. And for others, it means navigating separation without them having to lose themselves in the process. And for others, it's about rebuilding a life that they can genuinely look forward to.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 20.927,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "close",
+      "kind": "intro",
+      "title": "An invitation to talk",
+      "narration": "You've worked hard to build the life that you have. Don't let marriage breakdown become a life breakdown. I'm Coach TAF, and if this is where you find yourself, let's have a conversation.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 12.149667,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "events": [],
+  "sounds": [
+    {
+      "file": "4d43acd8-c205-4993-892c-72e9dedd3557.mp3",
+      "start": 19.53,
+      "duration": 0.835918,
+      "volume": 0.065
+    },
+    {
+      "file": "77e986cb-449b-4c5e-b23c-72236712b172.mp3",
+      "start": 53.75,
+      "duration": 0.835918,
+      "volume": 0.075
+    },
+    {
+      "file": "b2b5904b-36db-41cc-9256-6ae921a77f1f.mp3",
+      "start": 56.71,
+      "duration": 0.835918,
+      "volume": 0.06
+    },
+    {
+      "file": "14dc4ff1-2b05-434f-acc7-fe0646b811cf.mp3",
+      "start": 63.543,
+      "duration": 0.835918,
+      "volume": 0.06
+    }
+  ],
+  "composition": {
+    "entry": "clients/coachtaf/reel05/Root.tsx",
+    "id": "AgentVideo"
+  }
+}

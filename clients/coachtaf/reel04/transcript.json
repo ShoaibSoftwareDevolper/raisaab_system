@@ -1,0 +1,1183 @@
+{
+ "text": "Because sometimes he's using the same skills in his marriage that made him successful in business Think about it At work you're rewarded for solving problems Making decisions and getting results So when your wife comes to you with a problem, what do you instinctively do? You try to fix it and when she doesn't respond positively to your solution You get frustrated You're thinking I'm trying to help. What more does she want from me? But what if she wasn't asking you to solve a problem and instead Ask you to understand what it's like for her There's a question. I'd like every husband to ask There's a question. I'd encourage every husband to ask and that is Do you want me to help you find a solution or do you want me to listen to you? Because solving problems may be one of your biggest strengths But knowing when to solve them may be one of the most valuable skills that you bring into your marriage",
+ "language": "en",
+ "model": "small.en",
+ "words": [
+  {
+   "text": "Because",
+   "start": 0.91,
+   "end": 1.49,
+   "type": "word",
+   "p": 0.66
+  },
+  {
+   "text": "sometimes",
+   "start": 1.49,
+   "end": 2.03,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "he's",
+   "start": 2.03,
+   "end": 3.17,
+   "type": "word",
+   "p": 0.74
+  },
+  {
+   "text": "using",
+   "start": 3.17,
+   "end": 3.47,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "the",
+   "start": 3.47,
+   "end": 3.67,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "same",
+   "start": 3.67,
+   "end": 3.93,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "skills",
+   "start": 3.93,
+   "end": 4.21,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "in",
+   "start": 4.21,
+   "end": 4.45,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "his",
+   "start": 4.45,
+   "end": 4.57,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "marriage",
+   "start": 4.57,
+   "end": 5.05,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "that",
+   "start": 5.05,
+   "end": 5.47,
+   "type": "word",
+   "p": 0.95
+  },
+  {
+   "text": "made",
+   "start": 5.47,
+   "end": 5.67,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "him",
+   "start": 5.67,
+   "end": 5.87,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "successful",
+   "start": 5.87,
+   "end": 6.29,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "in",
+   "start": 6.29,
+   "end": 6.89,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "business",
+   "start": 6.89,
+   "end": 7.41,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "Think",
+   "start": 8.61,
+   "end": 9.37,
+   "type": "word",
+   "p": 0.77
+  },
+  {
+   "text": "about",
+   "start": 9.37,
+   "end": 9.65,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "it",
+   "start": 9.65,
+   "end": 10.03,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "At",
+   "start": 10.03,
+   "end": 10.89,
+   "type": "word",
+   "p": 0.24
+  },
+  {
+   "text": "work",
+   "start": 10.89,
+   "end": 11.27,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "you're",
+   "start": 11.27,
+   "end": 12.07,
+   "type": "word",
+   "p": 0.71
+  },
+  {
+   "text": "rewarded",
+   "start": 12.07,
+   "end": 12.37,
+   "type": "word",
+   "p": 0.93
+  },
+  {
+   "text": "for",
+   "start": 12.37,
+   "end": 12.71,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "solving",
+   "start": 12.71,
+   "end": 13.15,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "problems",
+   "start": 13.15,
+   "end": 13.77,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "Making",
+   "start": 13.77,
+   "end": 14.59,
+   "type": "word",
+   "p": 0.16
+  },
+  {
+   "text": "decisions",
+   "start": 14.59,
+   "end": 15.15,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "and",
+   "start": 15.15,
+   "end": 16.09,
+   "type": "word",
+   "p": 0.91
+  },
+  {
+   "text": "getting",
+   "start": 16.09,
+   "end": 16.51,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "results",
+   "start": 16.51,
+   "end": 17.19,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "So",
+   "start": 18.19,
+   "end": 18.67,
+   "type": "word",
+   "p": 0.92
+  },
+  {
+   "text": "when",
+   "start": 18.67,
+   "end": 18.83,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "your",
+   "start": 18.83,
+   "end": 18.99,
+   "type": "word",
+   "p": 0.93
+  },
+  {
+   "text": "wife",
+   "start": 18.99,
+   "end": 19.17,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "comes",
+   "start": 19.17,
+   "end": 19.37,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "to",
+   "start": 19.37,
+   "end": 19.57,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "you",
+   "start": 19.57,
+   "end": 19.67,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "with",
+   "start": 19.67,
+   "end": 19.77,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "a",
+   "start": 19.77,
+   "end": 19.89,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "problem,",
+   "start": 19.89,
+   "end": 20.29,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "what",
+   "start": 20.29,
+   "end": 20.79,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "do",
+   "start": 20.79,
+   "end": 20.99,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "you",
+   "start": 20.99,
+   "end": 21.15,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "instinctively",
+   "start": 21.15,
+   "end": 21.73,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "do?",
+   "start": 21.73,
+   "end": 22.17,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "You",
+   "start": 23.15,
+   "end": 23.39,
+   "type": "word",
+   "p": 0.93
+  },
+  {
+   "text": "try",
+   "start": 23.39,
+   "end": 23.65,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "to",
+   "start": 23.65,
+   "end": 23.83,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "fix",
+   "start": 23.83,
+   "end": 24.03,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "it",
+   "start": 24.03,
+   "end": 24.61,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "and",
+   "start": 24.61,
+   "end": 25.21,
+   "type": "word",
+   "p": 0.61
+  },
+  {
+   "text": "when",
+   "start": 25.21,
+   "end": 25.45,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "she",
+   "start": 25.45,
+   "end": 25.65,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "doesn't",
+   "start": 25.65,
+   "end": 26.17,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "respond",
+   "start": 26.17,
+   "end": 26.61,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "positively",
+   "start": 26.61,
+   "end": 27.41,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "to",
+   "start": 27.41,
+   "end": 27.77,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "your",
+   "start": 27.77,
+   "end": 28.01,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "solution",
+   "start": 28.01,
+   "end": 28.69,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "You",
+   "start": 29.41,
+   "end": 29.91,
+   "type": "word",
+   "p": 0.21
+  },
+  {
+   "text": "get",
+   "start": 29.91,
+   "end": 30.07,
+   "type": "word",
+   "p": 0.43
+  },
+  {
+   "text": "frustrated",
+   "start": 30.07,
+   "end": 30.63,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "You're",
+   "start": 31.45,
+   "end": 32.15,
+   "type": "word",
+   "p": 0.64
+  },
+  {
+   "text": "thinking",
+   "start": 32.15,
+   "end": 32.41,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "I'm",
+   "start": 32.41,
+   "end": 32.87,
+   "type": "word",
+   "p": 0.83
+  },
+  {
+   "text": "trying",
+   "start": 32.87,
+   "end": 33.13,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 33.13,
+   "end": 33.31,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "help.",
+   "start": 33.31,
+   "end": 33.61,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "What",
+   "start": 33.97,
+   "end": 34.45,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "more",
+   "start": 34.45,
+   "end": 34.85,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "does",
+   "start": 34.85,
+   "end": 35.03,
+   "type": "word",
+   "p": 0.47
+  },
+  {
+   "text": "she",
+   "start": 35.03,
+   "end": 35.17,
+   "type": "word",
+   "p": 0.81
+  },
+  {
+   "text": "want",
+   "start": 35.17,
+   "end": 35.37,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "from",
+   "start": 35.37,
+   "end": 35.67,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "me?",
+   "start": 35.67,
+   "end": 35.99,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "But",
+   "start": 37.13,
+   "end": 37.41,
+   "type": "word",
+   "p": 0.81
+  },
+  {
+   "text": "what",
+   "start": 37.41,
+   "end": 37.65,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "if",
+   "start": 37.65,
+   "end": 37.99,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "she",
+   "start": 37.99,
+   "end": 38.39,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "wasn't",
+   "start": 38.39,
+   "end": 38.75,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "asking",
+   "start": 38.75,
+   "end": 39.05,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "you",
+   "start": 39.05,
+   "end": 39.29,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 39.29,
+   "end": 39.47,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "solve",
+   "start": 39.47,
+   "end": 39.81,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "a",
+   "start": 39.81,
+   "end": 40.17,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "problem",
+   "start": 40.17,
+   "end": 40.61,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "and",
+   "start": 40.61,
+   "end": 41.09,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "instead",
+   "start": 41.09,
+   "end": 41.61,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "Ask",
+   "start": 42.13,
+   "end": 42.73,
+   "type": "word",
+   "p": 0.33
+  },
+  {
+   "text": "you",
+   "start": 42.73,
+   "end": 42.95,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 42.95,
+   "end": 43.11,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "understand",
+   "start": 43.11,
+   "end": 43.55,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "what",
+   "start": 43.55,
+   "end": 44.07,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "it's",
+   "start": 44.07,
+   "end": 44.27,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "like",
+   "start": 44.27,
+   "end": 44.47,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "for",
+   "start": 44.47,
+   "end": 44.85,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "her",
+   "start": 44.85,
+   "end": 45.37,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "There's",
+   "start": 46.23,
+   "end": 46.93,
+   "type": "word",
+   "p": 0.94
+  },
+  {
+   "text": "a",
+   "start": 46.93,
+   "end": 47.03,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "question.",
+   "start": 47.03,
+   "end": 47.37,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "I'd",
+   "start": 47.59,
+   "end": 47.69,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "like",
+   "start": 47.69,
+   "end": 47.81,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "every",
+   "start": 47.81,
+   "end": 48.29,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "husband",
+   "start": 48.29,
+   "end": 48.73,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 48.73,
+   "end": 48.99,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "ask",
+   "start": 48.99,
+   "end": 49.37,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "There's",
+   "start": 50.17,
+   "end": 50.73,
+   "type": "word",
+   "p": 0.94
+  },
+  {
+   "text": "a",
+   "start": 50.73,
+   "end": 50.85,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "question.",
+   "start": 50.85,
+   "end": 51.25,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "I'd",
+   "start": 51.25,
+   "end": 51.65,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "encourage",
+   "start": 51.65,
+   "end": 52.09,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "every",
+   "start": 52.09,
+   "end": 52.81,
+   "type": "word",
+   "p": 0.97
+  },
+  {
+   "text": "husband",
+   "start": 52.81,
+   "end": 53.29,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 53.29,
+   "end": 53.63,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "ask",
+   "start": 53.63,
+   "end": 54.07,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "and",
+   "start": 54.07,
+   "end": 54.61,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "that",
+   "start": 54.61,
+   "end": 54.81,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "is",
+   "start": 54.81,
+   "end": 55.15,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "Do",
+   "start": 55.73,
+   "end": 56.27,
+   "type": "word",
+   "p": 0.79
+  },
+  {
+   "text": "you",
+   "start": 56.27,
+   "end": 56.41,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "want",
+   "start": 56.41,
+   "end": 56.53,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "me",
+   "start": 56.53,
+   "end": 56.67,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "to",
+   "start": 56.67,
+   "end": 56.81,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "help",
+   "start": 56.81,
+   "end": 57.01,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "you",
+   "start": 57.01,
+   "end": 57.21,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "find",
+   "start": 57.21,
+   "end": 57.53,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "a",
+   "start": 57.53,
+   "end": 57.71,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "solution",
+   "start": 57.71,
+   "end": 58.13,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "or",
+   "start": 58.13,
+   "end": 59.17,
+   "type": "word",
+   "p": 0.55
+  },
+  {
+   "text": "do",
+   "start": 59.17,
+   "end": 59.31,
+   "type": "word",
+   "p": 0.95
+  },
+  {
+   "text": "you",
+   "start": 59.31,
+   "end": 59.41,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "want",
+   "start": 59.41,
+   "end": 59.55,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "me",
+   "start": 59.55,
+   "end": 59.71,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "to",
+   "start": 59.71,
+   "end": 59.87,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "listen",
+   "start": 59.87,
+   "end": 60.13,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 60.13,
+   "end": 60.49,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "you?",
+   "start": 60.49,
+   "end": 60.93,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "Because",
+   "start": 61.59,
+   "end": 61.89,
+   "type": "word",
+   "p": 0.91
+  },
+  {
+   "text": "solving",
+   "start": 61.89,
+   "end": 62.25,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "problems",
+   "start": 62.25,
+   "end": 62.71,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "may",
+   "start": 62.71,
+   "end": 63.33,
+   "type": "word",
+   "p": 0.92
+  },
+  {
+   "text": "be",
+   "start": 63.33,
+   "end": 63.51,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "one",
+   "start": 63.51,
+   "end": 63.67,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "of",
+   "start": 63.67,
+   "end": 63.79,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "your",
+   "start": 63.79,
+   "end": 63.91,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "biggest",
+   "start": 63.91,
+   "end": 64.29,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "strengths",
+   "start": 64.29,
+   "end": 64.89,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "But",
+   "start": 65.61,
+   "end": 66.15,
+   "type": "word",
+   "p": 0.13
+  },
+  {
+   "text": "knowing",
+   "start": 66.15,
+   "end": 66.59,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "when",
+   "start": 66.59,
+   "end": 67.03,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "to",
+   "start": 67.03,
+   "end": 67.23,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "solve",
+   "start": 67.23,
+   "end": 67.43,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "them",
+   "start": 67.43,
+   "end": 67.81,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "may",
+   "start": 67.81,
+   "end": 68.55,
+   "type": "word",
+   "p": 0.86
+  },
+  {
+   "text": "be",
+   "start": 68.55,
+   "end": 68.71,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "one",
+   "start": 68.71,
+   "end": 68.87,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "of",
+   "start": 68.87,
+   "end": 68.99,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "the",
+   "start": 68.99,
+   "end": 69.09,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "most",
+   "start": 69.09,
+   "end": 69.37,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "valuable",
+   "start": 69.37,
+   "end": 69.93,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "skills",
+   "start": 69.93,
+   "end": 70.47,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "that",
+   "start": 70.47,
+   "end": 70.75,
+   "type": "word",
+   "p": 0.99
+  },
+  {
+   "text": "you",
+   "start": 70.75,
+   "end": 70.89,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "bring",
+   "start": 70.89,
+   "end": 71.17,
+   "type": "word",
+   "p": 0.96
+  },
+  {
+   "text": "into",
+   "start": 71.17,
+   "end": 71.63,
+   "type": "word",
+   "p": 0.98
+  },
+  {
+   "text": "your",
+   "start": 71.63,
+   "end": 71.83,
+   "type": "word",
+   "p": 1.0
+  },
+  {
+   "text": "marriage",
+   "start": 71.83,
+   "end": 72.23,
+   "type": "word",
+   "p": 1.0
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "3092a8f2-5a30-4a6d-be12-e64961925387",
+  "createdAt": "2026-11-25T16:06:39.256Z",
+  "updatedAt": "2026-11-25T16:23:20.837Z",
+  "options": {
+    "name": "Mahliv Software — ELVORA",
+    "prompt": "Vertical Instagram reel for Mahliv Software showcasing the ELVORA knitwear e-commerce website (landing scroll, product page, add to cart) on laptop and mobile, with a DM WEBSITE call to action.",
+    "url": "https://elvorasweaterecomsite.vercel.app/",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "cgSgspJ2msm6clMCkdW9",
+    "speed": 1,
+    "stability": 0,
+    "music": true,
+    "permission": true,
+    "model": "eleven_v3",
+    "scale": 2
+  },
+  "status": "done",
+  "progress": 100,
+  "message": "Your video is ready to watch and download.",
+  "assets": [
+    {
+      "id": "sofaStudio",
+      "file": "88816879-0e58-4efa-a396-5ef7af4dd493.png",
+      "name": "Minimalist Caramel Leather Sofa Studio.png",
+      "kind": "background"
+    },
+    {
+      "id": "cognacSofa",
+      "file": "5056807a-0be2-4e55-8dc4-2362f4e5862c.png",
+      "name": "Cognac Leather Sofa in Soft Light.png",
+      "kind": "background"
+    },
+    {
+      "id": "standing",
+      "file": "9d5f3220-0b6b-4ae6-aa29-d204d073f8d5.png",
+      "name": "Cozy Cable-Knit Fashion Portrait.png",
+      "kind": "reference"
+    },
+    {
+      "id": "seated",
+      "file": "f950118f-5699-4c92-8258-307a76639e4d.png",
+      "name": "Seated Man in Cream Cable-Knit Sweater.png",
+      "kind": "reference"
+    },
+    {
+      "id": "sleeve",
+      "file": "1fc1efcf-3f2d-4dd7-af26-407eb8561bf6.png",
+      "name": "Cozy Ivory Cable-Knit Sleeve Detail.png",
+      "kind": "reference"
+    },
+    {
+      "id": "sofaPortrait",
+      "file": "540a5bdb-99c6-4667-8dd9-48b1d1df28bb.png",
+      "name": "Cozy Cable-Knit Portrait on Leather Sofa.png",
+      "kind": "reference"
+    },
+    {
+      "id": "chairSweater",
+      "file": "bffa763e-eaf7-44bc-bf4e-1ac37b30fc28.png",
+      "name": "Cable-Knit Sweater on Leather Chair.png",
+      "kind": "reference"
+    },
+    {
+      "id": "laptopBg",
+      "file": "8f3803bb-7a5c-458e-bde8-d8a43b95a263.png",
+      "name": "Warm Tan Sofa Lifestyle Scene.png",
+      "kind": "reference"
+    },
+    {
+      "id": "phoneBg",
+      "file": "38edce8e-2e4e-49c2-8c2d-1296c7945e4a.jpg",
+      "name": "mobile.jpg",
+      "kind": "reference"
+    },
+    {
+      "id": "elvoraLogo",
+      "file": "227b765f-c684-4717-a450-24f1a8c5206c.png",
+      "name": "site_logo.png",
+      "kind": "logo"
+    },
+    {
+      "id": "mahliv",
+      "file": "a1ec4a2b-87cb-4fee-9d22-99c84e927cc7.png",
+      "name": "mahliv-software.png",
+      "kind": "logo"
+    },
+    {
+      "id": "disco",
+      "file": "e07e4bd5-7730-4e33-bb15-df3fdbf2ae33.mp3",
+      "name": "elvora-disco-groove.mp3",
+      "kind": "music"
+    },
+    {
+      "id": "whoosh",
+      "file": "5f45eb99-cb62-4b99-97ae-d9a94612c66d.mp3",
+      "name": "bass-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "83a0ef80-7624-4309-aa19-a878f1d335f3.mp3",
+      "name": "bass-boom-hit.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "desktop",
+      "file": "bb356d84-5512-446b-b043-baacc9c6c32f.mp4",
+      "name": "elvora-desktop.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "mobile",
+      "file": "220a6953-d783-41ec-bcc7-f10c36ebaa9c.mp4",
+      "name": "elvora-mobile.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "laptopOverlay",
+      "file": "a553c63c-753e-44e9-ae7a-65b823a64556.png",
+      "name": "elvora-laptop-overlay.png",
+      "kind": "background"
+    },
+    {
+      "id": "phoneOverlay",
+      "file": "ae48aa85-e780-4efa-8019-fa400980e1f0.png",
+      "name": "elvora-phone-overlay.png",
+      "kind": "background"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Hook",
+      "narration": "[sighs] So you finally launched your clothing brand... [frustrated] but the website is stressing you out?",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 7.735918,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-0.mp3",
+      "subtitles": [
+        {
+          "text": "[sighs] So you finally launched your clothing",
+          "start": 0,
+          "end": 3.027
+        },
+        {
+          "text": "brand... [frustrated] but the website is stressing",
+          "start": 3.027,
+          "end": 5.7
+        },
+        {
+          "text": "you out?",
+          "start": 5.7,
+          "end": 6.32
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "kind": "image",
+      "title": "French look",
+      "narration": "[curious] Or maybe you want that French, high-end, brand-level look?",
+      "captureId": "",
+      "assetId": "sleeve",
+      "callout": "",
+      "duration": 4.784082,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-1.mp3",
+      "subtitles": [
+        {
+          "text": "[curious] Or maybe you want that French,",
+          "start": 0,
+          "end": 2.224
+        },
+        {
+          "text": "high-end, brand-level look?",
+          "start": 2.224,
+          "end": 4.24
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "kind": "image",
+      "title": "Reveal",
+      "narration": "[excited] This is what we built for Elvora.",
+      "captureId": "",
+      "assetId": "laptopBg",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-2.mp3",
+      "subtitles": [
+        {
+          "text": "[excited] This is what we built for",
+          "start": 0,
+          "end": 1.36
+        },
+        {
+          "text": "Elvora.",
+          "start": 1.36,
+          "end": 2.16
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "kind": "image",
+      "title": "Landing",
+      "narration": "[admiring] A soft, editorial homepage that feels like a fashion magazine.",
+      "captureId": "",
+      "assetId": "laptopBg",
+      "callout": "",
+      "duration": 5.567755,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-3.mp3",
+      "subtitles": [
+        {
+          "text": "[admiring] A soft, editorial homepage that feels",
+          "start": 0,
+          "end": 3.392
+        },
+        {
+          "text": "like a fashion magazine.",
+          "start": 3.392,
+          "end": 5.04
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "kind": "image",
+      "title": "Product",
+      "narration": "[delighted] Pick a sweater, choose your size, add to cart. Effortless.",
+      "captureId": "",
+      "assetId": "laptopBg",
+      "callout": "",
+      "duration": 5.907347,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-4.mp3",
+      "subtitles": [
+        {
+          "text": "[delighted] Pick a sweater, choose your size,",
+          "start": 0,
+          "end": 2.46
+        },
+        {
+          "text": "add to cart. Effortless.",
+          "start": 2.46,
+          "end": 5.36
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "kind": "image",
+      "title": "Mobile",
+      "narration": "[warmly] And on mobile, it's just as beautiful.",
+      "captureId": "",
+      "assetId": "phoneBg",
+      "callout": "",
+      "duration": 3.504082,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-5.mp3",
+      "subtitles": [
+        {
+          "text": "[warmly] And on mobile, it's just as",
+          "start": 0,
+          "end": 2.376
+        },
+        {
+          "text": "beautiful.",
+          "start": 2.376,
+          "end": 2.96
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "kind": "outro",
+      "title": "CTA",
+      "narration": "[confidently] Your brand deserves better. [warmly] Send us a message with the word, website, and let's build yours.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 6.69102,
+      "zoom": 1,
+      "slowMotion": false,
+      "audio": "voice-6.mp3",
+      "subtitles": [
+        {
+          "text": "[confidently] Your brand deserves better. [warmly] Send",
+          "start": 0,
+          "end": 2.667
+        },
+        {
+          "text": "us a message with the word, website,",
+          "start": 2.667,
+          "end": 4.76
+        },
+        {
+          "text": "and let's build yours.",
+          "start": 4.76,
+          "end": 6.16
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "time": "2026-11-25T16:06:39.332Z",
+      "text": "Generating narration 1 of 7"
+    },
+    {
+      "time": "2026-11-25T16:06:39.385Z",
+      "text": "Generating narration 2 of 7"
+    },
+    {
+      "time": "2026-11-25T16:06:39.435Z",
+      "text": "Generating narration 3 of 7"
+    },
+    {
+      "time": "2026-11-25T16:06:39.487Z",
+      "text": "Generating narration 4 of 7"
+    },
+    {
+      "time": "2026-11-25T16:06:39.537Z",
+      "text": "Generating narration 5 of 7"
+    },
+    {
+      "time": "2026-11-25T16:06:39.592Z",
+      "text": "Generating narration 6 of 7"
+    },
+    {
+      "time": "2026-11-25T16:06:39.645Z",
+      "text": "Generating narration 7 of 7"
+    },
+    {
+      "time": "2026-11-25T16:06:39.700Z",
+      "text": "Preparing the video composition"
+    },
+    {
+      "time": "2026-11-25T16:23:20.462Z",
+      "text": "Optimizing MP4 playback and checking the finished file"
+    },
+    {
+      "time": "2026-11-25T16:23:20.836Z",
+      "text": "Your video is ready to watch and download."
+    }
+  ],
+  "sounds": [],
+  "composition": {
+    "entry": "video/Root.tsx",
+    "id": "AgentVideo"
+  },
+  "output": "final.mp4"
+}

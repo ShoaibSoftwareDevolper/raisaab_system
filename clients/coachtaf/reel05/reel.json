@@ -1,0 +1,467 @@
+{
+  "fps": 30,
+  "editStyle": {
+    "id": "clean-explainer",
+    "intensity": "subtle"
+  },
+  "brand": {
+    "font": {
+      "family": "Inter",
+      "files": [
+        [
+          "Inter.ttf",
+          "100 900"
+        ]
+      ]
+    },
+    "bigFont": "Inter",
+    "bigWeight": 800,
+    "uiFont": "Inter",
+    "accent": "#E4B430",
+    "text": "#FFFFFF"
+  },
+  "cornerLogo": {
+    "width": 250,
+    "right": 40,
+    "top": 56,
+    "viewBox": [
+      423,
+      246
+    ],
+    "lines": [
+      {
+        "d": "M155.5 81.5 H13.5 V197.5 H81.5 M339.5 197.5 H406.5 V81.5 H264.5",
+        "color": "#FFFFFF",
+        "width": 3
+      }
+    ],
+    "images": [
+      {
+        "src": "assets/clients/coachtaf/logo-animation/01-phoenix-gold.svg",
+        "x": 152,
+        "y": 15,
+        "w": 117,
+        "h": 88.6
+      },
+      {
+        "src": "assets/clients/coachtaf/logo-animation/04-wordmark-COACH-TAF-full.svg",
+        "x": 34,
+        "y": 118.5,
+        "w": 353,
+        "h": 42.1,
+        "white": true,
+        "clipW": 237.5
+      },
+      {
+        "src": "assets/clients/coachtaf/logo-animation/03-word-TAF-gold.svg",
+        "x": 275.7,
+        "y": 118.5,
+        "w": 111.3,
+        "h": 42.1
+      }
+    ],
+    "texts": [
+      {
+        "x": 102,
+        "y": 207,
+        "len": 221,
+        "size": 23.4,
+        "font": "Inter",
+        "weight": 500,
+        "parts": [
+          [
+            "IT\u2019S ",
+            "#FFFFFF"
+          ],
+          [
+            "YOUR",
+            "#E4B532"
+          ],
+          [
+            " TIME",
+            "#FFFFFF"
+          ]
+        ]
+      }
+    ],
+    "shadow": true
+  },
+  "textShadow": "crisp",
+  "shade": false,
+  "motion": {
+    "enter": 0.8,
+    "exit": 0.5,
+    "galleryIn": 0.9,
+    "galleryOut": 0.85,
+    "ease": "power3.inOut"
+  },
+  "camera": {
+    "shots": [
+      1
+    ],
+    "strength": 0,
+    "push": 1,
+    "cutBlur": false,
+    "moves": [
+      {
+        "at": 0,
+        "until": "end:marriage",
+        "zoom": 1.035,
+        "ramp": 1.0
+      },
+      {
+        "at": "You can lead",
+        "until": "end:decisions",
+        "zoom": 1.07,
+        "ramp": 0.6
+      },
+      {
+        "at": "Yet you",
+        "until": "end:wife",
+        "zoom": 1.025,
+        "ramp": 0.55
+      },
+      {
+        "at": "And when",
+        "until": "end:home",
+        "zoom": 1.075,
+        "ramp": 0.65
+      },
+      {
+        "at": "Your sleep",
+        "until": "end:suffer",
+        "zoom": 1.025,
+        "ramp": 0.8
+      },
+      {
+        "at": "I know",
+        "until": "Today",
+        "zoom": 1.065,
+        "ramp": 0.8
+      },
+      {
+        "at": "Today",
+        "until": "For some men",
+        "zoom": 1.02,
+        "ramp": 0.55
+      },
+      {
+        "at": "For some men",
+        "until": "end:look forward to",
+        "zoom": 1.045,
+        "ramp": 1.0
+      },
+      {
+        "at": "Youve worked",
+        "until": "end:life breakdown",
+        "zoom": 1.075,
+        "ramp": 0.65
+      },
+      {
+        "at": "Im Coach",
+        "until": "$end",
+        "zoom": 1.03,
+        "ramp": 0.8
+      }
+    ],
+    "framing": {
+      "zoom": 1.12,
+      "x": -32,
+      "y": -75
+    }
+  },
+  "bigTiming": {
+    "lead": 0.12,
+    "min": 1.1
+  },
+  "captions": {
+    "y": 1390,
+    "weight": 800,
+    "spell": {
+      "Taff": "TAF"
+    },
+    "key": [
+      "marriage",
+      "business",
+      "people",
+      "decisions",
+      "wife",
+      "sleep",
+      "concentration",
+      "health",
+      "children",
+      "divorce",
+      "rebuilding",
+      "conversation"
+    ],
+    "hold": 0.32
+  },
+  "bigwords": [
+    {
+      "at": "a conversation",
+      "until": "end:wife +0.16",
+      "y": 1350,
+      "style": "ref",
+      "lines": [
+        [
+          "a conversation with",
+          "text",
+          48
+        ],
+        [
+          "Your own wife",
+          "text",
+          112
+        ]
+      ]
+    },
+    {
+      "at": "I know",
+      "until": "end:thats like",
+      "y": 1350,
+      "style": "ref",
+      "lines": [
+        [
+          "I know what",
+          "text",
+          54
+        ],
+        [
+          "that's like",
+          "text",
+          128
+        ]
+      ]
+    },
+    {
+      "at": "Today",
+      "until": "For some men -0.1",
+      "y": 1350,
+      "style": "ref",
+      "lines": [
+        [
+          "Marriage. Divorce.",
+          "text",
+          82
+        ],
+        [
+          "Life beyond.",
+          "accent",
+          118
+        ]
+      ]
+    },
+    {
+      "at": "Dont let",
+      "until": "end:life breakdown +0.1",
+      "y": 1310,
+      "style": "ref",
+      "lines": [
+        [
+          "Don't let marriage breakdown",
+          "text",
+          48
+        ],
+        [
+          "become a",
+          "text",
+          50
+        ],
+        [
+          "Life breakdown",
+          "accent",
+          112
+        ]
+      ]
+    },
+    {
+      "at": "lets have -0.12",
+      "until": "$end -0.1",
+      "y": 1340,
+      "style": "ref",
+      "lines": [
+        [
+          "Let's have a",
+          "text",
+          55
+        ],
+        [
+          "Conversation",
+          "accent",
+          124
+        ]
+      ]
+    }
+  ],
+  "gallery": [],
+  "overlays": [
+    {
+      "type": "cause-map",
+      "at": "marriage#2",
+      "until": "end:suffer +0.1",
+      "title": "Marriage",
+      "y": 145,
+      "items": [
+        {
+          "label": "Sleep",
+          "icon": "moon",
+          "at": "sleep"
+        },
+        {
+          "label": "Focus",
+          "icon": "focus",
+          "at": "concentration"
+        },
+        {
+          "label": "Health",
+          "icon": "pulse",
+          "at": "health"
+        },
+        {
+          "label": "Children",
+          "icon": "family",
+          "at": "children"
+        }
+      ]
+    },
+    {
+      "type": "relationships",
+      "at": "repairing -0.25",
+      "until": "end:look forward to +0.1",
+      "separateAt": "navigating",
+      "rebuildAt": "rebuilding#2"
+    }
+  ],
+  "graphics": [],
+  "end": {
+    "hold": 1.6,
+    "fade": 1.8,
+    "slow": true,
+    "logo": {
+      "width": 600,
+      "hold": 3.4
+    }
+  },
+  "audio": {
+    "voice": "voice",
+    "design": {
+      "enabled": false
+    },
+    "music": {
+      "asset": "music",
+      "trackAt": 48.9,
+      "alignTo": 0,
+      "startAt": 0,
+      "fadeIn": 0.6,
+      "levelRamp": 1.5,
+      "levels": [
+        [
+          0,
+          0.065,
+          0.11
+        ],
+        [
+          "And when",
+          0.06,
+          0.1
+        ],
+        [
+          "I know",
+          0.045,
+          0.085
+        ],
+        [
+          "Today",
+          0.075,
+          0.12
+        ],
+        [
+          "Dont let",
+          0.045,
+          0.08
+        ],
+        [
+          "Im Coach",
+          0.06,
+          0.1
+        ]
+      ]
+    },
+    "sfx": [
+      {
+        "asset": "softbass",
+        "at": "successful -0.08",
+        "v": 0.18
+      },
+      {
+        "asset": "softbass",
+        "at": "powerless -0.08",
+        "v": 0.14
+      },
+      {
+        "asset": "whoosh",
+        "at": "marriage#2 -0.1",
+        "v": 0.075
+      },
+      {
+        "asset": "softbass",
+        "at": "Today -0.06",
+        "v": 0.12
+      },
+      {
+        "asset": "whoosh",
+        "at": "repairing -0.2",
+        "v": 0.085
+      },
+      {
+        "asset": "whoosh",
+        "at": "navigating -0.1",
+        "v": 0.075
+      },
+      {
+        "asset": "whoosh",
+        "at": "rebuilding#2 -0.1",
+        "v": 0.075
+      },
+      {
+        "asset": "softbass",
+        "at": "life breakdown -0.06",
+        "v": 0.15
+      }
+    ]
+  },
+  "wallMode": "behind",
+  "walls": [
+    {
+      "at": "successful -0.12",
+      "until": "end:life +0.06",
+      "text": "Successful",
+      "y": 750,
+      "size": 190,
+      "color": "text",
+      "sharp": true,
+      "maxWidth": 810
+    },
+    {
+      "at": "powerless -0.12",
+      "until": "end:marriage +0.08",
+      "text": "Powerless",
+      "y": 750,
+      "size": 190,
+      "color": "accent",
+      "sharp": true,
+      "maxWidth": 810
+    },
+    {
+      "at": "rebuilding myself -0.12",
+      "until": "Today -0.18",
+      "text": "Rebuilding",
+      "y": 750,
+      "size": 190,
+      "color": "text",
+      "sharp": true,
+      "maxWidth": 810
+    }
+  ],
+  "transitions": []
+}

@@ -1,0 +1,8 @@
+{
+  "method": "built-in image_gen",
+  "prompt": "Create a single photorealistic plain brushed gold wedding band as an isolated PNG object for animation. One ring only, complete unbroken circular geometry, moderately thick plain gold band, viewed from slightly above at a three-quarter angle so its opening and inside are visible. Soft neutral daylight from upper left, realistic gentle metal reflections and very small wear marks, understated professional product photography. Entire ring centered with ample transparent padding. Genuine transparent alpha outside ring AND inside its opening. No floor, cloth, background, external shadow, jewellery box, gemstones, engravings, letters, glow or 3D-cartoon style. This one object will be duplicated and animated together/apart in code to explain marriage repair and separation. Save locally.",
+  "status": "rejected",
+  "reason": "Diffuse halo persisted after a background-extraction edit; no generated ring PNG is referenced in the reel.",
+  "firstOutput": "exec-c3b79dda-13bf-42c4-94ff-f447b5a1d20c.png",
+  "editOutput": "exec-7bc583fa-c7e5-458f-9d62-e72d21c8d7b9.png"
+}

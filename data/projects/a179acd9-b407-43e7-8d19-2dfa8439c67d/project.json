@@ -1,0 +1,95 @@
+{
+  "id": "a179acd9-b407-43e7-8d19-2dfa8439c67d",
+  "createdAt": "2026-12-09T13:15:09.893Z",
+  "updatedAt": "2026-12-09T13:15:10.049Z",
+  "options": {
+    "name": "Coach TAF \u2014 Reel 03: What divorced men know",
+    "prompt": "Talking-head edit of coach_new2 in the approved Reel 02 style: captions + big words (crisp, no glow), corner logo, clean voice, Snowfall music ducked, slow fade to black.",
+    "url": "https://example.com/",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "cgSgspJ2msm6clMCkdW9",
+    "speed": 1,
+    "stability": 0,
+    "music": true,
+    "permission": true,
+    "model": "eleven_v3",
+    "scale": 1
+  },
+  "status": "done",
+  "progress": 100,
+  "message": "Your video is ready to watch and download.",
+  "assets": [
+    {
+      "id": "edit",
+      "file": "3304c52c-06a0-4099-81e2-95c78331774f.mp4",
+      "name": "reel03-edit.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "c0c19256-35fe-4717-b3b2-c70cf6a40cd6.wav",
+      "name": "reel03-voice-master.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "795479c6-0e9b-4ba4-a6fd-9f1e9b3299da.mp3",
+      "name": "snowfall.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "whoosh",
+      "file": "6bd5578a-7ac3-4d77-b30f-510627e08f25.mp3",
+      "name": "soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "pop",
+      "file": "7f61e8ee-1348-4eb1-9168-ecbf3034ff7e.mp3",
+      "name": "ui-pop.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "boom",
+      "file": "5f1ca4a8-e68c-4685-9297-6714157d5129.mp3",
+      "name": "bass-boom-hit.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "crack",
+      "file": "436b9103-7f86-4893-bec7-629463f25a05.mp3",
+      "name": "crack.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "crumble",
+      "file": "49b5da03-5673-4aab-84ba-a253a0c690dd.mp3",
+      "name": "crumble.mp3",
+      "kind": "sound"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Hook",
+      "narration": "[softly] Coach TAF.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "events": [],
+  "sounds": [],
+  "composition": {
+    "entry": "clients/coachtaf/reel03/Root.tsx",
+    "id": "AgentVideo"
+  },
+  "output": "final.mp4"
+}

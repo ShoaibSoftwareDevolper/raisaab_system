@@ -1,0 +1,105 @@
+{
+  "cuts": [
+    {
+      "editAt": 9.133333333333333,
+      "rawOut": 9.166666666666666,
+      "rawIn": 9.733333333333333,
+      "lastWord": "business,",
+      "nextWord": "manage",
+      "postWordHandleMs": 197,
+      "preWordHandleMs": 157,
+      "leftEdgeRmsDb": -52.4,
+      "rightEdgeRmsDb": -68.4
+    },
+    {
+      "editAt": 14.033333333333333,
+      "rawOut": 14.633333333333333,
+      "rawIn": 15.333333333333334,
+      "lastWord": "decisions.",
+      "nextWord": "Yet",
+      "postWordHandleMs": 183,
+      "preWordHandleMs": 157,
+      "leftEdgeRmsDb": -44.2,
+      "rightEdgeRmsDb": -62.5
+    },
+    {
+      "editAt": 18.766666666666666,
+      "rawOut": 20.066666666666666,
+      "rawIn": 32.96666666666667,
+      "lastWord": "wife.",
+      "nextWord": "And",
+      "postWordHandleMs": 197,
+      "preWordHandleMs": 123,
+      "leftEdgeRmsDb": -61.7,
+      "rightEdgeRmsDb": -65.4
+    },
+    {
+      "editAt": 27.466666666666665,
+      "rawOut": 41.666666666666664,
+      "rawIn": 42.166666666666664,
+      "lastWord": "concentration,",
+      "nextWord": "your",
+      "postWordHandleMs": 197,
+      "preWordHandleMs": 143,
+      "leftEdgeRmsDb": -37.4,
+      "rightEdgeRmsDb": -63.2
+    },
+    {
+      "editAt": 45.63333333333333,
+      "rawOut": 60.333333333333336,
+      "rawIn": 61.03333333333333,
+      "lastWord": "myself.",
+      "nextWord": "Today,",
+      "postWordHandleMs": 183,
+      "preWordHandleMs": 157,
+      "leftEdgeRmsDb": -60.2,
+      "rightEdgeRmsDb": -63.4
+    },
+    {
+      "editAt": 54.733333333333334,
+      "rawOut": 70.13333333333334,
+      "rawIn": 70.93333333333334,
+      "lastWord": "marriage.",
+      "nextWord": "And",
+      "postWordHandleMs": 203,
+      "preWordHandleMs": 157,
+      "leftEdgeRmsDb": -68.1,
+      "rightEdgeRmsDb": -66.8
+    },
+    {
+      "editAt": 61.43333333333333,
+      "rawOut": 77.63333333333334,
+      "rawIn": 78.1,
+      "lastWord": "process.",
+      "nextWord": "And",
+      "postWordHandleMs": 183,
+      "preWordHandleMs": 170,
+      "leftEdgeRmsDb": -53.6,
+      "rightEdgeRmsDb": -68.2
+    },
+    {
+      "editAt": 66.56666666666666,
+      "rawOut": 83.23333333333333,
+      "rawIn": 84.0,
+      "lastWord": "to.",
+      "nextWord": "You've",
+      "postWordHandleMs": 203,
+      "preWordHandleMs": 150,
+      "leftEdgeRmsDb": -68.0,
+      "rightEdgeRmsDb": -68.1
+    },
+    {
+      "editAt": 72.83333333333333,
+      "rawOut": 90.26666666666667,
+      "rawIn": 90.7,
+      "lastWord": "breakdown.",
+      "nextWord": "I'm",
+      "postWordHandleMs": 197,
+      "preWordHandleMs": 170,
+      "leftEdgeRmsDb": -60.0,
+      "rightEdgeRmsDb": -66.8
+    }
+  ],
+  "sourceTransfer": "arib-std-b67",
+  "sourcePrimaries": "bt2020"
+}

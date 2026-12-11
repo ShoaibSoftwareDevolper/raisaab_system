@@ -1,0 +1,541 @@
+{
+ "fps": 30,
+ "brand": {
+  "font": {
+   "family": "Plus Jakarta Sans",
+   "files": [
+    [
+     "PlusJakartaSans.ttf",
+     "200 800"
+    ]
+   ]
+  },
+  "accent": "#E4B430",
+  "text": "#FFFFFF",
+  "uiFont": "Plus Jakarta Sans",
+  "extraFonts": [
+   {
+    "family": "Inter",
+    "file": "Inter.ttf",
+    "weight": "100 900"
+   }
+  ],
+  "bigFont": "Inter",
+  "bigWeight": 800
+ },
+ "camera": {
+  "shots": [
+   1.0,
+   1.12,
+   1.03,
+   1.15,
+   1.05,
+   1.12,
+   1.0,
+   1.14,
+   1.06,
+   1.02,
+   1.15,
+   1.05,
+   1.1,
+   1.02,
+   1.14,
+   1.06,
+   1.1,
+   1.18
+  ],
+  "strength": 0.55,
+  "push": 1.05,
+  "blurEvery": 3,
+  "cutBlur": false
+ },
+ "cornerLogo": {
+  "width": 250,
+  "right": 40,
+  "top": 56,
+  "viewBox": [
+   423,
+   246
+  ],
+  "lines": [
+   {
+    "d": "M155.5 81.5 H13.5 V197.5 H81.5 M339.5 197.5 H406.5 V81.5 H264.5",
+    "color": "#FFFFFF",
+    "width": 3
+   }
+  ],
+  "images": [
+   {
+    "src": "assets/clients/coachtaf/logo-animation/01-phoenix-gold.svg",
+    "x": 152,
+    "y": 15,
+    "w": 117,
+    "h": 88.6
+   },
+   {
+    "src": "assets/clients/coachtaf/logo-animation/04-wordmark-COACH-TAF-full.svg",
+    "x": 34,
+    "y": 118.5,
+    "w": 353,
+    "h": 42.1,
+    "white": true,
+    "clipW": 237.5
+   },
+   {
+    "src": "assets/clients/coachtaf/logo-animation/03-word-TAF-gold.svg",
+    "x": 275.7,
+    "y": 118.5,
+    "w": 111.3,
+    "h": 42.1
+   }
+  ],
+  "texts": [
+   {
+    "x": 102,
+    "y": 207,
+    "len": 221,
+    "size": 23.4,
+    "font": "Inter",
+    "weight": 500,
+    "parts": [
+     [
+      "IT\u2019S ",
+      "#FFFFFF"
+     ],
+     [
+      "YOUR",
+      "#E4B532"
+     ],
+     [
+      " TIME",
+      "#FFFFFF"
+     ]
+    ]
+   }
+  ],
+  "shadow": true
+ },
+ "textShadow": "crisp",
+ "shade": false,
+ "bigTiming": {
+  "lead": 0.2,
+  "min": 1.3
+ },
+ "captions": {
+  "y": 1215,
+  "spell": {
+   "Ask": "asked"
+  },
+  "key": [
+   "marriage",
+   "business",
+   "rewarded",
+   "problems",
+   "decisions",
+   "results",
+   "wife",
+   "fix",
+   "solution",
+   "frustrated",
+   "help",
+   "understand",
+   "husband",
+   "listen",
+   "strengths",
+   "valuable",
+   "skills"
+  ]
+ },
+ "bigwords": [
+  {
+   "at": "marriage",
+   "until": "that made -0.05",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "the same skills",
+    "in his"
+   ],
+   "lines": [
+    [
+     "Marriage",
+     "accent",
+     170
+    ]
+   ]
+  },
+  {
+   "at": "business",
+   "until": "think -0.05",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "successful",
+    "in"
+   ],
+   "lines": [
+    [
+     "Business",
+     "accent",
+     180
+    ]
+   ],
+   "circle": true
+  },
+  {
+   "at": "instinctively",
+   "until": "you try -0.05",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "what do you",
+    "do?"
+   ],
+   "lines": [
+    [
+     "Instinctively",
+     "accent",
+     150
+    ]
+   ]
+  },
+  {
+   "at": "frustrated",
+   "until": "youre thinking -0.05",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "you get",
+    ""
+   ],
+   "lines": [
+    [
+     "Frustrated",
+     "accent",
+     140
+    ]
+   ],
+   "circle": true
+  },
+  {
+   "at": "understand",
+   "until": "what its -0.0",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "ask you to",
+    ""
+   ],
+   "lines": [
+    [
+     "Understand",
+     "accent",
+     160
+    ]
+   ]
+  },
+  {
+   "at": "every husband",
+   "until": "to ask +0.3",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "encourage",
+    "to ask"
+   ],
+   "lines": [
+    [
+     "Every husband",
+     "accent",
+     140
+    ]
+   ]
+  },
+  {
+   "at": "strengths",
+   "until": "but knowing -0.35",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "your biggest",
+    ""
+   ],
+   "lines": [
+    [
+     "Strengths",
+     "accent",
+     170
+    ]
+   ]
+  },
+  {
+   "at": "valuable",
+   "until": "skills#2 +0.5",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "the most",
+    ""
+   ],
+   "lines": [
+    [
+     "Valuable",
+     "accent",
+     180
+    ]
+   ],
+   "circle": true
+  },
+  {
+   "at": "into your marriage",
+   "until": "$end",
+   "y": 1050,
+   "style": "kinetic",
+   "lead": [
+    "you bring into your",
+    ""
+   ],
+   "lines": [
+    [
+     "Marriage",
+     "accent",
+     170
+    ]
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "compare",
+   "at": "do you want",
+   "until": "because solving -0.15",
+   "y": 1230,
+   "plain": true,
+   "cards": [
+    {
+     "small": "Help you find",
+     "big": "A solution?",
+     "at": "help you find",
+     "tone": "dim",
+     "icon": "wrench"
+    },
+    {
+     "small": "Or do you want me to",
+     "big": "Listen?",
+     "at": "listen",
+     "tone": "gold",
+     "icon": "listen"
+    }
+   ]
+  }
+ ],
+ "gallery": [
+  {
+   "at": "at work -0.35",
+   "until": "results +0.8",
+   "cards": [
+    {
+     "pill": "Solving problems",
+     "at": "solving",
+     "x": 70,
+     "y": 100,
+     "src": "",
+     "slot": "tl"
+    },
+    {
+     "pill": "Making decisions",
+     "at": "making",
+     "x": 150,
+     "y": 215,
+     "src": "",
+     "slot": "tl"
+    },
+    {
+     "pill": "Getting results",
+     "at": "getting",
+     "x": 230,
+     "y": 330,
+     "src": "",
+     "slot": "tl"
+    },
+    {
+     "src": "assets/clients/coachtaf/images/reel04/cut/rings-planner.png",
+     "at": "rewarded",
+     "slot": "br",
+     "object": true
+    }
+   ]
+  },
+  {
+   "at": "you try -0.35",
+   "until": "you get -0.25",
+   "cards": [
+    {
+     "src": "assets/clients/coachtaf/images/reel04/cut/couple-fixing.png",
+     "at": "you try",
+     "slot": "tl",
+     "object": true
+    },
+    {
+     "src": "assets/clients/coachtaf/images/reel04/cut/tools-fix.png",
+     "at": "fix it",
+     "slot": "br",
+     "object": true,
+     "label": "Fix it"
+    }
+   ]
+  },
+  {
+   "at": "you get -0.2",
+   "until": "me +0.45",
+   "cards": [
+    {
+     "src": "assets/clients/coachtaf/images/reel04/cut/husband-frustrated.png",
+     "at": "frustrated",
+     "slot": "tl",
+     "object": true
+    }
+   ]
+  },
+  {
+   "at": "and instead -0.3",
+   "until": "her +0.6",
+   "cards": [
+    {
+     "src": "assets/clients/coachtaf/images/reel04/cut/couple-listening.png",
+     "at": "instead",
+     "slot": "tr",
+     "object": true
+    }
+   ]
+  },
+  {
+   "at": "but knowing -0.3",
+   "until": "skills#2 +0.5",
+   "cards": [
+    {
+     "src": "assets/clients/coachtaf/images/reel04/cut/pocket-watch.png",
+     "at": "knowing when",
+     "slot": "tl",
+     "object": true,
+     "label": "Knowing when"
+    }
+   ]
+  }
+ ],
+ "bw": [
+  {
+   "at": "you get -0.1",
+   "until": "but what -0.3"
+  }
+ ],
+ "end": {
+  "hold": 1.6,
+  "fade": 2.0,
+  "slow": true,
+  "logo": {
+   "width": 600,
+   "hold": 3.4
+  }
+ },
+ "audio": {
+  "voice": "voice",
+  "music": {
+   "asset": "music",
+   "trackAt": 0,
+   "alignTo": 0,
+   "startAt": 0,
+   "fadeIn": 0.02,
+   "levels": [
+    [
+     0,
+     0.1,
+     0.17
+    ],
+    [
+     "you get -0.2",
+     0.08,
+     0.13
+    ],
+    [
+     "but what -0.2",
+     0.1,
+     0.17
+    ],
+    [
+     "because solving -0.3",
+     0.12,
+     0.2
+    ]
+   ]
+  },
+  "auto": {
+   "cutWhoosh": {
+    "asset": "whoosh",
+    "every": 3,
+    "v": 0.12
+   },
+   "bigwordPop": {
+    "asset": "pop",
+    "v": 0.2
+   }
+  },
+  "sfx": [
+   {
+    "asset": "whoosh",
+    "at": "at work -0.35",
+    "v": 0.14
+   },
+   {
+    "asset": "pop",
+    "at": "solving",
+    "v": 0.14
+   },
+   {
+    "asset": "pop",
+    "at": "making",
+    "v": 0.14
+   },
+   {
+    "asset": "pop",
+    "at": "getting",
+    "v": 0.16
+   },
+   {
+    "asset": "whoosh",
+    "at": "you try -0.35",
+    "v": 0.12
+   },
+   {
+    "asset": "boom",
+    "at": "frustrated",
+    "v": 0.16
+   },
+   {
+    "asset": "whoosh",
+    "at": "and instead -0.3",
+    "v": 0.12
+   },
+   {
+    "asset": "pop",
+    "at": "help you find",
+    "v": 0.15
+   },
+   {
+    "asset": "pop",
+    "at": "listen",
+    "v": 0.17
+   },
+   {
+    "asset": "whoosh",
+    "at": "but knowing -0.3",
+    "v": 0.12
+   },
+   {
+    "asset": "boom",
+    "at": "valuable",
+    "v": 0.16
+   }
+  ]
+ }
+}

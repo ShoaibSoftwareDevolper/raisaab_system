@@ -1,0 +1,47 @@
+{
+  "name": "frameflow-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3400",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3400",
+    "worker": "tsx worker/index.ts",
+    "studio": "node scripts/start.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "test:e2e": "tsx scripts/smoke.ts",
+    "video:render": "tsx scripts/video.ts",
+    "video:sound": "tsx scripts/sound.ts",
+    "video:assist": "tsx scripts/assist.ts",
+    "video:music": "tsx scripts/music.ts",
+    "video:record": "node scripts/record-site.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.484",
+    "@remotion/noise": "4.0.484",
+    "@remotion/paths": "4.0.484",
+    "@remotion/renderer": "4.0.484",
+    "@remotion/shapes": "4.0.484",
+    "gsap": "3.15.1",
+    "ipaddr.js": "^2.2.0",
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.0",
+    "openai": "^6.0.0",
+    "playwright": "^1.56.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.484",
+    "sharp": "^0.34.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
