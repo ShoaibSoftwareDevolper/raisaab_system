@@ -21,3 +21,10 @@ tools/videoctl clean
 Run one media-heavy job at a time. The chunked renderer uses one worker, masters sound, checks QA and preserves the previous delivery if checks fail. Keep the optional browser suite off on this laptop. Deliver final video, clean edit and clean voice in the client's `deliverables/<reel>/` folder; record user approval and verified file hashes.
 
 Legacy short-form composition rendering and paid voice/SFX tools remain available for explicitly authorized work; they are not the default talking-head workflow. Provider credentials stay server-side and must never enter public files.
+
+## Current deliveries
+
+- [Coach TAF Reel 05](http://127.0.0.1:3400/?video=f6d94c1f-efb0-431c-969e-cdadb8b48d55): latest corner-logo removal; ending logo retained. Exactly three files in `public/assets/clients/coachtaf/deliverables/reel05/`.
+- [SA Embroidery bobbin-case reel](http://127.0.0.1:3400/?video=6215d134-3849-4b8c-9398-ba8c6fde7db0): user-approved, English Sarah voice and supplied B-roll. See `clients/saembroidery/CONTEXT.md`.
+
+Run the local app after following SETUP.md to use these preview links.

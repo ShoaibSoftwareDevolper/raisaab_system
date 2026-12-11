@@ -19,7 +19,7 @@ export type ReelSpec={
  brand:{font:{family:string;files:[file:string,weight:number|string][]};uiFont?:string;
   /** font for big words only (falls back to font.family) */ bigFont?:string;bigWeight?:number;accent:string;text:string;extraFonts?:{family:string;file:string;weight:number|string}[]};
  /** small static brand mark in a corner (e.g. Reel 01's framed lockup); drawn in its own viewBox; hidden after speech ends */
- cornerLogo?:{width:number;right:number;top:number;viewBox:[number,number];lines?:{d:string;color:string;width:number}[];
+ cornerLogo?:{/** Hide only the corner mark; keep artwork available to EndLogo. */ show?:boolean;width:number;right:number;top:number;viewBox:[number,number];lines?:{d:string;color:string;width:number}[];
   images:{src:string;x:number;y:number;w:number;h:number;white?:boolean;clipW?:number}[];shadow?:boolean;texts?:{x:number;y:number;len:number;size:number;font:string;weight:number;parts:[text:string,color:string][]}[]};
  /** punch-in per EDL segment (1 = no zoom); strength scales them; push = slow zoom over the whole edit */
  camera?:{framing?:{zoom:number;x?:number;y?:number};moves?:import('../director/types').CameraMove[];shots?:number[];strength?:number;push?:number;blurEvery?:number;cutBlur?:boolean};

@@ -106,3 +106,8 @@ Current revised media: `videos/reel05-edit-v3.mp4`, `videos/reel05-person-v3.web
 ## Reel 05 v4
 
 Reuses the exact v3 cut/grade/person matte/voice, with shared centred crop and controlled camera zooms. Keyword positioning/masking corrected without new generation. Music switches to existing user-provided `audio/echo-sax-end.mp3` (330.79 s; start 48.9 s), previously used in Reel 04. Instagram-domain searches did not yield indexed coaching examples; indirect Reels usage evidence and exact URLs are saved in `../reel05/review-v4/revision-notes.json`. Current v4 delivery is technically verified and ready for review.
+
+
+## Reel 05 corner-logo-only revision
+
+User approved v5 otherwise and asked to remove only its small upper-right mark. No new assets or audio are needed. Retain the shared logo art for the large ending reveal; add the opt-in `cornerLogo.show=false` flag. V5 baseline and unchanged clean/voice SHA-256 records are saved in `../reel05/review-v6/`. Logo-only render is complete. Actual final frames confirm no corner mark and retained ending logo; exact v5 AAC stream reused. Clean/voice hashes unchanged and only final delivery MP4 replaced. See `../reel05/review-v6/` for evidence.

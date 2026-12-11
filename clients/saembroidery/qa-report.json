@@ -1,0 +1,81 @@
+{
+  "id": "6215d134-3849-4b8c-9398-ba8c6fde7db0",
+  "url": "http://127.0.0.1:3400/?video=6215d134-3849-4b8c-9398-ba8c6fde7db0",
+  "mins": 4.6,
+  "frames": 989,
+  "lufs": -13.9,
+  "tp": -3.4,
+  "qa_pass": true,
+  "issues": [
+    {
+      "type": "freeze",
+      "s": 5.33333,
+      "severity": "review"
+    },
+    {
+      "type": "freeze",
+      "s": 18.2333,
+      "severity": "review"
+    },
+    {
+      "type": "freeze",
+      "s": 21.7,
+      "severity": "review"
+    },
+    {
+      "type": "freeze",
+      "s": 27.1333,
+      "severity": "review"
+    }
+  ],
+  "pruned": [],
+  "delivered": "public/assets/clients/saembroidery/deliverables/bobbin-guide/SA-Embroidery-Bobbin-Guide-final.mp4",
+  "inspection": {
+    "project": "6215d134-3849-4b8c-9398-ba8c6fde7db0",
+    "frames": 989,
+    "sampleTimes": [
+      1,
+      3,
+      6,
+      10,
+      13.8,
+      16,
+      20,
+      25,
+      29,
+      32
+    ],
+    "delivery": "public/assets/clients/saembroidery/deliverables/bobbin-guide/SA-Embroidery-Bobbin-Guide-final.mp4",
+    "bytes": 17974581,
+    "sha256": "7a861e1a20071ca84b8c4d2c816dbc1a5ef4c10568586584609afe7601fd0393",
+    "metadata": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "r_frame_rate": "30/1",
+          "nb_frames": "989",
+          "side_data_list": [
+            {}
+          ]
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "nb_frames": "1547"
+        }
+      ],
+      "format": {
+        "duration": "32.966667"
+      }
+    }
+  },
+  "review": "Ten actual exported frames inspected. All four supplied B-roll clips used; headings, SVG power/removal/threading illustrations, clean product end card and URL are readable. Freeze review flags occur at intentionally settled SVG/end-card holds, not stalled B-roll. No full realtime playback or subjective audio audition claimed. Model-specific instructions remain in wording; generated product is illustrative.",
+  "userApproved": true,
+  "approvedOn": "2026-12-11",
+  "approvalText": "sa wali sahi"
+}

@@ -1,0 +1,84 @@
+{
+  "client": "coachtaf",
+  "reel": "reel05",
+  "revision": "latest-v6",
+  "status": "ready-for-review",
+  "projectId": "f6d94c1f-efb0-431c-969e-cdadb8b48d55",
+  "previewUrl": "http://127.0.0.1:3400/?video=f6d94c1f-efb0-431c-969e-cdadb8b48d55",
+  "qaPass": true,
+  "lufs": -14.0,
+  "truePeakDb": -1.3,
+  "files": [
+    {
+      "name": "Coach-TAF-Reel05-clean.mp4",
+      "bytes": 88947106,
+      "sha256": "29b4785b3fe27dd1bed7f995fc69a44ce52bbd3f1545d557c28cf84afd38ed1b",
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "r_frame_rate": "30/1",
+          "nb_frames": "2316"
+        }
+      ],
+      "format": {
+        "duration": "77.200000"
+      }
+    },
+    {
+      "name": "Coach-TAF-Reel05-final.mp4",
+      "bytes": 142804594,
+      "sha256": "0033fd364306838fc42d03442ea33bbc0fb2ed262d80c4b98d99aafaeb089a0b",
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 1080,
+          "height": 1920,
+          "color_range": "pc",
+          "color_space": "bt470bg",
+          "r_frame_rate": "30/1",
+          "nb_frames": "2466",
+          "side_data_list": [
+            {}
+          ]
+        },
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "nb_frames": "3855"
+        }
+      ],
+      "format": {
+        "duration": "82.300000"
+      }
+    },
+    {
+      "name": "Coach-TAF-Reel05-voice-clean.wav",
+      "bytes": 7411278,
+      "sha256": "06fc42545736c3f718779a8ed8ebcba4229d55d6b326cf1ade536fb84124f8c2",
+      "programs": [],
+      "streams": [
+        {
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "77.200000"
+      }
+    }
+  ],
+  "cleanNote": "Static equivalent of base crop 1.22, x24, y-190; no animated zoom, overlays or audio.",
+  "deliveryFolder": "public/assets/clients/coachtaf/deliverables/reel05",
+  "userApproved": false,
+  "removedDeliveryExtras": "v2/v3/v4 directories, old delivery.json and README.txt removed per explicit user request. History remains in working notes and prior Git commit.",
+  "baselineApproval": "User approved v5 except for the requested small corner-logo removal; v6 implements only that change.",
+  "onlyChange": "Hide small upper-right logo; retain large ending logo."
+}

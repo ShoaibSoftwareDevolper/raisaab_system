@@ -1,0 +1,36 @@
+{
+  "logo": {
+    "file": "logos/logo.webp",
+    "source": "https://saembroidery.com/images/responsive/3c33e1d17802bc2f-384.webp"
+  },
+  "reference": {
+    "file": "images/article-reference.png",
+    "source": "https://res.cloudinary.com/ziz0zvcf/image/upload/c_limit,w_1920/q_auto/f_auto/v1794930883/Products/sa-embroidery-blogs-20261117/how-to-replace-bobbin-case-juki.png"
+  },
+  "cutout": {
+    "file": "images/bobbin-case-cutout-v1.png",
+    "method": "Built-in imagegen edit of the inspected article reference. Isolate lower-left case, preserve geometry, transparent background. Generated illustration, not verified Juki SKU.",
+    "usage": "End card only; not compared to another case or used for installation geometry."
+  },
+  "broll": {
+    "source": "Four clips supplied by user after the VIDEO-PROMPTS.md generation brief.",
+    "inspection": "research/clips-contact.jpg; three sampled frames each; muted in final."
+  },
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice": "Sarah",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
+    "model": "eleven_v3",
+    "authorized": "User explicitly requested ElevenLabs and selected English Sarah.",
+    "path": "audio/bobbin-guide-sarah.mp3",
+    "duration": 31.634286
+  },
+  "music": {
+    "file": "audio/precision-groove.wav",
+    "source": "Original local composition, create-music.py; no external samples."
+  },
+  "sfx": {
+    "file": "public/assets/audio/soft-whoosh.mp3",
+    "source": "Existing shared workspace sound effect, four restrained cues."
+  }
+}

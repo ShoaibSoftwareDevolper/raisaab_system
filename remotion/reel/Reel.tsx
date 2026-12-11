@@ -252,7 +252,7 @@ export function makeReel(input:ReelSpec,edl:Edl){
 
  // ---- corner brand mark (static vector lockup)
  const CL=spec.cornerLogo;
- function CornerLogo({t}:{t:number}){if(!CL)return null;const o=interpolate(t,[SPEECH_END,SPEECH_END+.35],[1,0],clamp)*(1-(galAt(t)?.k??0))*(1-Math.max(0,...WALLS.map(w=>Math.min(interpolate(t,[w.a-.3,w.a],[0,1],clamp),interpolate(t,[w.b,w.b+.3],[1,0],clamp)))));   // hidden while the speaker is pushed back (light backdrop)
+ function CornerLogo({t}:{t:number}){if(!CL||CL.show===false)return null;const o=interpolate(t,[SPEECH_END,SPEECH_END+.35],[1,0],clamp)*(1-(galAt(t)?.k??0))*(1-Math.max(0,...WALLS.map(w=>Math.min(interpolate(t,[w.a-.3,w.a],[0,1],clamp),interpolate(t,[w.b,w.b+.3],[1,0],clamp)))));   // hidden while the speaker is pushed back (light backdrop)
   return <div style={{position:'absolute',right:CL.right,top:CL.top,opacity:o,filter:CL.shadow?'drop-shadow(0 2px 6px rgba(0,0,0,.55))':undefined}}><LogoArt width={CL.width} id="c"/></div>;}
  // end logo: same artwork, centred on black, blur-to-focus in, gentle fade out on the last frames
  // end logo: Reel 01 brand reveal (logo-animation/BRIEF.txt): phoenix rises 0–2.2 s, COACH from .7 s, TAF from 1.0 s (cubic-bezier .22,1,.36,1),

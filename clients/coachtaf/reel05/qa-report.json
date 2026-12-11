@@ -1,15 +1,16 @@
 {
-  "id": "5d72099c-d8f1-4d26-8a34-21de4fda780b",
-  "revision": "v4",
-  "url": "http://127.0.0.1:3400/?video=5d72099c-d8f1-4d26-8a34-21de4fda780b",
-  "duration": 82.2,
+  "id": "f6d94c1f-efb0-431c-969e-cdadb8b48d55",
+  "url": "http://127.0.0.1:3400/?video=f6d94c1f-efb0-431c-969e-cdadb8b48d55",
+  "reusedAudioFrom": "data/projects/9f32fd61-c23c-4378-8cd6-674d8a6af2cd/final.mp4",
+  "audioBitIdentical": true,
+  "onlyReelChange": "cornerLogo.show=false",
+  "sourceFingerprint": "c18457cda2a5b043ac0e951c584a1a2c84923b964d14e5ca5000d8f2dca58694",
+  "file": "data/projects/f6d94c1f-efb0-431c-969e-cdadb8b48d55/final.mp4",
+  "dur": 82.3,
   "frames": 2466,
-  "width": 1080,
-  "height": 1920,
-  "fps": 30,
   "lufs": -14.0,
-  "truePeakDb": -1.3,
-  "qaPass": true,
+  "tp": -1.3,
+  "lra": 3.7,
   "issues": [
     {
       "type": "fade_out",
@@ -23,100 +24,32 @@
       "severity": "review"
     }
   ],
+  "pass": true,
   "actualFinalFramesInspected": [
-    1.2,
-    1.8,
-    5.8,
     12,
-    17.8,
-    18.4,
     31.7,
-    43.9,
-    53,
-    64,
-    70.4,
     80.4
   ],
-  "review": "Inspected the contact sheet extracted from the actual final MP4 at 1.2, 1.8, 5.8, 12, 17.8, 18.4, 31.7, 43.9, 53, 64, 70.4 and 80.4 seconds. Coach is centrally framed at sampled positions. SUCCESSFUL, POWERLESS and REBUILDING are readable, within frame edges, with lower central letter portions occluded by aligned hair. Captions sit below the face. YOUR OWN WIFE at 17.8 s is followed by 'and' at 18.4 s without a duplicate wife caption in these samples. Consequence branches, marriage circles and rebuilding steps remain visible. The 80.4 s sample shows the intended Coach TAF logo on black. Technical review flags (dark tail 78.4667\u201382.1667 s; freeze starting 79.5667 s) correspond to the planned ending/logo hold. QA passed, 2466 picture frames, -14.0 LUFS and -1.3 dBTP. Local preview returned HTTP 200; final-media range returned HTTP 206 with 1024 bytes. Full realtime playback and subjective listening were not performed; sampled stills do not verify every moving mask edge. Clean video and voice retain the unchanged v3 graded speech cut and original framing. Ready for user review; no user approval assumed.\n",
-  "checks": {
-    "javascriptTests": 15,
-    "typecheck": "pass",
-    "styleCheck": "pass",
-    "pythonTests": "10 passed in v3; Python media pipeline unchanged in v4"
-  },
-  "deliverables": [
+  "review": "Inspected actual final-export frames at 12, 31.7 and 80.4 seconds. The small upper-right corner logo is absent during the two speech/graphics samples. The large centred Coach TAF ending logo remains present at 80.4 s. Source comparison verifies that cornerLogo.show=false is the only reel configuration change from the saved v5 baseline; the shared renderer changes only CornerLogo's visibility guard. Existing framing, captions, diagrams, cut/grade and outro remain unchanged. The final AAC stream hash matches v5 bit-for-bit. Technical QA passed: 2466 frames, 1080x1920/30 fps, -14.0 LUFS / -1.3 dBTP. Dark-tail (78.4667\u201382.1667 s) and freeze (79.5667 s) review flags correspond to the retained logo ending. Preview returned HTTP 200; final-media range returned HTTP 206 with 1024 bytes. Clean muted video and clean voice remain byte-identical to v5. No full realtime playback or subjective audio audition claimed. User approved v5 except for this requested corner-logo removal; no separate v6 approval assumed.\n",
+  "cleanAndVoiceUnchanged": [
     {
-      "file": "public/assets/clients/coachtaf/deliverables/reel05/v4/Coach-TAF-Reel05-final.mp4",
-      "bytes": 136642851,
-      "sha256": "9a734d802d971cbc735c35f4be405743a7017587a673f638493ffdd9360cce7f",
-      "programs": [],
-      "streams": [
-        {
-          "codec_type": "video",
-          "width": 1080,
-          "height": 1920,
-          "color_range": "pc",
-          "color_space": "bt470bg",
-          "r_frame_rate": "30/1",
-          "nb_frames": "2466",
-          "side_data_list": [
-            {}
-          ]
-        },
-        {
-          "codec_type": "audio",
-          "r_frame_rate": "0/0",
-          "nb_frames": "3855"
-        }
-      ],
-      "format": {
-        "duration": "82.300000"
-      }
+      "name": "Coach-TAF-Reel05-clean.mp4",
+      "bytes": 88947106,
+      "sha256": "29b4785b3fe27dd1bed7f995fc69a44ce52bbd3f1545d557c28cf84afd38ed1b"
     },
     {
-      "file": "public/assets/clients/coachtaf/deliverables/reel05/v4/Coach-TAF-Reel05-clean.mp4",
-      "bytes": 80021825,
-      "sha256": "6a20b9183f11bca07fb756a561a16a11d912de675fa7bf4293aa99a4c332588c",
-      "programs": [],
-      "streams": [
-        {
-          "codec_type": "video",
-          "width": 1080,
-          "height": 1920,
-          "color_range": "tv",
-          "color_space": "bt709",
-          "color_transfer": "bt709",
-          "color_primaries": "bt709",
-          "r_frame_rate": "30/1",
-          "nb_frames": "2316"
-        },
-        {
-          "codec_type": "audio",
-          "r_frame_rate": "0/0",
-          "nb_frames": "3620"
-        }
-      ],
-      "format": {
-        "duration": "77.200000"
-      }
-    },
-    {
-      "file": "public/assets/clients/coachtaf/deliverables/reel05/v4/Coach-TAF-Reel05-voice-clean.wav",
+      "name": "Coach-TAF-Reel05-voice-clean.wav",
       "bytes": 7411278,
-      "sha256": "06fc42545736c3f718779a8ed8ebcba4229d55d6b326cf1ade536fb84124f8c2",
-      "programs": [],
-      "streams": [
-        {
-          "codec_type": "audio",
-          "r_frame_rate": "0/0"
-        }
-      ],
-      "format": {
-        "duration": "77.200000"
-      }
+      "sha256": "06fc42545736c3f718779a8ed8ebcba4229d55d6b326cf1ade536fb84124f8c2"
     }
   ],
-  "cleanNote": "Clean/voice masters unchanged from v3: same original framing and graded speech cut; no camera effects, graphics or music.",
-  "limitations": "Final exported frames and technical QA inspected; no full realtime playback or subjective audio audition claimed. Direct Instagram coaching-reel searches returned no matching indexed results; indirect music-use sources saved in revision-notes.json.",
-  "userApproved": false
+  "cleanAudio": false,
+  "userApproved": false,
+  "baselineApprovedExceptCornerLogo": true,
+  "checks": {
+    "typecheck": "passed",
+    "styleCheck": "passed",
+    "exactSpecDifference": "cornerLogo.show=false",
+    "audioStreamHash": "identical to v5"
+  }
 }

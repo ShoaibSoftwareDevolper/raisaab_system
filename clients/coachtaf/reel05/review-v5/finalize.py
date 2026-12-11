@@ -1,0 +1,22 @@
+from pathlib import Path
+import json,shutil,hashlib,re
+r=Path('clients/coachtaf/reel05');review=r/'review-v5';res=json.loads((review/'render-result.json').read_text());inspection=json.loads((review/'delivery-inspection.json').read_text());assert res['pass'] and res['id']==inspection['project'];assert (review/'final-review-verified.txt').exists()
+root=Path('public/assets/clients/coachtaf/deliverables/reel05');stage=review/'delivery-stage';expected={f['name'] for f in inspection['files']};assert len(expected)==3
+for f in inspection['files']:
+ p=stage/f['name']
+ with p.open('rb') as h:assert hashlib.file_digest(h,'sha256').hexdigest()==f['sha256']
+ shutil.copyfile(p,root/p.name)
+# User explicitly requested only the three media files in this reel's delivery folder.
+for p in list(root.iterdir()):
+ if p.name not in expected:
+  if p.is_dir():shutil.rmtree(p)
+  else:p.unlink()
+assert {p.name for p in root.iterdir()}==expected
+manifest={'client':'coachtaf','reel':'reel05','revision':'latest-v5','status':'ready-for-review','projectId':res['id'],'previewUrl':res['url'],'qaPass':True,'lufs':res['lufs'],'truePeakDb':res['tp'],'files':inspection['files'],'cleanNote':inspection['cleanFraming'],'deliveryFolder':str(root),'userApproved':False,'removedDeliveryExtras':'v2/v3/v4 directories, old delivery.json and README.txt removed per explicit user request. History remains in working notes and prior Git commit.'}
+(r/'delivery.json').write_text(json.dumps(manifest,indent=2)+'\n');(r/'qa-report.json').write_text(json.dumps({**res,'actualFinalFramesInspected':inspection['sampleTimes'],'review':(review/'final-review-verified.txt').read_text(),'clean':inspection['cleanFraming'],'cleanAudio':False,'userApproved':False},indent=2)+'\n')
+(r/'README.md').write_text('# Reel 05 — latest revision ready for review\n\n[Preview/download]('+res['url']+').\n\nCoach is reframed with base zoom1.22, x24, y−190 and the retained ten controlled zooms. Large words are sharp, centred above the head at y245; person masking is disabled. Explanatory diagrams have a compact layout above the head. Hable colour treatment, speech cuts and the v4 mastered soundtrack remain unchanged.\n\nThe delivery folder `public/assets/clients/coachtaf/deliverables/reel05/` contains exactly three files: final edited MP4, clean muted MP4, and clean voice WAV. The clean video keeps the graded speech cut with a static equivalent of the new centre crop, no text/graphics/music/voice; no animated zoom. User explicitly requested removal of version subfolders and other delivery extras. Manifests now live here in `delivery.json` and `qa-report.json`.\n\nFinal picture82.2s/2466frames; clean77.2s/2316frames. QA passed: −14LUFS/−1.3dBTP. Ten output frames inspected; no full realtime viewing/listening claim. This revision awaits user approval. Evidence in `review-v5/`; do not blindly rerun historical revision scripts.\n')
+p=Path('clients/coachtaf/CONTEXT.md');s=p.read_text().replace('Perform delivery cleanup after the new output passes checks.','Status: completed and technically verified. Latest preview: '+res['url']+'. Delivery cleanup is complete: exactly three media files; version folders and extra manifests removed from delivery. Manifest/QA now in `reel05/`. Ten actual output frames inspected; no full realtime playback/listening claim. User approval pending.');s=s.replace('GitHub initial upload continues independently; sync this revision afterward.','GitHub initial upload continues independently; sync this revision afterward. Earlier delivery descriptions below are historical and do not describe the current three-file folder.');p.write_text(s)
+p=Path('clients/coachtaf/README.md');s=p.read_text();s=re.sub(r'Reel 5 v4, The Coach, ready for review: http://127\.0\.0\.1:3400/\?video=[a-f0-9-]+','Reel 5 latest, The Coach, ready for review: '+res['url'],s);p.write_text(s)
+p=Path('SETUP.md');s=p.read_text().replace('Current Coach TAF Reel 05 v4:','Current Coach TAF Reel 05:').replace('5d72099c-d8f1-4d26-8a34-21de4fda780b',res['id']).replace('v2/v3/v4 remain preserved.','The current delivery folder contains only those three media files; older versions remain in Git history and working notes.');p.write_text(s)
+notes=json.loads((review/'revision-notes.json').read_text());notes.update(status='ready-for-review',project=res['id'],url=res['url']);(review/'revision-notes.json').write_text(json.dumps(notes,indent=2)+'\n');shutil.rmtree(stage)
+print(json.dumps({'url':res['url'],'files':sorted(expected),'qaPass':True}))

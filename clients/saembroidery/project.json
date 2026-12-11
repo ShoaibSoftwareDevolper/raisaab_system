@@ -1,0 +1,142 @@
+{
+  "name": "SA Embroidery | Juki bobbin case guide",
+  "brief": "Original 33-second model-aware bobbin-case overview. English Sarah narration already generated; four supplied illustrative B-roll clips, original SVG motion and restrained audio. Never regenerate narration for this existing composition.",
+  "website": "https://saembroidery.com/blogs/how-to-replace-bobbin-case-juki",
+  "format": "portrait",
+  "quality": "high",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_v3",
+  "speed": 1.02,
+  "stability": 0.5,
+  "music": true,
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "intro",
+      "title": "Model and power check",
+      "narration": "Changing a Juki bobbin case? Start with the exact machine model. Switch off, unplug, and wait for movement to stop.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 7.923,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "remove",
+      "kind": "intro",
+      "title": "Gentle removal and cleaning",
+      "narration": "Follow your manual to access the case. Lift the latch and remove it gently. Brush away loose lint. Match the replacement to your original part.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 9.465000000000002,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "thread",
+      "kind": "intro",
+      "title": "Thread and seat for your model",
+      "narration": "Load and thread the bobbin as your manual shows, then seat the case securely. Never force it.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 6.231999999999999,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "test",
+      "kind": "intro",
+      "title": "Scrap-fabric check",
+      "narration": "Close the cover and test on scrap fabric.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "cta",
+      "kind": "intro",
+      "title": "Find the right replacement",
+      "narration": "Need help finding the right part? Send your model number and a photo to S A Embroidery.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 6.394666666666669,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "broll-product",
+      "file": "clients/saembroidery/videos/Bobbin_case_on_workbench_a77fd9b1_1080p.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "broll-workshop",
+      "file": "clients/saembroidery/videos/Juki_industrial_sewing_machine_head_9234b93b_1080p.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "broll-cleaning",
+      "file": "clients/saembroidery/videos/Technician_cleaning_sewing_machi\u2026_eb1582e8_1080p.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "broll-stitches",
+      "file": "clients/saembroidery/videos/Cotton_fabric_with_green_stitching_c92a310a_1080p.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "clients/saembroidery/audio/bobbin-guide-sarah.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "clients/saembroidery/audio/precision-groove.wav",
+      "kind": "music"
+    },
+    {
+      "id": "product",
+      "file": "clients/saembroidery/images/bobbin-case-cutout-v1.png",
+      "kind": "reference"
+    },
+    {
+      "id": "logo",
+      "file": "clients/saembroidery/logos/logo.webp",
+      "kind": "logo"
+    }
+  ],
+  "sounds": [
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 4.311,
+      "volume": 0.065,
+      "duration": 1
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 7.843,
+      "volume": 0.065,
+      "duration": 1
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 17.308000000000003,
+      "volume": 0.065,
+      "duration": 1
+    },
+    {
+      "file": "audio/soft-whoosh.mp3",
+      "start": 26.492,
+      "volume": 0.065,
+      "duration": 1
+    }
+  ]
+}

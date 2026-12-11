@@ -1,0 +1,34 @@
+{
+  "request": "Centre coach; put large words above the head, not behind; exactly three delivery media files, remove revision subfolders.",
+  "camera": {
+    "zoom": 1.22,
+    "x": 24,
+    "y": -190
+  },
+  "walls": {
+    "mode": "top",
+    "y": 245,
+    "maxWidth": 950,
+    "size": 160,
+    "sharp": true
+  },
+  "overlayLayout": {
+    "y": 55,
+    "scale": 0.78
+  },
+  "audio": "Reuse bit-identical v4 AAC mix; same speech timeline and full audio settings asserted by render script.",
+  "preview": "framing-preview.jpg",
+  "checks": {
+    "typecheck": "passed",
+    "firstPreviewFrames": 6,
+    "correctedPreviewFrames": 5
+  },
+  "deliveryPlan": [
+    "final edited MP4",
+    "clean muted MP4 with the new static centre crop, no graphics/music/voice",
+    "clean voice WAV"
+  ],
+  "status": "ready-for-review",
+  "project": "9f32fd61-c23c-4378-8cd6-674d8a6af2cd",
+  "url": "http://127.0.0.1:3400/?video=9f32fd61-c23c-4378-8cd6-674d8a6af2cd"
+}

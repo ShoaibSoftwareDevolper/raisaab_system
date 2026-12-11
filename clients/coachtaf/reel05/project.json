@@ -1,6 +1,6 @@
 {
   "name": "Coach TAF | Reel 05: The Coach",
-  "brief": "V4: centred full-frame coach with shared picture/matte/text crop, crisp words lower behind the hair, deliberate zoom-in/out on narrative cuts. Retain Hable highlight grade, speech-safe cut and caption duplicate fix. Existing Echo Sax End instrumental replaces Snowfall, ducked beneath original voice.",
+  "brief": "Reel 05 revision: centred tighter coach framing, crisp words above the head without subject masking; retain the existing cut, Hable grade, voice and music.",
   "format": "portrait",
   "quality": "high",
   "voice": "original-recording",
@@ -99,11 +99,6 @@
       "id": "whoosh",
       "file": "audio/soft-whoosh.mp3",
       "kind": "sound"
-    },
-    {
-      "id": "person",
-      "file": "clients/coachtaf/videos/reel05-person-v3.webm",
-      "kind": "video"
     },
     {
       "id": "softbass",

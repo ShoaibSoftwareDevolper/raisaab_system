@@ -1,0 +1,8 @@
+Sources checked 2026-12-11:
+https://saembroidery.com/blogs/how-to-replace-bobbin-case-juki (direct HTML fetch succeeded; web reader failed)
+https://juki.com/pub/media/wysiwyg/products/DDL-8700_manual.pdf (manufacturer manual, section 9)
+https://saembroidery.com/bobbin-cases-machine (match model, profile, latch and spring)
+
+Adaptation: match the exact machine and part; disconnect power, follow its access instructions, remove gently, clear loose lint, thread/seat as its manual specifies, then test scrap fabric. No universal rotation direction or teardown sequence.
+
+Omitted from supplied article: model compatibility table (mixes mechanisms), blanket presser-foot/needle-plate removal, universal oiling, price/shipping promises and automatic hook-replacement claims. Original script and SVG diagrams are an overview, not a substitute for model-specific instructions.

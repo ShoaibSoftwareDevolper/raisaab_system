@@ -1,0 +1,82 @@
+[
+  {
+    "file": "Bobbin_case_on_workbench_a77fd9b1_1080p.mp4",
+    "duration": 5.013,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "color_transfer": "iec61966-2-1"
+      },
+      {
+        "codec_type": "audio",
+        "width": null,
+        "height": null,
+        "r_frame_rate": "0/0",
+        "color_transfer": null
+      }
+    ]
+  },
+  {
+    "file": "Cotton_fabric_with_green_stitching_c92a310a_1080p.mp4",
+    "duration": 5.013,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "color_transfer": "iec61966-2-1"
+      },
+      {
+        "codec_type": "audio",
+        "width": null,
+        "height": null,
+        "r_frame_rate": "0/0",
+        "color_transfer": null
+      }
+    ]
+  },
+  {
+    "file": "Juki_industrial_sewing_machine_head_9234b93b_1080p.mp4",
+    "duration": 5.013,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "color_transfer": "iec61966-2-1"
+      },
+      {
+        "codec_type": "audio",
+        "width": null,
+        "height": null,
+        "r_frame_rate": "0/0",
+        "color_transfer": null
+      }
+    ]
+  },
+  {
+    "file": "Technician_cleaning_sewing_machi\u2026_eb1582e8_1080p.mp4",
+    "duration": 5.013,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "24/1",
+        "color_transfer": "iec61966-2-1"
+      },
+      {
+        "codec_type": "audio",
+        "width": null,
+        "height": null,
+        "r_frame_rate": "0/0",
+        "color_transfer": null
+      }
+    ]
+  }
+]

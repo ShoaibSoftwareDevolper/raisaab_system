@@ -7,7 +7,7 @@ const clamp={extrapolateLeft:'clamp',extrapolateRight:'clamp'} as const;
 const ease=Easing.bezier(.22,1,.36,1);
 const reveal=(t:number,a:number,d=.65)=>interpolate(t,[a,a+d],[0,1],{...clamp,easing:ease});
 export type StoryItem={label:string;at:number;icon?:'moon'|'focus'|'pulse'|'family'|'repair'|'navigate'|'grow'};
-export type StoryOverlay={at:number;until:number;title?:string;items:StoryItem[];x?:number;y?:number;width?:number;accent?:string;font?:string};
+export type StoryOverlay={at:number;until:number;title?:string;items:StoryItem[];x?:number;y?:number;width?:number;scale?:number;accent?:string;font?:string};
 function Symbol({kind,color,k}:{kind?:StoryItem['icon'];color:string;k:number}){
  const paths:Record<string,string>={
   moon:'M40 8 A24 24 0 1 0 56 45 A25 25 0 0 1 40 8Z',
@@ -22,7 +22,7 @@ function Symbol({kind,color,k}:{kind?:StoryItem['icon'];color:string;k:number}){
 }
 export function CauseMap({o,t}:{o:StoryOverlay;t:number}){
  const x=o.x??70,y=o.y??170,w=o.width??940,C=o.accent??'#E4B430',font=o.font??'Inter',intro=reveal(t,o.at);
- return <div style={{position:'absolute',left:x,top:y,width:w,fontFamily:font,textShadow:'0 2px 4px #000b'}}>
+ return <div style={{position:'absolute',left:x,top:y,width:w,fontFamily:font,textShadow:'0 2px 4px #000b',transformOrigin:'50% 0',transform:`scale(${o.scale??1})`}}>
   <div style={{textAlign:'center',fontSize:86,fontWeight:800,color:'#f1eee7',opacity:intro,transform:`translateY(${(1-intro)*18}px)`}}>{o.title}</div>
   <svg width={w} height="290" style={{position:'absolute',left:0,top:85,filter:'drop-shadow(0 2px 2px #000b)'}}>
    <path d={`M${w/2} 0 V90 M110 90 H${w-110}`} stroke="#ffffff22" strokeWidth="2" fill="none"/>
@@ -37,7 +37,7 @@ export function CauseMap({o,t}:{o:StoryOverlay;t:number}){
 }
 export function Pathway({o,t}:{o:StoryOverlay;t:number}){
  const x=o.x??70,y=o.y??180,w=o.width??940,C=o.accent??'#E4B430',font=o.font??'Inter';
- return <div style={{position:'absolute',left:x,top:y,width:w,fontFamily:font,textShadow:'0 2px 4px #000b'}}>
+ return <div style={{position:'absolute',left:x,top:y,width:w,fontFamily:font,textShadow:'0 2px 4px #000b',transformOrigin:'50% 0',transform:`scale(${o.scale??1})`}}>
   {o.title&&<div style={{fontSize:58,fontWeight:800,color:'#f1eee7',marginBottom:38,opacity:reveal(t,o.at)}}>{o.title}</div>}
   {o.items.map((it,i)=>{const k=reveal(t,it.at),active=t>=it.at&&(i===o.items.length-1||t<o.items[i+1].at),after=t>=it.at;
    return <div key={i} style={{display:'flex',gap:28,alignItems:'center',height:140,marginBottom:20,padding:'0 34px',borderRadius:24,border:`1px solid ${active?'#E4B43060':'#ffffff18'}`,background:active?'#E4B4300c':'#ffffff04',opacity:after?k*(.6+.4*Number(active)):0,transform:`translateX(${(1-k)*24}px)`}}>

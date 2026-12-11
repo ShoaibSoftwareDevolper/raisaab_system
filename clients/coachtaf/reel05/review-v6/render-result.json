@@ -1,0 +1,28 @@
+{
+  "id": "f6d94c1f-efb0-431c-969e-cdadb8b48d55",
+  "url": "http://127.0.0.1:3400/?video=f6d94c1f-efb0-431c-969e-cdadb8b48d55",
+  "reusedAudioFrom": "data/projects/9f32fd61-c23c-4378-8cd6-674d8a6af2cd/final.mp4",
+  "audioBitIdentical": true,
+  "onlyReelChange": "cornerLogo.show=false",
+  "sourceFingerprint": "c18457cda2a5b043ac0e951c584a1a2c84923b964d14e5ca5000d8f2dca58694",
+  "file": "data/projects/f6d94c1f-efb0-431c-969e-cdadb8b48d55/final.mp4",
+  "dur": 82.3,
+  "frames": 2466,
+  "lufs": -14.0,
+  "tp": -1.3,
+  "lra": 3.7,
+  "issues": [
+    {
+      "type": "fade_out",
+      "s": 78.4667,
+      "e": 82.1667,
+      "severity": "review"
+    },
+    {
+      "type": "freeze",
+      "s": 79.5667,
+      "severity": "review"
+    }
+  ],
+  "pass": true
+}

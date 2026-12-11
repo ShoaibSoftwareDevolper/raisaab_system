@@ -13,7 +13,7 @@
 - Logo top-right, HD, matches the original; logo reveal at the end per `logo-animation/BRIEF.txt`.
 
 ## Renders
-- Reel 5 v4, The Coach, ready for review: http://127.0.0.1:3400/?video=5d72099c-d8f1-4d26-8a34-21de4fda780b — [edit notes](reel05/README.md), three media files plus QA/hash manifest in `assets/deliverables/reel05/`.
+- Reel 5 latest, The Coach, corner-logo removal complete: http://127.0.0.1:3400/?video=f6d94c1f-efb0-431c-969e-cdadb8b48d55 — [edit notes](reel05/README.md). Exactly three media files in `assets/deliverables/reel05/`; QA/hash manifest in `reel05/`.
 - Reel 1, with music: http://127.0.0.1:3400/?video=494dad8f-456f-40da-83fa-1ef930f6fa56
 - Reel 1, without music: http://127.0.0.1:3400/?video=fa4cc08e-ce80-44ab-992d-4de0c736f2d9
 

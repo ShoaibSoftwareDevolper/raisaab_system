@@ -2,6 +2,16 @@
 
 Read this first for any Coach TAF work. Update it, and the matching `research/` file, whenever the client sends new direction, approves something or a piece of work is delivered.
 
+## Current delivery — Reel 05 logo-only revision (v6)
+
+User explicitly approved v5 otherwise as perfect and requested removal of ONLY the small upper-right corner logo. Completed: `cornerLogo.show=false`; large ending logo retained. All other reel values match the v5 snapshot. Soundtrack is a bit-identical copy of v5 AAC. Final QA passed; 2466 frames, -14.0 LUFS / -1.3 dBTP. Preview: http://127.0.0.1:3400/?video=f6d94c1f-efb0-431c-969e-cdadb8b48d55. Actual frames at 12, 31.7 and 80.4 s inspected. HTTP preview/range streaming verified. No full realtime viewing/listening claim.
+
+Only final edited MP4 was replaced. Delivery contains exactly three media files; clean muted video and clean voice hashes remain identical to v5. QA/hash manifests live in `reel05/`, outside delivery. Evidence: `reel05/review-v6/`; baseline in `baseline-v5/`. Requested change is complete and ready for review; no separate v6 user approval is assumed. Do not redesign the approved edit.
+
+## Active request — Reel 05 latest revision (v5, supersedes v4)
+
+User says coach still appears off-centre and now explicitly wants large words ABOVE the head, not behind hair. Reframe the coach, retain controlled zooms and existing grade/music, preview and render quickly with one worker. No subject matte needed for these words. User explicitly requests removal of v2/v3/etc folders from the Reel 05 delivery: exactly THREE media files only — final edited reel, clean muted video without graphics/music/voice, and separate clean voice. Keep QA/manifests in the reel's working folder, not delivery. Status: completed and technically verified. Latest preview: http://127.0.0.1:3400/?video=9f32fd61-c23c-4378-8cd6-674d8a6af2cd. Delivery cleanup is complete: exactly three media files; version folders and extra manifests removed from delivery. Manifest/QA now in `reel05/`. Ten actual output frames inspected; no full realtime playback/listening claim. User approved v5 except for the corner-logo removal now queued above. GitHub initial upload continues independently; sync this revision afterward. Earlier delivery descriptions below are historical and do not describe the current three-file folder.
+
 ## Active request — Reel 05 v4
 
 User wants the coach centred, deliberate zoom-in/out around cuts, large words slightly lower and sharply masked behind hair (v3 text too high), and music research on Instagram for this coaching format. Keep Hable/soft highlight grade and speech-safe v3 cut; make a small mask/framing preview, then render sequentially. Prior v3 delivery remains preserved. Status: v4 complete and packaged, ready for review. Preview: http://127.0.0.1:3400/?video=5d72099c-d8f1-4d26-8a34-21de4fda780b. Final framing/matte/text move together; words at y750 with max width810 and sharp entrance. Existing Echo Sax End replaces Snowfall from 48.9 s. Clean speech masters unchanged from v3; earlier deliveries preserved.

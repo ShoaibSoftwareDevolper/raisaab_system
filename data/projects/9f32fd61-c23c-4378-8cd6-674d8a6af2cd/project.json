@@ -1,0 +1,184 @@
+{
+  "id": "9f32fd61-c23c-4378-8cd6-674d8a6af2cd",
+  "createdAt": "2026-12-11T15:15:06.688Z",
+  "updatedAt": "2026-12-11T15:15:07.388Z",
+  "options": {
+    "name": "Coach TAF | Reel 05: The Coach",
+    "prompt": "Reel 05 revision: centred tighter coach framing, crisp words above the head without subject masking; retain the existing cut, Hable grade, voice and music.",
+    "url": "",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "original-recording",
+    "speed": 1,
+    "stability": 0.5,
+    "music": true,
+    "permission": true
+  },
+  "status": "done",
+  "progress": 100,
+  "message": "Your video is ready to watch and download.",
+  "assets": [
+    {
+      "id": "edit",
+      "file": "d15c9d3f-a1c8-4b8a-b044-aa2a14f358c1.mp4",
+      "name": "reel05-edit-v3.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "a7eee65e-41e2-49e7-b1bd-47a1c4bde00f.wav",
+      "name": "reel05-voice-master-v3.wav",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "0577615c-e779-46d3-9ca5-e248bf5a3869.mp3",
+      "name": "echo-sax-end.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "whoosh",
+      "file": "3b7b4c13-d684-4b5a-a561-e59da1886945.mp3",
+      "name": "soft-whoosh.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "softbass",
+      "file": "e59e36fc-16a5-4be0-b79c-c5af347aeb01.wav",
+      "name": "reel05-soft-bass.wav",
+      "kind": "sound"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "hook",
+      "kind": "intro",
+      "title": "Success and powerlessness",
+      "narration": "You can be successful in almost every area of your life, yet feel powerless when it comes to your marriage.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 7.817,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "authority",
+      "kind": "intro",
+      "title": "Work and marriage",
+      "narration": "You can lead a business, manage people, solve complex problems and make difficult decisions. Yet you find yourself struggling to have a conversation with your own wife.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.539667,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "impact",
+      "kind": "intro",
+      "title": "Effects beyond home",
+      "narration": "And when your marriage begins to deteriorate, the consequences rarely stay at home. Your sleep, your concentration, your health and even the relationship you have with your children. Everything can begin to suffer.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 16.426666,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "experience",
+      "kind": "intro",
+      "title": "Lived experience",
+      "narration": "I know what that's like. I've lived through the breakdown of my marriage, through divorce and the difficult journey back to rebuilding myself.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 10.206667,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "paths",
+      "kind": "intro",
+      "title": "Coaching possibilities",
+      "narration": "Today, I coach men through marriage difficulties, divorce and life beyond. For some men, it means working towards repairing the marriage. And for others, it means navigating separation without them having to lose themselves in the process. And for others, it's about rebuilding a life that they can genuinely look forward to.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 20.627,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "close",
+      "kind": "intro",
+      "title": "An invitation to talk",
+      "narration": "You've worked hard to build the life that you have. Don't let marriage breakdown become a life breakdown. I'm Coach TAF, and if this is where you find yourself, let's have a conversation.",
+      "captureId": "",
+      "assetId": "edit",
+      "callout": "",
+      "duration": 11.583,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "events": [],
+  "sounds": [
+    {
+      "file": "c56f18e0-f16f-438f-b3fe-564679f3101a.wav",
+      "start": 0.757,
+      "duration": 0.9,
+      "volume": 0.18
+    },
+    {
+      "file": "fd3486c3-709a-4811-a4fa-25976e631e6f.wav",
+      "start": 4.737,
+      "duration": 0.9,
+      "volume": 0.14
+    },
+    {
+      "file": "c86fb6eb-66a0-4153-9efe-aa183f1c13a2.mp3",
+      "start": 18.896667,
+      "duration": 0.835918,
+      "volume": 0.075
+    },
+    {
+      "file": "b7104787-62d8-4c94-af96-eeb03523f95b.wav",
+      "start": 44.93,
+      "duration": 0.9,
+      "volume": 0.12
+    },
+    {
+      "file": "845d8bef-e364-4245-8bfe-a53c062d1902.mp3",
+      "start": 52.15,
+      "duration": 0.835918,
+      "volume": 0.085
+    },
+    {
+      "file": "41301455-07a4-4ab2-8cb1-e3bddeea7ffd.mp3",
+      "start": 55.01,
+      "duration": 0.835918,
+      "volume": 0.075
+    },
+    {
+      "file": "344a9ffc-e738-4d04-a151-9930b2c067df.mp3",
+      "start": 61.843,
+      "duration": 0.835918,
+      "volume": 0.075
+    },
+    {
+      "file": "2943f7a0-8316-4122-ae33-ab0482eead0d.wav",
+      "start": 70.363667,
+      "duration": 0.9,
+      "volume": 0.15
+    }
+  ],
+  "composition": {
+    "entry": "clients/coachtaf/reel05/Root.tsx",
+    "id": "AgentVideo"
+  },
+  "output": "final.mp4"
+}

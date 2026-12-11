@@ -1,0 +1,166 @@
+{
+  "id": "8a71733e-5d82-4230-8293-3df01a7022cd",
+  "createdAt": "2026-12-11T15:38:41.607Z",
+  "updatedAt": "2026-12-11T15:38:42.004Z",
+  "options": {
+    "name": "SA Embroidery | Juki bobbin case guide",
+    "prompt": "Original 33-second model-aware bobbin-case overview. English Sarah narration already generated; four supplied illustrative B-roll clips, original SVG motion and restrained audio. Never regenerate narration for this existing composition.",
+    "url": "https://saembroidery.com/blogs/how-to-replace-bobbin-case-juki",
+    "mode": "agent",
+    "format": "portrait",
+    "quality": "high",
+    "voice": "EXAVITQu4vr4xnSDxMaL",
+    "speed": 1.02,
+    "stability": 0.5,
+    "music": true,
+    "permission": true,
+    "model": "eleven_v3"
+  },
+  "status": "review",
+  "progress": 0,
+  "message": "Preparing the agent-authored video.",
+  "assets": [
+    {
+      "id": "broll-product",
+      "file": "6951b953-74ff-4b77-a12d-d995013a23ab.mp4",
+      "name": "Bobbin_case_on_workbench_a77fd9b1_1080p.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "broll-workshop",
+      "file": "7371bd55-c26d-495d-9617-3ecade8df324.mp4",
+      "name": "Juki_industrial_sewing_machine_head_9234b93b_1080p.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "broll-cleaning",
+      "file": "8dbe7fb0-8364-4588-a13b-d36d10dc77bb.mp4",
+      "name": "Technician_cleaning_sewing_machi…_eb1582e8_1080p.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "broll-stitches",
+      "file": "cd127da7-25c1-45e0-a546-c1ba31a43441.mp4",
+      "name": "Cotton_fabric_with_green_stitching_c92a310a_1080p.mp4",
+      "kind": "video"
+    },
+    {
+      "id": "voice",
+      "file": "741d4b65-6736-4389-9d35-f17709665906.mp3",
+      "name": "bobbin-guide-sarah.mp3",
+      "kind": "sound"
+    },
+    {
+      "id": "music",
+      "file": "111b67aa-477a-45f2-b920-739f43c4ee73.wav",
+      "name": "precision-groove.wav",
+      "kind": "music"
+    },
+    {
+      "id": "product",
+      "file": "9a90d570-3035-4d64-b1f6-c3be5c38dcdf.png",
+      "name": "bobbin-case-cutout-v1.png",
+      "kind": "reference"
+    },
+    {
+      "id": "logo",
+      "file": "1681ee8f-2f27-401f-bc2d-4870ebc82708.webp",
+      "name": "logo.webp",
+      "kind": "logo"
+    }
+  ],
+  "captures": [],
+  "scenes": [
+    {
+      "id": "opening",
+      "kind": "intro",
+      "title": "Model and power check",
+      "narration": "Changing a Juki bobbin case? Start with the exact machine model. Switch off, unplug, and wait for movement to stop.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 7.923,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "remove",
+      "kind": "intro",
+      "title": "Gentle removal and cleaning",
+      "narration": "Follow your manual to access the case. Lift the latch and remove it gently. Brush away loose lint. Match the replacement to your original part.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 9.465000000000002,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "thread",
+      "kind": "intro",
+      "title": "Thread and seat for your model",
+      "narration": "Load and thread the bobbin as your manual shows, then seat the case securely. Never force it.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 6.231999999999999,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "test",
+      "kind": "intro",
+      "title": "Scrap-fabric check",
+      "narration": "Close the cover and test on scrap fabric.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 3,
+      "zoom": 1,
+      "slowMotion": false
+    },
+    {
+      "id": "cta",
+      "kind": "intro",
+      "title": "Find the right replacement",
+      "narration": "Need help finding the right part? Send your model number and a photo to S A Embroidery.",
+      "captureId": "",
+      "assetId": "",
+      "callout": "",
+      "duration": 6.394666666666669,
+      "zoom": 1,
+      "slowMotion": false
+    }
+  ],
+  "events": [],
+  "sounds": [
+    {
+      "file": "c4ff31d0-cb60-43c4-b25d-be3f8a149056.mp3",
+      "start": 4.311,
+      "duration": 1,
+      "volume": 0.065
+    },
+    {
+      "file": "572b7a29-cd2d-42cd-ab9b-1a30be21dc7f.mp3",
+      "start": 7.843,
+      "duration": 1,
+      "volume": 0.065
+    },
+    {
+      "file": "beaac35b-c1b5-4351-8285-1f95e207fe3f.mp3",
+      "start": 17.308000000000003,
+      "duration": 1,
+      "volume": 0.065
+    },
+    {
+      "file": "f26ff9d6-b58b-478d-9e8f-b331fbf4251f.mp3",
+      "start": 26.492,
+      "duration": 1,
+      "volume": 0.065
+    }
+  ],
+  "composition": {
+    "entry": "clients/saembroidery/Root.tsx",
+    "id": "AgentVideo"
+  }
+}

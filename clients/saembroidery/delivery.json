@@ -1,0 +1,16 @@
+{
+  "status": "approved",
+  "projectId": "6215d134-3849-4b8c-9398-ba8c6fde7db0",
+  "previewUrl": "http://127.0.0.1:3400/?video=6215d134-3849-4b8c-9398-ba8c6fde7db0",
+  "final": "public/assets/clients/saembroidery/deliverables/bobbin-guide/SA-Embroidery-Bobbin-Guide-final.mp4",
+  "bytes": 17974581,
+  "sha256": "7a861e1a20071ca84b8c4d2c816dbc1a5ef4c10568586584609afe7601fd0393",
+  "duration": 32.9666666667,
+  "frames": 989,
+  "qaPass": true,
+  "lufs": -13.9,
+  "truePeakDb": -3.4,
+  "userApproved": true,
+  "approvedOn": "2026-12-11",
+  "approvalText": "sa wali sahi"
+}

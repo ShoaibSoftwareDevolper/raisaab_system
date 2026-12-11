@@ -29,6 +29,7 @@ next-env.d.ts
 !/data/media/
 **/*.log
 *.tmp
+*.pid
 /data/projects/*/*.lock
 /test-results/
 /tools/render-*/

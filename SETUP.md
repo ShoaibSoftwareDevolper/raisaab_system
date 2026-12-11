@@ -53,13 +53,13 @@ npm run studio
 
 Open http://127.0.0.1:3400. `studio` runs the local preview server and worker. For the player alone use `npm run dev`. Keep the terminal running. On Linux, `bash 'Start Frameflow.sh'` starts the desktop launcher using Node on your PATH; the old `Frameflow.desktop` is retained only as a historical launcher and contains the original machine's path.
 
-Current Coach TAF Reel 05 v4:
+Current Coach TAF Reel 05:
 
-http://127.0.0.1:3400/?video=5d72099c-d8f1-4d26-8a34-21de4fda780b
+http://127.0.0.1:3400/?video=f6d94c1f-efb0-431c-969e-cdadb8b48d55
 
 The Elvora/Mahliv asset directories were empty on the source machine; tracked placeholders preserve their client symlinks without inventing media.
 
-Saved `data/projects/` and `data/media/` preserve preview history and analysis. Delivered files can also be opened directly under `public/assets/clients/coachtaf/deliverables/reel05/`: final, clean video and clean voice. v2/v3/v4 remain preserved. Localhost links always refer to the device running the app.
+Saved `data/projects/` and `data/media/` preserve preview history and analysis. Delivered files can also be opened directly under `public/assets/clients/coachtaf/deliverables/reel05/`: final, clean video and clean voice. The current delivery folder contains only those three media files; older versions remain in Git history and working notes. Localhost links always refer to the device running the app.
 
 ## 4. Continue editing with an agent
 
